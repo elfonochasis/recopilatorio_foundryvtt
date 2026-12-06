@@ -10,6 +10,7 @@ Sistemas de juego para [Foundry Virtual Tabletop](https://foundryvtt.com) creado
 | [Walküre](#walküre) | `walkure` | Walküre (CdB Engine) y Sturm und Drang | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_walkure?label=)](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest) |
 | [Hardboiled](#hardboiled) | `hardboiled` | Hardboiled (The Maltese Falcon System) | v13 | es, en | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hardboiled?label=)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest) |
 | [Vieja Escuela](#vieja-escuela) | `vieja-escuela` | Vieja Escuela (revisada) y 13 juegos derivados | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/viejaescuela-foundryvtt?label=)](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest) |
+| [Hermanos de Sangre](#hermanos-de-sangre) | `hermanos-de-sangre` | Hermanos de Sangre y sus hacks Hard Boiled, Blood of the Yakuza y A la deriva | v13 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hermanosdesangre?label=)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest) |
 | [Hitos](#hitos) | `hitos` | Hitos: Guía Genérica y 7 juegos de Nosolorol | v13 – v14 | es, en, fr, ca | [![versión](https://img.shields.io/github/v/release/elfonochasis/Sistema-Hitos-Foundry-VTT?label=)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest) |
 
 ## Cómo instalar cualquiera de ellos
@@ -28,6 +29,7 @@ Sistemas de juego para [Foundry Virtual Tabletop](https://foundryvtt.com) creado
 | Walküre | `https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json` | [walkure.zip](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/walkure.zip) |
 | Hardboiled | `https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/system.json` | [hardboiled.zip](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/hardboiled.zip) |
 | Vieja Escuela | `https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/system.json` | [vieja-escuela.zip](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/vieja-escuela.zip) |
+| Hermanos de Sangre | `https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/system.json` | [hermanos-de-sangre.zip](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/hermanos-de-sangre.zip) |
 | Hitos | `https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json` | [hitos.zip](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/hitos.zip) |
 
 ---
@@ -101,6 +103,24 @@ Sistema para *Vieja Escuela* (edición revisada) y sus trece juegos hermanos, co
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/viejaescuela-foundryvtt) · [Documentación](https://github.com/elfonochasis/viejaescuela-foundryvtt#readme) · [Versiones](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases) · [Incidencias](https://github.com/elfonochasis/viejaescuela-foundryvtt/issues)
 - **Licencia:** contenido de juego bajo Open Game License 1.0a y las licencias de cada juego.
+
+---
+
+## Hermanos de Sangre
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-expediente.webp" alt="Hermanos de Sangre: hoja de servicio y tarjetas de chat" width="720"></p>
+
+Sistema para *Hermanos de Sangre* (The Hills Press), el juego de rol de operaciones especiales, y sus hacks. El DJ elige la ambientación del mundo y hojas, chat, diálogos y pausa cambian de identidad: hoja de servicio militar, neón de Kowloon o washi e irezumi.
+
+- **Ambientaciones:** Hermanos de Sangre (base), Hard Boiled (cine de acción de Hong Kong) y Blood of the Yakuza; *A la deriva* (estrés y trauma) se activa aparte y combina con todas.
+- **Incluye:** hojas con navegación vertical (personaje, PNJ, vehículo y objetos), Resolver la Situación con Dificultad y probabilidad en vivo, Efectos, daño con dados agrupados, Drama, reglas de John Woo, Jackie Chan, Chow Yun Fat, Johnny Wong, Tsui Hark/«Beat» Takeshi y Ringo Lam/Takashi Miike, hemorragia y fuego por asaltos, persecuciones y maniobras de vehículos, asistente de reclutamiento, generador de contactos KAG, Mesa del DJ y **23 compendios** (entrenamientos, habilidades, armas, equipo, 33 vehículos, PNJ, tablas, referencia y macros).
+- **Tipos de actor:** Personaje, PNJ y Vehículo.
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_hermanosdesangre) · [Documentación](https://github.com/elfonochasis/foundryvtt_hermanosdesangre#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/issues)
+- **Licencia:** código bajo MIT. Hermanos de Sangre © The Hills Press; hacks de José Manuel Palacios Rodrigo. Hace falta el manual para el texto completo de las reglas.
 
 ---
 
