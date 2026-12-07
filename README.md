@@ -1,38 +1,60 @@
-# Recopilatorio de sistemas para Foundry VTT
+# Recopilatorio de sistemas y módulos para Foundry VTT
 
-Sistemas de juego para [Foundry Virtual Tabletop](https://foundryvtt.com) creados por [elfonochasis](https://github.com/elfonochasis). Todos tienen la interfaz en español, son compatibles con **Foundry v13** (la mayoría también con la **v14**) y se publican automáticamente en GitHub Releases, así que Foundry avisa de cada actualización.
+Sistemas de juego y módulos para [Foundry Virtual Tabletop](https://foundryvtt.com) creados por [elfonochasis](https://github.com/elfonochasis). Todos tienen la interfaz en español, son compatibles con **Foundry v13** (la mayoría también con la **v14**) y se publican automáticamente en GitHub Releases, así que Foundry avisa de cada actualización.
 
 ## Resumen
+
+### Sistemas
 
 | Sistema | ID | Juegos que cubre | Foundry | Idiomas | Última versión |
 |---|---|---|---|---|---|
 | [La Marca del Este](#la-marca-del-este) | `marca-del-este` | Aventuras en la Marca del Este, Crónicas de la Marca, Aventuras en la Marca Estelar | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_marcadeleste?label=)](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest) |
-| [Walküre](#walküre) | `walkure` | Walküre (CdB Engine) y Sturm und Drang | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_walkure?label=)](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest) |
+| [CdB Engine · Walküre · Peacemaker](#cdb-engine--walküre--peacemaker) | `walkure` | CdB Engine genérico, Walküre (con Sturm und Drang) y Peacemaker | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_walkure?label=)](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest) |
 | [Hardboiled](#hardboiled) | `hardboiled` | Hardboiled (The Maltese Falcon System) | v13 | es, en | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hardboiled?label=)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest) |
 | [Vieja Escuela](#vieja-escuela) | `vieja-escuela` | Vieja Escuela (revisada) y 13 juegos derivados | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/viejaescuela-foundryvtt?label=)](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest) |
 | [Hermanos de Sangre](#hermanos-de-sangre) | `hermanos-de-sangre` | Hermanos de Sangre y sus hacks Hard Boiled, Blood of the Yakuza y A la deriva | v13 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hermanosdesangre?label=)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest) |
 | [Hitos](#hitos) | `hitos` | Hitos: Guía Genérica y 7 juegos de Nosolorol | v13 – v14 | es, en, fr, ca | [![versión](https://img.shields.io/github/v/release/elfonochasis/Sistema-Hitos-Foundry-VTT?label=)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest) |
 
-## Cómo instalar cualquiera de ellos
+### Módulos
+
+| Módulo | ID | Qué hace | Foundry | Idiomas | Última versión |
+|---|---|---|---|---|---|
+| [Adventure Forge · Forja de Aventuras](#adventure-forge--forja-de-aventuras) | `adventure-forge` | Misiones, tiendas, contenedores, botín, facciones, viajes y más, para cualquier sistema | v13 – v14 | es, en | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_modulo_adventureforge?label=)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest) |
+
+## Cómo instalar
+
+**Sistemas**
 
 1. En Foundry VTT ve a **Configuración → Sistemas de juego → Instalar sistema**.
 2. Pega la **URL del manifiesto** del sistema (están todas en la tabla de abajo y en cada ficha) y pulsa **Instalar**.
 3. Crea un mundo con ese sistema.
 
-**Instalación manual:** descarga el `.zip` de la última versión y descomprímelo en `Data/systems/<ID>/` (por ejemplo, `Data/systems/hitos/system.json`).
+**Módulos**
+
+1. En Foundry VTT ve a **Configuración → Módulos complementarios → Instalar módulo**.
+2. Pega la **URL del manifiesto** del módulo y pulsa **Instalar**.
+3. Actívalo en el mundo desde **Gestionar módulos**.
+
+**Instalación manual:** descarga el `.zip` de la última versión y descomprímelo en `Data/systems/<ID>/` si es un sistema (por ejemplo, `Data/systems/hitos/system.json`) o en `Data/modules/<ID>/` si es un módulo (por ejemplo, `Data/modules/adventure-forge/module.json`).
 
 ### Manifiestos y descargas
 
 | Sistema | Manifiesto (`system.json`) | Paquete (`.zip`) |
 |---|---|---|
 | La Marca del Este | `https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json` | [marca-del-este.zip](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/marca-del-este.zip) |
-| Walküre | `https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json` | [walkure.zip](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/walkure.zip) |
+| CdB Engine · Walküre · Peacemaker | `https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json` | [walkure.zip](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/walkure.zip) |
 | Hardboiled | `https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/system.json` | [hardboiled.zip](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/hardboiled.zip) |
 | Vieja Escuela | `https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/system.json` | [vieja-escuela.zip](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/vieja-escuela.zip) |
 | Hermanos de Sangre | `https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/system.json` | [hermanos-de-sangre.zip](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/hermanos-de-sangre.zip) |
 | Hitos | `https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json` | [hitos.zip](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/hitos.zip) |
 
+| Módulo | Manifiesto (`module.json`) | Paquete (`.zip`) |
+|---|---|---|
+| Adventure Forge | `https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.json` | [module.zip](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.zip) |
+
 ---
+
+# Sistemas
 
 ## La Marca del Este
 
@@ -46,7 +68,7 @@ Sistema multivariante para los juegos de La Marca del Este. El Director elige el
 | Crónicas de la Marca | `d20` | CA 10, bono de ataque, pruebas contra ND, categorías primarias y secundarias |
 | Aventuras en la Marca Estelar | `estelar` | Ciencia ficción: salvaciones propias, mutaciones, poderes psiónicos, créditos |
 
-- **Incluye:** asistente de creación de personajes, subida de nivel con rasgos automáticos, conjuros memorizables, herramientas del Director, diario del personaje y **44 compendios** (reglas básicas y suplementos: Tomo de magia, Manual de psiónica, Bestiario, Xorandor…).
+- **Incluye:** asistente de creación de personajes, subida de nivel con rasgos automáticos, conjuros memorizables, herramientas del Director, diario del personaje y **47 compendios** (reglas básicas y suplementos: Tomo de magia, Manual de psiónica, Bestiario, Xorandor…).
 - **Manifiesto:**
   ```
   https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json
@@ -56,20 +78,26 @@ Sistema multivariante para los juegos de La Marca del Este. El Director elige el
 
 ---
 
-## Walküre
+## CdB Engine · Walküre · Peacemaker
 
 <p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/expediente.webp" alt="Walküre: hoja de personaje con estética de expediente militar" width="720"></p>
 
-Sistema **no oficial** para *Walküre* (CdB Engine), con hojas que imitan un expediente militar de la Segunda Guerra Mundial.
+Sistema **no oficial** para jugar con el **CdB Engine**. Cada mundo elige su ambientación, y con ella cambian las habilidades disponibles, la creación de personajes, el aspecto de las hojas y los compendios visibles.
 
-- **Incluye:** tiradas 2D6 + habilidad con grados de éxito y pifias, momentos de iniciativa y acciones de combate, heridas y fatiga, destino, humanidad y estrés, hojas de vehículo, retratos propios para PNJ y vehículos, y **21 compendios** (habilidades, talentos, dones, limitaciones, plantillas, armamento, implantes, bestiario de tropas, vehículos y mechs, y el material de *Sturm und Drang*).
+| Ambientación | En resumen |
+|---|---|
+| CdB Engine (genérico) | Fantasía, ciencia ficción o cualquier época de NT 1 a 10: razas, magia, psiónica y fe con maná, magia vanciana opcional |
+| Walküre | La ucronía de la II Guerra Mundial y 2075, con el suplemento *Sturm und Drang*; hoja de expediente militar |
+| Peacemaker | El Salvaje Oeste (1800-1899): procedencias, habilidades de época, fiabilidad de las armas; hoja de cartel de «Se busca» |
+
+- **Incluye:** tiradas 2D6 + habilidad con grados de éxito y pifias, momentos de iniciativa y acciones de combate, heridas y fatiga, destino, humanidad y estrés, dones y maná, hojas de vehículo, retratos propios para PNJ y vehículos, y **36 compendios** para las tres ambientaciones.
 - **Tipos de actor:** Personaje, PNJ y Vehículo.
 - **Manifiesto:**
   ```
   https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_walkure) · [Documentación](https://github.com/elfonochasis/foundryvtt_walkure#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_walkure/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_walkure/issues)
-- **Licencia:** código bajo MIT. Hace falta el manual básico para el texto completo de las reglas.
+- **Licencia:** código bajo MIT. Los textos de *CdB Engine* y *Peacemaker* van en los compendios bajo CC BY-SA 4.0; para *Walküre* hace falta el manual, porque los compendios solo traen resúmenes.
 
 ---
 
@@ -96,7 +124,7 @@ Sistema completo para *Hardboiled*, el juego de rol de investigación noir de My
 Sistema para *Vieja Escuela* (edición revisada) y sus trece juegos hermanos, con un motor común (d20 contra 11, ventaja y desventaja, trasfondos, talentos, instintos y agonía) y una identidad visual propia para cada ambientación. El DJ elige el juego al crear el mundo.
 
 - **Ambientaciones:** Vieja Escuela (revisada), Japón Feudal, Pulp, Salvaje Oeste, Zombies, Vieja Ciudad, Péplum, Nuestro Último Verano, Cyberpunk, ¡Arrr!, Cosmophobia, Vieja Máscara, Vieja Estrella y Viejos Mitos.
-- **Incluye:** reglas propias automatizadas de cada juego (duelos, honor, infección, batalla naval, pánico, cordura…), **125 compendios** y la **Forja** para crear nuevas versiones del juego.
+- **Incluye:** reglas propias automatizadas de cada juego (duelos, honor, infección, batalla naval, pánico, cordura…), **125 compendios** y la **Forja** para crear nuevas versiones del juego y exportarlas como módulo de Foundry.
 - **Manifiesto:**
   ```
   https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/system.json
@@ -142,9 +170,30 @@ Implementación del **sistema Hitos** de Nosolorol. Un único sistema sirve para
 
 ---
 
+# Módulos
+
+## Adventure Forge · Forja de Aventuras
+
+Módulo **agnóstico al sistema** y modular: cada parte se activa o desactiva por separado, y lo desactivado no carga nada. Trae adaptadores para D&D 5e, Pathfinder 2e, La Marca del Este, Vieja Escuela e Hitos, que leen el dinero, los precios, la XP y las tiradas nativas de cada sistema; con cualquier otro funciona mediante el adaptador genérico.
+
+- **Misiones:** páginas de diario con permisos por misión, objetivos con contador y disparadores automáticos, cadenas, ramas con varios desenlaces, plazos, recompensas, marcadores sobre quien la encarga, rastreador y tablón de anuncios.
+- **Tiendas y economía:** carrito, trueque, servicios, encargos, regateo, precios según reputación y eventos, horario y reabastecimiento automático.
+- **Contenedores y botín:** cerraduras, trampas, mímicos, objetos ocultos, cadáveres saqueables, alijo del grupo y reparto (incluido necesidad/codicia).
+- **Tablas:** constructor visual, condiciones, simulador y presupuesto de botín.
+- **Extras:** facciones, relaciones con PNJ, rumores, banco, fabricación, viajes, actividades entre aventuras, comercio entre jugadores, logros y resumen de sesión.
+- **Para desarrolladores:** API pública, hooks cancelables, adaptadores propios, temas visuales y plantillas sustituibles.
+- **Requisitos:** hace falta un GM conectado, porque es quien valida las acciones de los jugadores.
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge) · [Documentación](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/issues)
+
+---
+
 ## Comunidad
 
-Dudas y comentarios en el [servidor de Discord de Foundry VTT en español](https://discord.com/invite/BpAn2DE3cq) o en las incidencias del repositorio de cada sistema.
+Dudas y comentarios en el [servidor de Discord de Foundry VTT en español](https://discord.com/invite/BpAn2DE3cq) o en las incidencias del repositorio de cada sistema o módulo.
 
 ## Aviso
 
