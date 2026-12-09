@@ -14,6 +14,7 @@ Sistemas de juego y módulos para [Foundry Virtual Tabletop](https://foundryvtt.
 | [Vieja Escuela](#vieja-escuela) | `vieja-escuela` | Vieja Escuela (revisada) y 13 juegos derivados | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/viejaescuela-foundryvtt?label=)](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest) |
 | [Dark Explorers TV](#dark-explorers-tv) | `dark-explorers` | Dark Explorers TV (DETV), terror paranormal de perversod20 | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_darkexplorers?label=)](https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest) |
 | [Hermanos de Sangre](#hermanos-de-sangre) | `hermanos-de-sangre` | Hermanos de Sangre y sus hacks Hard Boiled, Blood of the Yakuza y A la deriva | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hermanosdesangre?label=)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest) |
+| [En la oscuridad](#en-la-oscuridad) | `enlaoscuridad` | En la oscuridad (Kobayashi · The Hills Press), con la aventura *Centinela* | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_enlaoscuridad?label=)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest) |
 | [Hitos](#hitos) | `hitos` | Hitos: Guía Genérica y 7 juegos de Nosolorol | v13 – v14 | es, en, fr, ca | [![versión](https://img.shields.io/github/v/release/elfonochasis/Sistema-Hitos-Foundry-VTT?label=)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest) |
 
 ### Módulos
@@ -48,6 +49,7 @@ Sistemas de juego y módulos para [Foundry Virtual Tabletop](https://foundryvtt.
 | Vieja Escuela | `https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/system.json` | [vieja-escuela.zip](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/vieja-escuela.zip) |
 | Dark Explorers TV | `https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/system.json` | [dark-explorers.zip](https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/dark-explorers.zip) |
 | Hermanos de Sangre | `https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/system.json` | [hermanos-de-sangre.zip](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/hermanos-de-sangre.zip) |
+| En la oscuridad | `https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/system.json` | [enlaoscuridad.zip](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/enlaoscuridad.zip) |
 | Hitos | `https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json` | [hitos.zip](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/hitos.zip) |
 
 | Módulo | Manifiesto (`module.json`) | Paquete (`.zip`) |
@@ -170,6 +172,25 @@ Sistema para *Hermanos de Sangre* (The Hills Press), el juego de rol de operacio
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_hermanosdesangre) · [Documentación](https://github.com/elfonochasis/foundryvtt_hermanosdesangre#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/issues)
 - **Licencia:** código bajo MIT. Hermanos de Sangre © The Hills Press; hacks de José Manuel Palacios Rodrigo. Hace falta el manual para el texto completo de las reglas.
+
+---
+
+## En la oscuridad
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_enlaoscuridad/main/docs/img/hoja-personaje.png" alt="En la oscuridad: hoja de personaje y tarjeta de tirada" width="720"></p>
+
+Sistema para *En la oscuridad*, el juego de rol de ciencia ficción transhumanista de Kobayashi publicado por The Hills Press: fundas corporales, portales de origen extraterrestre y vestigios alienígenas. 2D6 + atributo ≥ 7 y solo tiran los jugadores. Hojas negras con la estética del manual. Solo se automatiza lo que aparece en el manual, y cada automatismo se puede desactivar.
+
+- **Fichas:** personaje (CUERPO según la funda equipada, heridas normales y temporales, estrés y agotamiento, especialidades, talentos, experiencia y psiónica), PNJ, vehículo (Apéndice 2) y nave (combate espacial con la IAR).
+- **En la mesa:** diálogo de tirada con especialidad, arma y definición de desafíos; resultados simples o de combate (10+ / 7-9 / 6-); repetir los 1 y *¡Maldito suertudo!* desde el chat; estrés, relajación, curación y psiónica; ataques de PNJ sin dados a los que los jugadores reaccionan y el Director aplica la consecuencia con un clic.
+- **Para el Director:** panel con el estado del grupo y de los PNJ de la escena, peticiones de tirada, fin de combate, nuevo día y fin de partida con reparto de PE, tablas y PNJ rápidos; iniciativa sin tirada, estados y derrotados automáticos.
+- **Compendios (13):** orígenes, formaciones, talentos, fundas, mejoras, equipo y armas, poderes psiónicos, armamento de vehículos, bestiario (antagonistas, PNJ de *Centinela*, vehículos y naves), tablas aleatorias, el manual completo con referencia rápida y hoja de campaña, la aventura *Centinela* y sus escenas.
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_enlaoscuridad) · [Documentación](https://github.com/elfonochasis/foundryvtt_enlaoscuridad#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/issues)
+- **Licencia:** *En la oscuridad* © 2019 The Hills Press (*Into the Dark* © 2018 Livres de l'Ours). Iconos de game-icons.net (CC BY 3.0).
 
 ---
 
