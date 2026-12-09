@@ -1,6 +1,6 @@
 # Recopilatorio de sistemas y módulos para Foundry VTT
 
-Sistemas de juego y módulos para [Foundry Virtual Tabletop](https://foundryvtt.com) creados por [elfonochasis](https://github.com/elfonochasis). Todos tienen la interfaz en español, son compatibles con **Foundry v13** (la mayoría también con la **v14**) y se publican automáticamente en GitHub Releases, así que Foundry avisa de cada actualización.
+Sistemas de juego y módulos para [Foundry Virtual Tabletop](https://foundryvtt.com) creados por [elfonochasis](https://github.com/elfonochasis). Todos tienen la interfaz en español, son compatibles con **Foundry v13 y v14** y se publican automáticamente en GitHub Releases, así que Foundry avisa de cada actualización.
 
 ## Resumen
 
@@ -10,8 +10,9 @@ Sistemas de juego y módulos para [Foundry Virtual Tabletop](https://foundryvtt.
 |---|---|---|---|---|---|
 | [La Marca del Este](#la-marca-del-este) | `marca-del-este` | Aventuras en la Marca del Este, Crónicas de la Marca, Aventuras en la Marca Estelar | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_marcadeleste?label=)](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest) |
 | [CdB Engine · Walküre · Peacemaker](#cdb-engine--walküre--peacemaker) | `cdb-engine` | CdB Engine genérico, Walküre (con Sturm und Drang) y Peacemaker | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_walkure?label=)](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest) |
-| [Hardboiled](#hardboiled) | `hardboiled` | Hardboiled (The Maltese Falcon System) | v13 | es, en | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hardboiled?label=)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest) |
+| [Hardboiled](#hardboiled) | `hardboiled` | Hardboiled (The Maltese Falcon System) | v13 – v14 | es, en | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hardboiled?label=)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest) |
 | [Vieja Escuela](#vieja-escuela) | `vieja-escuela` | Vieja Escuela (revisada) y 13 juegos derivados | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/viejaescuela-foundryvtt?label=)](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest) |
+| [Dark Explorers TV](#dark-explorers-tv) | `dark-explorers` | Dark Explorers TV (DETV), terror paranormal de perversod20 | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_darkexplorers?label=)](https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest) |
 | [Hermanos de Sangre](#hermanos-de-sangre) | `hermanos-de-sangre` | Hermanos de Sangre y sus hacks Hard Boiled, Blood of the Yakuza y A la deriva | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hermanosdesangre?label=)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest) |
 | [Hitos](#hitos) | `hitos` | Hitos: Guía Genérica y 7 juegos de Nosolorol | v13 – v14 | es, en, fr, ca | [![versión](https://img.shields.io/github/v/release/elfonochasis/Sistema-Hitos-Foundry-VTT?label=)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest) |
 
@@ -45,6 +46,7 @@ Sistemas de juego y módulos para [Foundry Virtual Tabletop](https://foundryvtt.
 | CdB Engine · Walküre · Peacemaker | `https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json` | [cdb-engine.zip](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/cdb-engine.zip) |
 | Hardboiled | `https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/system.json` | [hardboiled.zip](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/hardboiled.zip) |
 | Vieja Escuela | `https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/system.json` | [vieja-escuela.zip](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/vieja-escuela.zip) |
+| Dark Explorers TV | `https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/system.json` | [dark-explorers.zip](https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/dark-explorers.zip) |
 | Hermanos de Sangre | `https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/system.json` | [hermanos-de-sangre.zip](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/hermanos-de-sangre.zip) |
 | Hitos | `https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json` | [hitos.zip](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/hitos.zip) |
 
@@ -68,7 +70,9 @@ Sistema multivariante para los juegos de La Marca del Este. El Director elige el
 | Crónicas de la Marca | `d20` | CA 10, bono de ataque, pruebas contra ND, categorías primarias y secundarias |
 | Aventuras en la Marca Estelar | `estelar` | Ciencia ficción: salvaciones propias, mutaciones, poderes psiónicos, créditos |
 
-- **Incluye:** asistente de creación de personajes, subida de nivel con rasgos automáticos, conjuros memorizables, herramientas del Director, diario del personaje y **47 compendios** (reglas básicas y suplementos: Tomo de magia, Manual de psiónica, Bestiario, Xorandor…).
+- **Incluye:** asistente de creación de personajes, subida de nivel con rasgos automáticos, conjuros memorizables, herramientas del Director, diario del personaje y **47 compendios** (reglas básicas y suplementos: Tomo de magia, Manual de psiónica, Bestiario, Xorandor, clases como el Kenku o el Viajero de las estrellas y más de cien criaturas y PNJ de módulos).
+- **Importadores:** personajes en JSON del generador de rpgutilities.com (con informe de lo que no se pudo trasladar) y escenas en lote, con el tamaño y la cuadrícula leídos del nombre del archivo.
+- **Reglas opcionales de la Caja Verde:** experiencia opcional, cordura, lucha de masas, feudos, armas de asedio y tablas de críticos y pifias.
 - **Manifiesto:**
   ```
   https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json
@@ -90,7 +94,7 @@ Sistema **no oficial** para jugar con el **CdB Engine**. Cada mundo elige su amb
 | Walküre | La ucronía de la II Guerra Mundial y 2075, con el suplemento *Sturm und Drang*; hoja de expediente militar |
 | Peacemaker | El Salvaje Oeste (1800-1899): procedencias, habilidades de época, fiabilidad de las armas; hoja de cartel de «Se busca» |
 
-- **Incluye:** tiradas 2D6 + habilidad con grados de éxito y pifias, momentos de iniciativa y acciones de combate, heridas y fatiga, destino, humanidad y estrés, dones y maná, hojas de vehículo, retratos propios para PNJ y vehículos, y **36 compendios** para las tres ambientaciones.
+- **Incluye:** tiradas 2D6 + habilidad con grados de éxito y pifias, momentos de iniciativa y acciones de combate, heridas y fatiga, destino, humanidad y estrés, dones y maná, hojas de vehículo, retratos propios para PNJ y vehículos, importación de personajes en JSON y **45 compendios** para las tres ambientaciones (con los volúmenes de criaturas, el manual de equipo y vehículos, la magia vanciana, los objetos mágicos y el combate avanzado de CdB Engine).
 - **Tipos de actor:** Personaje, PNJ y Vehículo.
 - **Manifiesto:**
   ```
@@ -131,6 +135,23 @@ Sistema para *Vieja Escuela* (edición revisada) y sus trece juegos hermanos, co
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/viejaescuela-foundryvtt) · [Documentación](https://github.com/elfonochasis/viejaescuela-foundryvtt#readme) · [Versiones](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases) · [Incidencias](https://github.com/elfonochasis/viejaescuela-foundryvtt/issues)
 - **Licencia:** contenido de juego bajo Open Game License 1.0a y las licencias de cada juego.
+
+---
+
+## Dark Explorers TV
+
+Sistema **no oficial** para *Dark Explorers TV* (DETV), el juego narrativo de terror paranormal de Jesús Muñoz / perversod20. Estética de expediente policial y cámara de visión nocturna, entre Phasmophobia y Expediente Warren. Juega con las reglas del manual por defecto; los extras se activan uno a uno.
+
+- **Fichas:** investigador (PV como electrocardiograma, EM como medidor EMF), fantasma con fases y filtros de cámara, canal de YouVideo con suscriptores y diario de pruebas que deduce los entes compatibles, PNJ y testigos.
+- **Para el productor:** las lecturas de los gadgets (EMF, temperatura, LEDs, voces, spiritbox…) quedan pendientes hasta que las activa; sala de control con PV y EM del grupo, susurros privados y dispositivos desplegados.
+- **En la mesa:** caza interactiva con cuenta atrás, reloj REC, efectos sincronizados con sonido (con modo suave para la fotosensibilidad) y chat del directo con público simulado, el chat real de tu canal de **Twitch** o ambos.
+- **Compendios (13):** manual de referencia y guía del productor, el caso «Canción de cuna», 6 arquetipos, 39 gadgets, 6 investigadores pregenerados, bestiario original y 30 entes al estilo Phasmophobia, tablas aleatorias y macros.
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_darkexplorers) · [Documentación](https://github.com/elfonochasis/foundryvtt_darkexplorers#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_darkexplorers/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_darkexplorers/issues)
+- **Licencia:** *Dark Explorers TV* © Jesús Muñoz (perversod20), CC BY-NC-SA 4.0; la adaptación usa la misma licencia. *Phasmophobia* es una marca de Kinetic Games.
 
 ---
 
@@ -191,9 +212,11 @@ Módulo **agnóstico al sistema** y modular: cada parte se activa o desactiva po
 
 ---
 
-## Comunidad
+## Soporte y comunidad
 
-Dudas y comentarios en el [servidor de Discord de Foundry VTT en español](https://discord.com/invite/BpAn2DE3cq) o en las incidencias del repositorio de cada sistema o módulo.
+Cada sistema y módulo trae dentro de Foundry un apartado **Soporte y otros sistemas** (en *Configurar ajustes* y en la pestaña de ajustes de la barra lateral). Desde ahí se puede abrir una incidencia en su repositorio con las versiones ya rellenadas o escribir a [elfonochasis@gmail.com](mailto:elfonochasis@gmail.com).
+
+Dudas y comentarios también en el [servidor de Discord de Foundry VTT en español](https://discord.com/invite/BpAn2DE3cq).
 
 ## Aviso
 
