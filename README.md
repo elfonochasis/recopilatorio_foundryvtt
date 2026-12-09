@@ -12,7 +12,7 @@ Sistemas de juego y módulos para [Foundry Virtual Tabletop](https://foundryvtt.
 | [CdB Engine · Walküre · Peacemaker](#cdb-engine--walküre--peacemaker) | `cdb-engine` | CdB Engine genérico, Walküre (con Sturm und Drang) y Peacemaker | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_walkure?label=)](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest) |
 | [Hardboiled](#hardboiled) | `hardboiled` | Hardboiled (The Maltese Falcon System) | v13 | es, en | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hardboiled?label=)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest) |
 | [Vieja Escuela](#vieja-escuela) | `vieja-escuela` | Vieja Escuela (revisada) y 13 juegos derivados | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/viejaescuela-foundryvtt?label=)](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest) |
-| [Hermanos de Sangre](#hermanos-de-sangre) | `hermanos-de-sangre` | Hermanos de Sangre y sus hacks Hard Boiled, Blood of the Yakuza y A la deriva | v13 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hermanosdesangre?label=)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest) |
+| [Hermanos de Sangre](#hermanos-de-sangre) | `hermanos-de-sangre` | Hermanos de Sangre y sus hacks Hard Boiled, Blood of the Yakuza y A la deriva | v13 – v14 | es | [![versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hermanosdesangre?label=)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest) |
 | [Hitos](#hitos) | `hitos` | Hitos: Guía Genérica y 7 juegos de Nosolorol | v13 – v14 | es, en, fr, ca | [![versión](https://img.shields.io/github/v/release/elfonochasis/Sistema-Hitos-Foundry-VTT?label=)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest) |
 
 ### Módulos
@@ -138,7 +138,7 @@ Sistema para *Vieja Escuela* (edición revisada) y sus trece juegos hermanos, co
 
 <p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-expediente.webp" alt="Hermanos de Sangre: hoja de servicio y tarjetas de chat" width="720"></p>
 
-Sistema para *Hermanos de Sangre* (The Hills Press), el juego de rol de operaciones especiales, y sus hacks. El DJ elige la ambientación del mundo y hojas, chat, diálogos y pausa cambian de identidad: hoja de servicio militar, neón de Kowloon o washi e irezumi.
+Sistema para *Hermanos de Sangre* (The Hills Press), el juego de rol de operaciones especiales, y sus hacks. El DJ elige la ambientación del mundo y hojas, chat, diálogos y pausa cambian de identidad: la hoja de personaje del manual, neón de Kowloon o washi e irezumi.
 
 - **Ambientaciones:** Hermanos de Sangre (base), Hard Boiled (cine de acción de Hong Kong) y Blood of the Yakuza; *A la deriva* (estrés y trauma) se activa aparte y combina con todas.
 - **Incluye:** hojas con navegación vertical (personaje, PNJ, vehículo y objetos), Resolver la Situación con Dificultad y probabilidad en vivo, Efectos, daño con dados agrupados, Drama, reglas de John Woo, Jackie Chan, Chow Yun Fat, Johnny Wong, Tsui Hark/«Beat» Takeshi y Ringo Lam/Takashi Miike, hemorragia y fuego por asaltos, persecuciones y maniobras de vehículos, asistente de reclutamiento, generador de contactos KAG, Mesa del DJ y **23 compendios** (entrenamientos, habilidades, armas, equipo, 33 vehículos, PNJ, tablas, referencia y macros).
