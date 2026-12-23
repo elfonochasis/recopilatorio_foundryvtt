@@ -14,12 +14,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/marca-del-este.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png",
-      "version": "0.15.78",
+      "version": "0.15.82",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-22"
+      "publicado": "2026-12-23"
     },
     {
       "id": "cdb-engine",
@@ -31,12 +31,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/cdb-engine.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/expediente.webp",
-      "version": "2.0.12",
+      "version": "2.0.13",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-09"
+      "publicado": "2026-12-23"
     },
     {
       "id": "hardboiled",
@@ -65,12 +65,12 @@
       "manifiesto": "https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/vieja-escuela.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/viejaescuela-foundryvtt/main/docs/capturas/oeste.png",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-09"
+      "publicado": "2026-12-23"
     },
     {
       "id": "dark-explorers",
@@ -81,12 +81,12 @@
       "resumen_en": "Live-streamed paranormal horror: investigators, producer-controlled gadgets, interactive hunts, camera effects and a simulated or Twitch live chat.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/dark-explorers.zip",
-      "version": "1.4.5",
+      "version": "1.4.6",
       "foundry": {
         "minimum": "13",
         "verified": "14.371"
       },
-      "publicado": "2026-12-09"
+      "publicado": "2026-12-23"
     },
     {
       "id": "hermanos-de-sangre",
@@ -98,12 +98,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/hermanos-de-sangre.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-expediente.webp",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-09"
+      "publicado": "2026-12-23"
     },
     {
       "id": "enlaoscuridad",
@@ -115,12 +115,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/enlaoscuridad.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_enlaoscuridad/main/docs/img/hoja-personaje.png",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-09"
+      "publicado": "2026-12-23"
     },
     {
       "id": "hitos",
@@ -132,12 +132,12 @@
       "manifiesto": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/hitos.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/gallery.webp",
-      "version": "2.2.5",
+      "version": "2.2.6",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-09"
+      "publicado": "2026-12-23"
     },
     {
       "id": "adventure-forge",
@@ -149,7 +149,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_modulo_adventureforge/main/docs/screenshots/panel-inicio.webp",
-      "version": "2.5.0",
+      "version": "2.5.1",
       "foundry": {
         "minimum": "13",
         "verified": "14"
