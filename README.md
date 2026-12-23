@@ -2,7 +2,7 @@
 
 # Recopilatorio de sistemas y módulos para Foundry VTT
 
-Sistemas de juego, módulos y herramientas para [Foundry Virtual Tabletop](https://foundryvtt.com) creados por [elfonochasis](https://github.com/elfonochasis). Todo está en español, funciona en **Foundry v13 y v14** y se publica solo en GitHub Releases: instalas una vez con el manifiesto y Foundry te avisa de cada versión nueva.
+Sistemas de juego y módulos para [Foundry Virtual Tabletop](https://foundryvtt.com) creados por [elfonochasis](https://github.com/elfonochasis). Todo está en español, funciona en **Foundry v13 y v14** y se publica solo en GitHub Releases: instalas una vez con el manifiesto y Foundry te avisa de cada versión nueva.
 
 Las etiquetas de versión, compatibilidad y descargas se actualizan solas con cada release.
 
@@ -26,12 +26,6 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | Módulo | Qué hace | Versión | Foundry | Descargas | Idiomas |
 |---|---|---|---|---|---|
 | [Adventure Forge · Forja de Aventuras](#adventure-forge--forja-de-aventuras) | Para cualquier sistema: misiones, tiendas, cofres y botín, facciones, economía viva, relojes, calendarios, recursos, construcción de dominios y redes de personajes. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_modulo_adventureforge?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_modulo_adventureforge%2Fmain%2Fmodule.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_modulo_adventureforge/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases) | es, en |
-
-### Herramientas
-
-| Herramienta | Qué hace | Versión | Descargas |
-|---|---|---|---|
-| [marca2foundry](#marca2foundry) | Programa para Windows, macOS y Linux que convierte una aventura en PDF de la Marca del Este en un módulo de Foundry con diarios, PNJ, objetos, tablas y escenas, y descarga las del Códex de la Marca. | [![v](https://img.shields.io/github/v/release/elfonochasis/marcadeleste_pdf2modulo?label=&color=2b6cb0)](https://github.com/elfonochasis/marcadeleste_pdf2modulo/releases/latest) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/marcadeleste_pdf2modulo/total?label=&color=4c9a2a)](https://github.com/elfonochasis/marcadeleste_pdf2modulo/releases) |
 
 ## Cómo instalar
 
@@ -65,7 +59,6 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | Módulo | Manifiesto (`module.json`) | Paquete (`.zip`) |
 |---|---|---|
 | Adventure Forge | `https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.json` | [module.zip](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.zip) |
-
 
 **Catálogo en JSON:** [`catalogo.json`](catalogo.json) reúne todos los paquetes con su manifiesto, su descarga y la última versión publicada. Una acción lo actualiza cada día, y los propios sistemas lo leen para mostrar *Más sistemas y módulos* dentro de Foundry.
 
@@ -273,22 +266,6 @@ Módulo para **cualquier sistema** que añade todo lo que rodea a la aventura: l
   https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.json
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge) · [Documentación y guías](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/issues)
-
----
-
-# Herramientas
-
-## marca2foundry
-
-[![Versión](https://img.shields.io/github/v/release/elfonochasis/marcadeleste_pdf2modulo?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/marcadeleste_pdf2modulo/releases/latest) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/marcadeleste_pdf2modulo/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/marcadeleste_pdf2modulo/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/marcadeleste_pdf2modulo?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/marcadeleste_pdf2modulo/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/marcadeleste_pdf2modulo?label=incidencias)](https://github.com/elfonochasis/marcadeleste_pdf2modulo/issues)
-
-Programa de escritorio que convierte una aventura en PDF de **Aventuras en la Marca del Este** o **Crónicas de la Marca** en un **módulo de Foundry** para el sistema [La Marca del Este](#la-marca-del-este). Todo ocurre en tu ordenador, desde una página en el navegador.
-
-- **Qué genera:** un módulo con la aventura lista para importar de un clic: diarios por capítulo con el texto para leer en voz alta, fichas de PNJ y criaturas, objetos mágicos enlazados al compendio del sistema, tablas aleatorias, escenas con pines de zona y tokens de los encuentros, y un diario para el narrador con lo que conviene revisar.
-- **Códex de la Marca:** catálogo de todas las aventuras publicadas en codexdelamarca.com, con filtros, aviso de las nuevas y botón para descargar y convertir.
-- **Mundos listos para jugar:** crea un mundo de Foundry con la aventura ya cargada, o una biblioteca con varias aventuras en un solo módulo.
-- **Instalación:** ejecutables para Windows y macOS sin instalar nada más, o desde el código con Python y Node. Se actualiza solo desde la propia aplicación.
-- **Enlaces:** [Repositorio](https://github.com/elfonochasis/marcadeleste_pdf2modulo) · [Documentación](https://github.com/elfonochasis/marcadeleste_pdf2modulo#readme) · [Descargas](https://github.com/elfonochasis/marcadeleste_pdf2modulo/releases/latest) · [Incidencias](https://github.com/elfonochasis/marcadeleste_pdf2modulo/issues)
 
 ---
 

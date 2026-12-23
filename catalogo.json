@@ -155,17 +155,6 @@
         "verified": "14"
       },
       "publicado": "2026-12-23"
-    },
-    {
-      "id": "marca2foundry",
-      "tipo": "herramienta",
-      "titulo": "marca2foundry",
-      "repo": "https://github.com/elfonochasis/marcadeleste_pdf2modulo",
-      "resumen": "Programa para Windows, macOS y Linux que convierte una aventura en PDF de la Marca del Este en un módulo de Foundry con diarios, PNJ, objetos, tablas y escenas, y descarga las del Códex de la Marca.",
-      "resumen_en": "Windows, macOS and Linux app that turns a Marca del Este PDF adventure into a Foundry module with journals, NPCs, items, tables and scenes, and downloads adventures from the Códex de la Marca.",
-      "version": "2.0.0",
-      "foundry": null,
-      "publicado": "2026-12-14"
     }
   ]
 }

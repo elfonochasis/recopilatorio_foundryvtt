@@ -1,6 +1,6 @@
 /**
  * Actualiza catalogo.json con la versión publicada, la compatibilidad de Foundry y la
- * fecha de la última release de cada sistema, módulo y herramienta.
+ * fecha de la última release de cada sistema y módulo.
  *
  * Uso: node tools/actualizar-catalogo.mjs
  * (La acción «Actualizar catálogo» lo ejecuta cada día y al cambiar el catálogo.)

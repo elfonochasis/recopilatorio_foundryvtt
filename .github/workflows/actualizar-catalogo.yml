@@ -1,6 +1,6 @@
 name: Actualizar catálogo
 
-# Lee la última versión publicada de cada sistema, módulo y herramienta y la guarda
+# Lee la última versión publicada de cada sistema y módulo y la guarda
 # en catalogo.json, que es lo que muestran los paquetes dentro de Foundry en
 # «Más sistemas y módulos».
 on:
