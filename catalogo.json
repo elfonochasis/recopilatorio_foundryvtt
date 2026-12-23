@@ -19,7 +19,7 @@
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": null
+      "publicado": "2026-12-22"
     },
     {
       "id": "cdb-engine",
@@ -36,7 +36,7 @@
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": null
+      "publicado": "2026-12-09"
     },
     {
       "id": "hardboiled",
@@ -53,7 +53,7 @@
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": null
+      "publicado": "2026-12-09"
     },
     {
       "id": "vieja-escuela",
@@ -70,7 +70,7 @@
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": null
+      "publicado": "2026-12-09"
     },
     {
       "id": "dark-explorers",
@@ -86,7 +86,7 @@
         "minimum": "13",
         "verified": "14.371"
       },
-      "publicado": null
+      "publicado": "2026-12-09"
     },
     {
       "id": "hermanos-de-sangre",
@@ -103,7 +103,7 @@
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": null
+      "publicado": "2026-12-09"
     },
     {
       "id": "enlaoscuridad",
@@ -120,7 +120,7 @@
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": null
+      "publicado": "2026-12-09"
     },
     {
       "id": "hitos",
@@ -137,7 +137,7 @@
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": null
+      "publicado": "2026-12-09"
     },
     {
       "id": "adventure-forge",
@@ -154,7 +154,7 @@
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": null
+      "publicado": "2026-12-23"
     },
     {
       "id": "marca2foundry",
@@ -163,9 +163,9 @@
       "repo": "https://github.com/elfonochasis/marcadeleste_pdf2modulo",
       "resumen": "Programa para Windows, macOS y Linux que convierte una aventura en PDF de la Marca del Este en un módulo de Foundry con diarios, PNJ, objetos, tablas y escenas, y descarga las del Códex de la Marca.",
       "resumen_en": "Windows, macOS and Linux app that turns a Marca del Este PDF adventure into a Foundry module with journals, NPCs, items, tables and scenes, and downloads adventures from the Códex de la Marca.",
-      "version": null,
+      "version": "2.0.0",
       "foundry": null,
-      "publicado": null
+      "publicado": "2026-12-14"
     }
   ]
 }
