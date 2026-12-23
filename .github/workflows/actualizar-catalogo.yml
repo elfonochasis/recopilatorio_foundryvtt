@@ -1,0 +1,49 @@
+name: Actualizar catálogo
+
+# Lee la última versión publicada de cada sistema, módulo y herramienta y la guarda
+# en catalogo.json, que es lo que muestran los paquetes dentro de Foundry en
+# «Más sistemas y módulos».
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - catalogo.json
+      - tools/actualizar-catalogo.mjs
+      - .github/workflows/actualizar-catalogo.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-catalogo
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Leer las versiones publicadas
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node tools/actualizar-catalogo.mjs
+
+      - name: Guardar cambios
+        run: |
+          if git diff --quiet -- catalogo.json; then
+            echo "Sin cambios en el catálogo."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalogo.json
+          git commit -m "Catálogo: versiones actualizadas"
+          git push

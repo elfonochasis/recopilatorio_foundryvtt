@@ -1,0 +1,171 @@
+{
+  "autor": "elfonochasis",
+  "recopilatorio": "https://github.com/elfonochasis/recopilatorio_foundryvtt",
+  "kofi": "https://ko-fi.com/elfonochasis",
+  "actualizado": "2026-12-23",
+  "paquetes": [
+    {
+      "id": "marca-del-este",
+      "tipo": "system",
+      "titulo": "La Marca del Este",
+      "repo": "https://github.com/elfonochasis/foundryvtt_marcadeleste",
+      "resumen": "Aventuras en la Marca del Este (Caja Roja), Crónicas de la Marca y la Marca Estelar en un solo sistema, con asistente de creación, subida de nivel, importadores, resumen de sesión y 47 compendios.",
+      "resumen_en": "Aventuras en la Marca del Este (Red Box), Crónicas de la Marca and Marca Estelar in one system, with a character wizard, level-up, importers, session recap and 47 compendiums.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/marca-del-este.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png",
+      "version": "0.15.78",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": null
+    },
+    {
+      "id": "cdb-engine",
+      "tipo": "system",
+      "titulo": "CdB Engine · Walküre · Peacemaker",
+      "repo": "https://github.com/elfonochasis/foundryvtt_walkure",
+      "resumen": "El motor 2D6 de CdB Engine con tres ambientaciones: fantasía y ciencia ficción genéricas, Walküre (con Sturm und Drang) y el Salvaje Oeste de Peacemaker. 45 compendios.",
+      "resumen_en": "The 2D6 CdB Engine with three settings: generic fantasy and sci-fi, Walküre (with Sturm und Drang) and Peacemaker's Wild West. 45 compendiums.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/cdb-engine.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/expediente.webp",
+      "version": "2.0.12",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": null
+    },
+    {
+      "id": "hardboiled",
+      "tipo": "system",
+      "titulo": "Hardboiled",
+      "repo": "https://github.com/elfonochasis/foundryvtt_hardboiled",
+      "resumen": "Investigación noir de los años 30 con The Maltese Falcon System: D100, dotes investigativas, arsenal, persecuciones y atención policial, en una hoja de expediente policial.",
+      "resumen_en": "1930s noir investigation with The Maltese Falcon System: D100, investigative gifts, arsenal, chases and police heat, on a police-file sheet.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/hardboiled.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/portada.jpg",
+      "version": "1.1.8",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": null
+    },
+    {
+      "id": "vieja-escuela",
+      "tipo": "system",
+      "titulo": "Vieja Escuela",
+      "repo": "https://github.com/elfonochasis/viejaescuela-foundryvtt",
+      "resumen": "Vieja Escuela revisada y sus trece juegos hermanos (Pulp, Salvaje Oeste, Cyberpunk, Zombies, Cosmophobia…), cada uno con su aspecto y sus reglas, 125 compendios y la Forja para crear los tuyos.",
+      "resumen_en": "Vieja Escuela (revised) and its thirteen sibling games (Pulp, Wild West, Cyberpunk, Zombies, Cosmophobia…), each with its own look and rules, 125 compendiums and the Forge to make your own.",
+      "manifiesto": "https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/vieja-escuela.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/viejaescuela-foundryvtt/main/docs/capturas/oeste.png",
+      "version": "1.0.9",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": null
+    },
+    {
+      "id": "dark-explorers",
+      "tipo": "system",
+      "titulo": "Dark Explorers TV",
+      "repo": "https://github.com/elfonochasis/foundryvtt_darkexplorers",
+      "resumen": "Terror paranormal retransmitido en directo: investigadores, gadgets que controla el productor, caza interactiva, efectos de cámara y chat del directo simulado o de Twitch.",
+      "resumen_en": "Live-streamed paranormal horror: investigators, producer-controlled gadgets, interactive hunts, camera effects and a simulated or Twitch live chat.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/dark-explorers.zip",
+      "version": "1.4.5",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14.371"
+      },
+      "publicado": null
+    },
+    {
+      "id": "hermanos-de-sangre",
+      "tipo": "system",
+      "titulo": "Hermanos de Sangre",
+      "repo": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre",
+      "resumen": "Operaciones especiales con Hermanos de Sangre y sus hacks Hard Boiled, Blood of the Yakuza y A la deriva: Resolver la Situación, Drama, persecuciones y 23 compendios.",
+      "resumen_en": "Special operations with Hermanos de Sangre and its hacks Hard Boiled, Blood of the Yakuza and A la deriva: Resolve the Situation, Drama, chases and 23 compendiums.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/hermanos-de-sangre.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-expediente.webp",
+      "version": "1.0.4",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": null
+    },
+    {
+      "id": "enlaoscuridad",
+      "tipo": "system",
+      "titulo": "En la oscuridad",
+      "repo": "https://github.com/elfonochasis/foundryvtt_enlaoscuridad",
+      "resumen": "Ciencia ficción transhumanista: fundas corporales, portales y vestigios alienígenas. 2D6 + atributo, panel del Director, ataques de PNJ sin dados y la aventura Centinela.",
+      "resumen_en": "Transhumanist sci-fi: body sleeves, portals and alien relics. 2D6 + attribute, GM panel, diceless NPC attacks and the Centinela adventure.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/enlaoscuridad.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_enlaoscuridad/main/docs/img/hoja-personaje.png",
+      "version": "1.0.3",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": null
+    },
+    {
+      "id": "hitos",
+      "tipo": "system",
+      "titulo": "Hitos",
+      "repo": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT",
+      "resumen": "El sistema Hitos de Nosolorol para sus ocho juegos (Guía Genérica, Cultos Innombrables, 2084, Trauma Unit, Unrealms…), con tema visual propio para cada uno. En español, inglés, francés y catalán.",
+      "resumen_en": "Nosolorol's Hitos system for its eight games (Generic Guide, Cultos Innombrables, 2084, Trauma Unit, Unrealms…), each with its own theme. In Spanish, English, French and Catalan.",
+      "manifiesto": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/hitos.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/gallery.webp",
+      "version": "2.2.5",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": null
+    },
+    {
+      "id": "adventure-forge",
+      "tipo": "module",
+      "titulo": "Adventure Forge · Forja de Aventuras",
+      "repo": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge",
+      "resumen": "Para cualquier sistema: misiones, tiendas, cofres y botín, facciones, economía viva, relojes, calendarios, recursos, construcción de dominios y redes de personajes.",
+      "resumen_en": "For any system: quests, shops, chests and loot, factions, a living economy, clocks, calendars, resources, domain building and character networks.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_modulo_adventureforge/main/docs/screenshots/panel-inicio.webp",
+      "version": "2.5.0",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": null
+    },
+    {
+      "id": "marca2foundry",
+      "tipo": "herramienta",
+      "titulo": "marca2foundry",
+      "repo": "https://github.com/elfonochasis/marcadeleste_pdf2modulo",
+      "resumen": "Programa para Windows, macOS y Linux que convierte una aventura en PDF de la Marca del Este en un módulo de Foundry con diarios, PNJ, objetos, tablas y escenas, y descarga las del Códex de la Marca.",
+      "resumen_en": "Windows, macOS and Linux app that turns a Marca del Este PDF adventure into a Foundry module with journals, NPCs, items, tables and scenes, and downloads adventures from the Códex de la Marca.",
+      "version": null,
+      "foundry": null,
+      "publicado": null
+    }
+  ]
+}
