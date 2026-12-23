@@ -1,8 +1,8 @@
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B83H7BQ)
+
 # Recopilatorio de sistemas y módulos para Foundry VTT
 
 Sistemas de juego, módulos y herramientas para [Foundry Virtual Tabletop](https://foundryvtt.com) creados por [elfonochasis](https://github.com/elfonochasis). Todo está en español, funciona en **Foundry v13 y v14** y se publica solo en GitHub Releases: instalas una vez con el manifiesto y Foundry te avisa de cada versión nueva.
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B83H7BQ)
 
 Las etiquetas de versión, compatibilidad y descargas se actualizan solas con cada release.
 
