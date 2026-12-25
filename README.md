@@ -20,12 +20,14 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | [Hermanos de Sangre](#hermanos-de-sangre) | Operaciones especiales con Hermanos de Sangre y sus hacks Hard Boiled, Blood of the Yakuza y A la deriva: Resolver la Situación, Drama, persecuciones y 23 compendios. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hermanosdesangre?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_hermanosdesangre%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_hermanosdesangre/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases) | es |
 | [En la oscuridad](#en-la-oscuridad) | Ciencia ficción transhumanista: fundas corporales, portales y vestigios alienígenas. 2D6 + atributo, panel del Director, ataques de PNJ sin dados y la aventura Centinela. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_enlaoscuridad?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_enlaoscuridad%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_enlaoscuridad/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases) | es, en |
 | [Hitos](#hitos) | El sistema Hitos de Nosolorol para sus ocho juegos (Guía Genérica, Cultos Innombrables, 2084, Trauma Unit, Unrealms…), con tema visual propio para cada uno. En español, inglés, francés y catalán. | [![v](https://img.shields.io/github/v/release/elfonochasis/Sistema-Hitos-Foundry-VTT?label=&color=2b6cb0)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2FSistema-Hitos-Foundry-VTT%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/Sistema-Hitos-Foundry-VTT/total?label=&color=4c9a2a)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases) | es, en, fr, ca |
+| [Gaslands: Repostado](#gaslands-repostado) | Combate de coches postapocalíptico con *Gaslands: Repostado*: escuderías y patrocinadores, taller, plantillas de movimiento a escala real, dados de derrape, colisiones, votos de la audiencia, escenarios, campañas y rivales automáticos. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_gaslands?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_gaslands%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_gaslands) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_gaslands/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_gaslands/releases) | es, en |
+| [Fox One: Air Combat Wargame](#fox-one-air-combat-wargame) | Combate aéreo con *Fox One: Air Combat Wargame*: abanico de maniobras con su probabilidad, conos de ataque, misiles en vuelo, enemigos automáticos (PvE), bots para PvP y campaña. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_foxone?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_foxone/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_foxone%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_foxone) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_foxone/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_foxone/releases) | es, en |
 
 ### Módulos
 
 | Módulo | Qué hace | Versión | Foundry | Descargas | Idiomas |
 |---|---|---|---|---|---|
-| [Adventure Forge · Forja de Aventuras](#adventure-forge--forja-de-aventuras) | Para cualquier sistema: misiones, tiendas, cofres y botín, facciones, economía viva, relojes, calendarios, recursos, construcción de dominios y redes de personajes. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_modulo_adventureforge?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_modulo_adventureforge%2Fmain%2Fmodule.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_modulo_adventureforge/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases) | es, en |
+| [Adventure Forge · Forja de Aventuras](#adventure-forge--forja-de-aventuras) | Para cualquier sistema: misiones, tiendas, cofres y botín, facciones, economía y mundo vivo, calendarios, recursos, artesanía, exploración con niebla de guerra y reinos al estilo 4X con ciudades, corte y ejércitos. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_modulo_adventureforge?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_modulo_adventureforge%2Fmain%2Fmodule.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_modulo_adventureforge/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases) | es, en |
 
 ## Cómo instalar
 
@@ -55,6 +57,8 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | Hermanos de Sangre | `https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/system.json` | [hermanos-de-sangre.zip](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/hermanos-de-sangre.zip) |
 | En la oscuridad | `https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/system.json` | [enlaoscuridad.zip](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/enlaoscuridad.zip) |
 | Hitos | `https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json` | [hitos.zip](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/hitos.zip) |
+| Gaslands: Repostado | `https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/system.json` | [gaslands.zip](https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/gaslands.zip) |
+| Fox One | `https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/system.json` | [fox-one.zip](https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/fox-one.zip) |
 
 | Módulo | Manifiesto (`module.json`) | Paquete (`.zip`) |
 |---|---|---|
@@ -242,6 +246,50 @@ Implementación del **sistema Hitos** de Nosolorol. Un único sistema sirve para
 
 ---
 
+## Gaslands: Repostado
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_gaslands?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_gaslands%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_gaslands) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_gaslands/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_gaslands/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_gaslands?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_gaslands/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_gaslands?label=incidencias)](https://github.com/elfonochasis/foundryvtt_gaslands/issues)
+
+Sistema **no oficial** para jugar a *Gaslands: Repostado* (HT Publishers), el wargame de carreras y combate de coches en un mundo postapocalíptico. Cada jugador lleva una escudería, la equipa en el taller y sale a la pista a escala real, donde el sistema mide, mueve y resuelve. Hace falta el manual: aquí solo hay valores de juego y resúmenes breves con su página.
+
+- **Antes de la carrera:** escuderías con patrocinador, compra de vehículos y taller con armas, mejoras y ventajas; coste, casillas y restricciones se comprueban solos.
+- **En la pista:** las 9 plantillas de movimiento y la de patinazo con las medidas del manual, marchas, dados de derrape con sus caras, ataques con arco, alcance y cobertura medidos sobre la escena, colisiones, pérdidas de control, siniestros y explosiones.
+- **Dirección de carrera:** barra de turno que dice a quién le toca y qué falta, votos de la audiencia, pole, preparación automática de los **12 escenarios** del manual y recuento de sus condiciones de victoria.
+- **Rivales automáticos** en tres dificultades, que se pueden pasar a una persona y al revés en plena carrera.
+- **Campaña:** botín, abolladuras, lesiones, desventaja y sabotaje.
+- **Compendios (10):** vehículos, escenografía y marcadores, armamento, mejoras y remolques, ventajas, patrocinadores, lesiones, reglas y escenarios, tablas y macros.
+- **ID:** `gaslands`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_gaslands) · [Documentación](https://github.com/elfonochasis/foundryvtt_gaslands#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_gaslands/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_gaslands/issues)
+- **Créditos:** *Gaslands* es un juego de Mike Hutchinson (Planet Smasher Games), publicado por Osprey Games y en español por HT Publishers. Proyecto sin afiliación ni respaldo de los editores.
+
+---
+
+## Fox One: Air Combat Wargame
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_foxone?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_foxone/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_foxone%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_foxone) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_foxone/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_foxone/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_foxone?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_foxone/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_foxone?label=incidencias)](https://github.com/elfonochasis/foundryvtt_foxone/issues)
+
+Sistema **no oficial** para *Fox One: Air Combat Wargame* (Last Bullet Games), el wargame de combate aéreo moderno. Cubre las modalidades PvE, PvP (Alpha 1.2) y Campaña, con un Panel de Misión que lleva la ronda, las fases, las activaciones y los misiles en rumbo.
+
+- **Vuelo sobre el mapa:** al seleccionar un caza aparece el abanico de plantillas de su velocidad con el porcentaje de éxito de cada una, el cono de ataque resultante y qué pasa si fallas. En PvP no se muestra nada hasta declarar la maniobra, como pide el reglamento.
+- **Cabina:** marca un blanco y la hoja muestra el porcentaje de cada arma o por qué no puede disparar; contramedidas, daño crítico y misiles que siguen su rumbo.
+- **Enemigos automáticos (PvE):** los Activos No Jugadores siguen la secuencia y los patrones de comportamiento del reglamento, a mano, solo movimiento o movimiento y cabina.
+- **Bots para PvP:** escuadrones de 4 cazas que cumplen la modalidad y el escenario; cualquier caza puede pasar a bot y volver a un jugador.
+- **Misiones:** Batalla Libre generada o Misiones Oficiales desplegadas, con las Áreas de Operaciones a escala de la peana de 20 mm.
+- **Compendios (5):** cazas de *Alas de Acero*, Activos No Jugadores, armamento, Áreas de Operaciones, y referencia rápida y misiones.
+- **ID:** `fox-one`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_foxone) · [Documentación](https://github.com/elfonochasis/foundryvtt_foxone#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_foxone/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_foxone/issues)
+- **Créditos:** *Fox One: Air Combat Wargame*, ilustraciones y mapas © Last Bullet Games. Ilustraciones de aviones a través de Avioteca Táctica. Proyecto de aficionados sin afiliación.
+
+---
+
 # Módulos
 
 ## Adventure Forge · Forja de Aventuras
@@ -250,14 +298,17 @@ Implementación del **sistema Hitos** de Nosolorol. Un único sistema sirve para
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_modulo_adventureforge?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_modulo_adventureforge%2Fmain%2Fmodule.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_modulo_adventureforge/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_modulo_adventureforge?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_modulo_adventureforge?label=incidencias)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/issues)
 
-Módulo para **cualquier sistema** que añade todo lo que rodea a la aventura: lo que se compra, lo que se encuentra, lo que se encarga y lo que pasa en el mundo mientras tanto. Cada parte se activa o desactiva por separado y lo desactivado no carga nada. Trae adaptadores nativos para D&D 5e, Pathfinder 2e, La Marca del Este, Vieja Escuela e Hitos, que leen el dinero, los precios, la XP y las tiradas de cada sistema; con cualquier otro funciona mediante el adaptador genérico.
+Módulo para **cualquier sistema** que añade todo lo que rodea a la aventura: lo que se compra, lo que se encuentra, lo que se encarga y lo que pasa en el mundo mientras tanto, hasta llevar un reino entero con sus ciudades, su corte y sus ejércitos. Cada parte se activa o desactiva por separado y lo desactivado no carga nada. Trae adaptadores nativos para D&D 5e, Pathfinder 2e, La Marca del Este, Vieja Escuela e Hitos, que leen el dinero, los precios, la XP y las tiradas de cada sistema; con cualquier otro funciona mediante el adaptador genérico.
 
 - **Misiones:** estados, objetivos con contador y disparadores automáticos, cadenas, desenlaces con recompensas propias, plazos en días de juego, marcadores «!» y «?» sobre quien la encarga, rastreador y tablón de anuncios.
 - **Tiendas:** carrito, trueque, servicios, encargos, regateo, precios según reputación, eventos y región del mercado, horario y reabastecimiento automático.
 - **Contenedores y botín:** cerraduras, trampas, mímicos, objetos ocultos, cadáveres saqueables, alijo del grupo y reparto (incluido necesidad/codicia); tablas con pesos, condiciones, simulador y presupuesto de botín.
-- **Mundo vivo:** economía simulada por mercados, relojes de facción, construcción de dominios y redes de personajes (árboles genealógicos y redes de influencia).
+- **Reinos y guerra:** mapas de territorios al estilo 4X con ciudades, adyacencia, influencia y amenazas; corte con cargos, malestar y sucesos; ejércitos que se reclutan, mantienen y marchan, simulador de batallas, asedios, estratagemas y edictos.
+- **Exploración y viajes:** niebla de guerra, lugares de interés, transportes, perderse, persecuciones, viento en el mar y mapas del mundo listos (La Marca del Este y la Costa de la Espada) o convertidos desde un mapa propio.
+- **Mundo vivo:** el mundo se mueve solo entre sesiones, con acontecimientos del mundo, del grupo y de cada personaje, economía simulada por mercados, relojes de facción, construcción de dominios, familias y redes de influencia.
+- **Artesanía y oficios:** recolección, despiece de criaturas, proyectos de artesanía con materiales y calidad, herrería, cocina, alquimia por esencias, venenos, gremios y desgaste del equipo.
 - **Tiempo y recursos:** calendarios personalizados con eventos y plazos, barra flotante con fecha, lunas y recursos, y recursos por personaje, grupo, facción o mundo con historial y deshacer.
-- **Más:** banco, fabricación, actividades entre aventuras, rumores, viajes, facciones, relaciones con PNJ, logros, resumen de sesión y buscador rápido (`Mayús+K`).
+- **Más:** banco, actividades entre aventuras, rumores, facciones, relaciones con PNJ, compañeros animales, vasallos y veteranos, tabernas y maldiciones, correo, logros, resumen de sesión, tutoriales con ejemplos que se cargan de un clic y buscador rápido (`Mayús+K`).
 - **Para desarrolladores:** API pública, hooks cancelables, adaptadores propios, temas visuales y plantillas sustituibles.
 - **Requisitos:** hace falta un GM conectado, porque es quien valida las acciones de los jugadores.
 - **ID:** `adventure-forge`

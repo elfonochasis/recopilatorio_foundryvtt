@@ -140,12 +140,44 @@
       "publicado": "2026-12-23"
     },
     {
+      "id": "gaslands",
+      "tipo": "system",
+      "titulo": "Gaslands: Repostado",
+      "repo": "https://github.com/elfonochasis/foundryvtt_gaslands",
+      "resumen": "Combate de coches postapocalíptico con Gaslands: Repostado: escuderías y patrocinadores, taller, plantillas de movimiento a escala real, dados de derrape, colisiones, votos de la audiencia, escenarios, campañas y rivales automáticos.",
+      "resumen_en": "Post-apocalyptic car combat with Gaslands Refuelled: teams and sponsors, workshop, real-scale movement templates, skid dice, collisions, audience votes, scenarios, campaigns and automated rivals.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/gaslands.zip",
+      "version": "1.5.7",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": null
+    },
+    {
+      "id": "fox-one",
+      "tipo": "system",
+      "titulo": "Fox One: Air Combat Wargame",
+      "repo": "https://github.com/elfonochasis/foundryvtt_foxone",
+      "resumen": "Combate aéreo con Fox One: Air Combat Wargame: abanico de maniobras con su probabilidad, conos de ataque, misiles en vuelo, enemigos automáticos (PvE), bots para PvP y campaña.",
+      "resumen_en": "Air combat with Fox One: Air Combat Wargame: manoeuvre fan with success odds, attack cones, missiles in flight, automated enemies (PvE), PvP bots and campaign.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/fox-one.zip",
+      "version": "1.0.3",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": null
+    },
+    {
       "id": "adventure-forge",
       "tipo": "module",
       "titulo": "Adventure Forge · Forja de Aventuras",
       "repo": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge",
-      "resumen": "Para cualquier sistema: misiones, tiendas, cofres y botín, facciones, economía viva, relojes, calendarios, recursos, construcción de dominios y redes de personajes.",
-      "resumen_en": "For any system: quests, shops, chests and loot, factions, a living economy, clocks, calendars, resources, domain building and character networks.",
+      "resumen": "Para cualquier sistema: misiones, tiendas, cofres y botín, facciones, economía y mundo vivo, calendarios, recursos, artesanía, exploración con niebla de guerra y reinos al estilo 4X con ciudades, corte y ejércitos.",
+      "resumen_en": "For any system: quests, shops, chests and loot, factions, a living economy and world, calendars, resources, crafting, fog-of-war exploration and 4X-style kingdoms with cities, courts and armies.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_modulo_adventureforge/main/docs/screenshots/panel-inicio.webp",
