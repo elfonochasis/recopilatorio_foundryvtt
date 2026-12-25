@@ -2,6 +2,8 @@
  * Actualiza catalogo.json con la versión publicada, la compatibilidad de Foundry y la
  * fecha de la última release de cada sistema y módulo.
  *
+ * También añade solos los repositorios nuevos de Foundry del autor (ver descubrir()).
+ *
  * Uso: node tools/actualizar-catalogo.mjs
  * (La acción «Actualizar catálogo» lo ejecuta cada día y al cambiar el catálogo.)
  */
@@ -27,6 +29,43 @@ async function ultimaRelease(repo) {
   const datos = await res.json();
   return { tag: datos.tag_name ?? null, fecha: datos.published_at?.slice(0, 10) ?? null };
 }
+
+// Repositorios nuevos: cualquier repositorio público propio con «foundry» en el nombre
+// cuya última release publique un system.json o module.json entra solo en el catálogo.
+// Para dejar uno fuera, añade su nombre a "excluir" en catalogo.json.
+async function descubrir() {
+  const headers = { ...UA, Accept: "application/vnd.github+json" };
+  if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  const res = await fetch(`https://api.github.com/users/${catalogo.autor}/repos?per_page=100&type=owner`, { headers });
+  if (!res.ok) return console.warn(`✗ No se pudo listar los repositorios (${res.status})`);
+  const conocidos = new Set(catalogo.paquetes.map(p => p.repo.toLowerCase()));
+  const excluir = new Set((catalogo.excluir ?? []).map(n => n.toLowerCase()));
+  for (const r of await res.json()) {
+    if (r.fork || r.archived || r.private || !/foundry/i.test(r.name)) continue;
+    if (conocidos.has(r.html_url.toLowerCase()) || excluir.has(r.name.toLowerCase())) continue;
+    for (const [tipo, archivo] of [["system", "system.json"], ["module", "module.json"]]) {
+      const url = `${r.html_url}/releases/latest/download/${archivo}`;
+      const m = await manifiesto(url).catch(() => null);
+      if (!m?.id) continue;
+      catalogo.paquetes.push({
+        id: m.id,
+        tipo,
+        titulo: m.title ?? r.name,
+        repo: r.html_url,
+        resumen: m.description ?? r.description ?? "",
+        manifiesto: url,
+        descarga: m.download ?? null,
+        version: null,
+        foundry: null,
+        publicado: null
+      });
+      console.log(`+ ${m.id}: nuevo en el catálogo (${r.name})`);
+      break;
+    }
+  }
+}
+
+await descubrir();
 
 let errores = 0;
 for (const p of catalogo.paquetes) {

@@ -66,7 +66,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 |---|---|---|
 | Adventure Forge | `https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.json` | [module.zip](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.zip) |
 
-**Catálogo en JSON:** [`catalogo.json`](catalogo.json) reúne todos los paquetes con su manifiesto, su descarga y la última versión publicada. Una acción lo actualiza cada día, y los propios sistemas lo leen para mostrar *Más sistemas y módulos* dentro de Foundry.
+**Catálogo en JSON:** [`catalogo.json`](catalogo.json) reúne todos los paquetes con su manifiesto, su descarga y la última versión publicada. Una acción lo actualiza cada día y **añade sola cualquier repositorio nuevo de Foundry** con release (para dejar uno fuera, ponlo en `excluir`). Los propios sistemas lo leen para mostrar *Más sistemas y módulos* dentro de Foundry, así que un sistema nuevo aparece en todos sin actualizar ninguno.
 
 ---
 
