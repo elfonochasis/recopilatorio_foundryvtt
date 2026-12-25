@@ -148,7 +148,7 @@
       "resumen_en": "Post-apocalyptic car combat with Gaslands Refuelled: teams and sponsors, workshop, real-scale movement templates, skid dice, collisions, audience votes, scenarios, campaigns and automated rivals.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/gaslands.zip",
-      "version": "1.5.7",
+      "version": "1.5.8",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -170,6 +170,23 @@
         "verified": "14"
       },
       "publicado": "2026-12-25"
+    },
+    {
+      "id": "swd6redux",
+      "tipo": "system",
+      "titulo": "SWD6 Redux",
+      "repo": "https://github.com/elfonochasis/foundryvtt_swd6redux",
+      "resumen": "Aventuras en una galaxia muy, muy lejana con el D6 de SWD6 Redux (REUP): dado salvaje, escalas, heridas, poderes de la Fuerza, vehículos y naves, y los compendios del manual y de Razas de la Galaxia.",
+      "resumen_en": "Adventures in a galaxy far, far away with the SWD6 Redux (REUP) D6 rules: wild die, scales, wounds, Force powers, vehicles and starships, and the compendiums of the core book and Razas de la Galaxia.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/swd6redux.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_swd6redux/main/docs/personaje.webp",
+      "version": "1.0.1",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": null
     },
     {
       "id": "adventure-forge",

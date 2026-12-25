@@ -22,6 +22,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | [Hitos](#hitos) | El sistema Hitos de Nosolorol para sus ocho juegos (Guía Genérica, Cultos Innombrables, 2084, Trauma Unit, Unrealms…), con tema visual propio para cada uno. En español, inglés, francés y catalán. | [![v](https://img.shields.io/github/v/release/elfonochasis/Sistema-Hitos-Foundry-VTT?label=&color=2b6cb0)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2FSistema-Hitos-Foundry-VTT%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/Sistema-Hitos-Foundry-VTT/total?label=&color=4c9a2a)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases) | es, en, fr, ca |
 | [Gaslands: Repostado](#gaslands-repostado) | Combate de coches postapocalíptico con *Gaslands: Repostado*: escuderías y patrocinadores, taller, plantillas de movimiento a escala real, dados de derrape, colisiones, votos de la audiencia, escenarios, campañas y rivales automáticos. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_gaslands?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_gaslands%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_gaslands) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_gaslands/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_gaslands/releases) | es, en |
 | [Fox One: Air Combat Wargame](#fox-one-air-combat-wargame) | Combate aéreo con *Fox One: Air Combat Wargame*: abanico de maniobras con su probabilidad, conos de ataque, misiles en vuelo, enemigos automáticos (PvE), bots para PvP y campaña. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_foxone?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_foxone/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_foxone%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_foxone) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_foxone/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_foxone/releases) | es, en |
+| [SWD6 Redux](#swd6-redux) | Aventuras en una galaxia muy, muy lejana con el D6 de SWD6 Redux (REUP): dado salvaje, escalas, heridas, poderes de la Fuerza, vehículos y naves, y los compendios del manual y de Razas de la Galaxia. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_swd6redux?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_swd6redux%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_swd6redux) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_swd6redux/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases) | es, en |
 
 ### Módulos
 
@@ -59,6 +60,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | Hitos | `https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json` | [hitos.zip](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/hitos.zip) |
 | Gaslands: Repostado | `https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/system.json` | [gaslands.zip](https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/gaslands.zip) |
 | Fox One | `https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/system.json` | [fox-one.zip](https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/fox-one.zip) |
+| SWD6 Redux | `https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/system.json` | [swd6redux.zip](https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/swd6redux.zip) |
 
 | Módulo | Manifiesto (`module.json`) | Paquete (`.zip`) |
 |---|---|---|
@@ -287,6 +289,29 @@ Sistema **no oficial** para *Fox One: Air Combat Wargame* (Last Bullet Games), e
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_foxone) · [Documentación](https://github.com/elfonochasis/foundryvtt_foxone#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_foxone/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_foxone/issues)
 - **Créditos:** *Fox One: Air Combat Wargame*, ilustraciones y mapas © Last Bullet Games. Ilustraciones de aviones a través de Avioteca Táctica. Proyecto de aficionados sin afiliación.
+
+---
+
+## SWD6 Redux
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_swd6redux/main/docs/personaje.webp" alt="SWD6 Redux: hoja de personaje" width="720"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_swd6redux?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_swd6redux%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_swd6redux) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_swd6redux/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_swd6redux?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_swd6redux/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_swd6redux?label=incidencias)](https://github.com/elfonochasis/foundryvtt_swd6redux/issues)
+
+Sistema en español para **SWD6 Redux (REUP)**, la versión revisada del clásico juego de rol D6 de la galaxia lejana. Automatiza las reglas y trae los datos de juego con la página donde consultarlos; para jugar hace falta el manual.
+
+- **Hojas:** personaje con creación y recuento de dados, versión reducida para PNJ, droides y criaturas, y hoja de vehículo y nave con computadora de puntería, escudos por ángulo, sensores, armas y tripulación.
+- **Dado salvaje y tiradas:** el 6 explota y, con un 1, el director decide en la propia tarjeta. Acciones múltiples, heridas, aturdimiento, armadura y poderes activos restan dados solos; Puntos de Personaje y de la Fuerza desde la tarjeta.
+- **Combate:** alcance, escala, cobertura, visibilidad y localización medidos al fijar objetivos; resistencia con armadura o escudos, heridas, sistemas averiados e ionización; iniciativa por bandos.
+- **Ilustraciones de tus manuales:** las recorta de tus propios PDF, en tu ordenador, para retratos, tokens y tarjetas; el sistema no reparte ninguna.
+- **Compendios (16):** 26 plantillas, 107 especies (59 de Razas de la Galaxia), habilidades, ventajas y desventajas, 77 poderes de la Fuerza, armas, armaduras, equipo, PNJ, criaturas, droides, 24 vehículos, 34 naves, tablas, planetas y macros.
+- **ID:** `swd6redux`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_swd6redux) · [Documentación](https://github.com/elfonochasis/foundryvtt_swd6redux#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_swd6redux/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_swd6redux/issues)
+- **Licencia:** código bajo MIT. Star Wars es una marca de Lucasfilm Ltd.; proyecto de aficionados, gratuito y sin relación con Lucasfilm ni Disney.
 
 ---
 
