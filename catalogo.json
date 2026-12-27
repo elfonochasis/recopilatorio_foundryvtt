@@ -2,7 +2,7 @@
   "autor": "elfonochasis",
   "recopilatorio": "https://github.com/elfonochasis/recopilatorio_foundryvtt",
   "kofi": "https://ko-fi.com/elfonochasis",
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "excluir": [],
   "paquetes": [
     {
@@ -199,12 +199,27 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_modulo_adventureforge/main/docs/screenshots/panel-inicio.webp",
-      "version": "2.29.0",
+      "version": "2.35.0",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-26"
+      "publicado": "2026-12-27"
+    },
+    {
+      "id": "frostgrave",
+      "tipo": "system",
+      "titulo": "Frostgrave y Stargrave (no oficial)",
+      "repo": "https://github.com/elfonochasis/foundryvtt_frostgrave",
+      "resumen": "Sistema no oficial para jugar a Frostgrave (1.ª y 2.ª edición) y Stargrave en Foundry VTT: bandas y tripulaciones, creador de personajes, hechizos y poderes, plantillas de movimiento y disparo, órdenes para aliados, criaturas automáticas, constructor de mapas, escenarios y campañas, y gestión de tesoros. Requiere los manuales.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_frostgrave/releases/download/v1.1.2/frostgrave.zip",
+      "version": "1.1.2",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": "2026-12-27"
     }
   ]
 }
