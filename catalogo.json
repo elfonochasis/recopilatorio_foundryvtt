@@ -2,7 +2,7 @@
   "autor": "elfonochasis",
   "recopilatorio": "https://github.com/elfonochasis/recopilatorio_foundryvtt",
   "kofi": "https://ko-fi.com/elfonochasis",
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "excluir": [],
   "paquetes": [
     {
@@ -15,12 +15,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/marca-del-este.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png",
-      "version": "0.15.96",
+      "version": "0.15.102",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-25"
+      "publicado": "2026-12-27"
     },
     {
       "id": "cdb-engine",
@@ -32,12 +32,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/cdb-engine.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/expediente.webp",
-      "version": "2.0.16",
+      "version": "2.0.17",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-25"
+      "publicado": "2026-12-27"
     },
     {
       "id": "hardboiled",
@@ -49,12 +49,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/hardboiled.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/portada.jpg",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-25"
+      "publicado": "2026-12-27"
     },
     {
       "id": "vieja-escuela",
@@ -116,12 +116,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/enlaoscuridad.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_enlaoscuridad/main/docs/img/hoja-personaje.png",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-25"
+      "publicado": "2026-12-27"
     },
     {
       "id": "hitos",
@@ -149,12 +149,12 @@
       "resumen_en": "Post-apocalyptic car combat with Gaslands Refuelled: teams and sponsors, workshop, real-scale movement templates, skid dice, collisions, audience votes, scenarios, campaigns and automated rivals.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/gaslands.zip",
-      "version": "1.6.13",
+      "version": "1.7.14",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-26"
+      "publicado": "2026-12-27"
     },
     {
       "id": "fox-one",
@@ -165,12 +165,12 @@
       "resumen_en": "Air combat with Fox One: Air Combat Wargame: manoeuvre fan with success odds, attack cones, missiles in flight, automated enemies (PvE), PvP bots and campaign.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/fox-one.zip",
-      "version": "1.0.10",
+      "version": "1.0.12",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-25"
+      "publicado": "2026-12-27"
     },
     {
       "id": "swd6redux",
@@ -182,12 +182,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/swd6redux.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_swd6redux/main/docs/personaje.webp",
-      "version": "1.0.4",
+      "version": "1.0.6",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-25"
+      "publicado": "2026-12-27"
     },
     {
       "id": "adventure-forge",
@@ -214,7 +214,7 @@
       "resumen": "Sistema no oficial para jugar a Frostgrave (1.ª y 2.ª edición) y Stargrave en Foundry VTT: bandas y tripulaciones, creador de personajes, hechizos y poderes, plantillas de movimiento y disparo, órdenes para aliados, criaturas automáticas, constructor de mapas, escenarios y campañas, y gestión de tesoros. Requiere los manuales.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_frostgrave/releases/download/v1.1.2/frostgrave.zip",
-      "version": "1.1.2",
+      "version": "1.5.6",
       "foundry": {
         "minimum": "13",
         "verified": "14"
