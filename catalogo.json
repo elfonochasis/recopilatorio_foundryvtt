@@ -190,6 +190,20 @@
       "publicado": "2026-12-27"
     },
     {
+      "id": "blacksad",
+      "tipo": "system",
+      "titulo": "Blacksad",
+      "repo": "https://github.com/elfonochasis/foundryvtt_blacksad",
+      "resumen": "Género negro con animales antropomorfos según Blacksad: Juego de Rol: dados de acción, tensión y complementarios, aspectos, Conciencia e Instinto, combate por páginas y viñetas, persecuciones, personajes icónicos y 43 escenarios. Requiere el manual.",
+      "resumen_en": "Noir with anthropomorphic animals for Blacksad: Juego de Rol: action, tension and complementary dice, aspects, Conscience and Instinct, combat in pages and panels, chases, iconic characters and 43 locations. Requires the Spanish rulebook.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/blacksad.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_blacksad/main/docs/capturas/portada.jpg",
+      "version": null,
+      "foundry": null,
+      "publicado": null
+    },
+    {
       "id": "adventure-forge",
       "tipo": "module",
       "titulo": "Adventure Forge · Forja de Aventuras",

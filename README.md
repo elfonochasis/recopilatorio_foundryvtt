@@ -23,6 +23,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | [Gaslands: Repostado](#gaslands-repostado) | Combate de coches postapocalíptico con *Gaslands: Repostado*: escuderías y patrocinadores, taller, plantillas de movimiento a escala real, dados de derrape, colisiones, votos de la audiencia, escenarios, campañas y rivales automáticos. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_gaslands?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_gaslands%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_gaslands) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_gaslands/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_gaslands/releases) | es, en |
 | [Fox One: Air Combat Wargame](#fox-one-air-combat-wargame) | Combate aéreo con *Fox One: Air Combat Wargame*: abanico de maniobras con su probabilidad, conos de ataque, misiles en vuelo, enemigos automáticos (PvE), bots para PvP y campaña. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_foxone?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_foxone/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_foxone%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_foxone) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_foxone/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_foxone/releases) | es, en |
 | [SWD6 Redux](#swd6-redux) | Aventuras en una galaxia muy, muy lejana con el D6 de SWD6 Redux (REUP): dado salvaje, escalas, heridas, poderes de la Fuerza, vehículos y naves, y los compendios del manual y de Razas de la Galaxia. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_swd6redux?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_swd6redux%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_swd6redux) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_swd6redux/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases) | es, en |
+| [Blacksad](#blacksad) | Género negro con animales antropomorfos según Blacksad: Juego de Rol: dados de acción, tensión y complementarios, aspectos, Conciencia e Instinto, combate por páginas y viñetas, persecuciones, personajes icónicos y 43 escenarios. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_blacksad?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_blacksad%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_blacksad) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_blacksad/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_blacksad/releases) | es |
 
 ### Módulos
 
@@ -61,6 +62,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | Gaslands: Repostado | `https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/system.json` | [gaslands.zip](https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/gaslands.zip) |
 | Fox One | `https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/system.json` | [fox-one.zip](https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/fox-one.zip) |
 | SWD6 Redux | `https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/system.json` | [swd6redux.zip](https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/swd6redux.zip) |
+| Blacksad | `https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/system.json` | [blacksad.zip](https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/blacksad.zip) |
 
 | Módulo | Manifiesto (`module.json`) | Paquete (`.zip`) |
 |---|---|---|
@@ -312,6 +314,27 @@ Sistema en español para **SWD6 Redux (REUP)**, la versión revisada del clásic
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_swd6redux) · [Documentación](https://github.com/elfonochasis/foundryvtt_swd6redux#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_swd6redux/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_swd6redux/issues)
 - **Licencia:** código bajo MIT. Star Wars es una marca de Lucasfilm Ltd.; proyecto de aficionados, gratuito y sin relación con Lucasfilm ni Disney.
+
+## Blacksad
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_blacksad/main/docs/capturas/portada.jpg" alt="Blacksad: hoja de personaje y tarjetas de chat" width="720"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_blacksad?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_blacksad%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_blacksad) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_blacksad/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_blacksad/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_blacksad?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_blacksad/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_blacksad?label=incidencias)](https://github.com/elfonochasis/foundryvtt_blacksad/issues)
+
+Sistema no oficial en español para **Blacksad: Juego de Rol** (Nosolorol). La hoja es una página de cómic entintada cuyos márgenes se cierran según cae la Conciencia. Hace falta el manual para jugar.
+
+- **Tiradas en el chat:** activa aspectos, repite dados, mueve puntos de rasgo y deja que el sistema cancele éxitos y fallos.
+- **Moralidad:** encrucijadas, tentaciones, redención, Instinto y los ocho impulsos.
+- **Combate por páginas y viñetas:** adelantarse, sorpresa, alcance medido en el mapa, heridas y primeros auxilios.
+- **Mesa del caso:** escenario activo con sus aspectos, persecuciones, acciones prolongadas y reparto.
+- **Compendios:** 19 personajes icónicos y de ejemplo, 43 secundarios, 43 escenarios, armas, rasgos y pantalla del director.
+- **ID:** `blacksad`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_blacksad) · [Documentación](https://github.com/elfonochasis/foundryvtt_blacksad#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_blacksad/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_blacksad/issues)
+- **Licencia:** código bajo MIT. *Blacksad: Juego de Rol* © Nosolorol Ediciones; *Blacksad* © Dargaud, Díaz Canales y Guarnido. Proyecto de aficionados, gratuito y sin relación con ellos.
 
 ---
 
