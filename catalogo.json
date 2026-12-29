@@ -66,12 +66,12 @@
       "manifiesto": "https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/vieja-escuela.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/viejaescuela-foundryvtt/main/docs/capturas/oeste.png",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-25"
+      "publicado": "2026-12-29"
     },
     {
       "id": "dark-explorers",
@@ -133,12 +133,12 @@
       "manifiesto": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/hitos.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/gallery.webp",
-      "version": "2.2.8",
+      "version": "2.2.9",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-25"
+      "publicado": "2026-12-29"
     },
     {
       "id": "gaslands",
