@@ -276,6 +276,23 @@
         "verified": "14"
       },
       "publicado": "2026-12-29"
+    },
+    {
+      "id": "cthulhubay",
+      "tipo": "system",
+      "titulo": "Cthulhu Bay",
+      "repo": "https://github.com/elfonochasis/foundryvtt_cthulhubay",
+      "resumen": "Investigación y terror lovecraftiano con Cthulhu Bay, de Jack Gentile: Linternas, Voz, Físico y Autocontrol, Pistas con tres respuestas, Reloj del Abismo, Heridas y conmoción, Desentrañar el misterio y Epílogo automatizados, con las cuatro Historias del manual y una hoja como una plana de anuncios de los años veinte que el agua va inundando.",
+      "resumen_en": "Lovecraftian investigation and horror with the Spanish edition of Cthulhu Bay, by Jack Gentile: Flashlights, Voice, Physique and Self-control, clues with three possible answers, the Abyss Clock, wounds and shock, unravelling the mystery and an automated epilogue, with the manual's four Stories, on a sheet that looks like a 1920s page of adverts slowly flooding. Interface in Spanish.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/cthulhubay.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_cthulhubay/main/docs/capturas/portada.jpg",
+      "version": "1.0.1",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": "2026-12-29"
     }
   ]
 }

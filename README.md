@@ -27,6 +27,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | [Frostgrave y Stargrave](#frostgrave-y-stargrave) | Escaramuzas de magos en una ciudad helada y de tripulaciones en el espacio con Frostgrave (1.ª y 2.ª ed.) y Stargrave: creador de bandas, mesa de guerra que monta el escenario, plantillas de movimiento y disparo, criaturas automáticas, campañas y tesoros. Requiere los manuales. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_frostgrave?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_frostgrave%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_frostgrave) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_frostgrave/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases) | es, en |
 | [Peregrinos de la Ruina](#peregrinos-de-la-ruina) | Terror, plagas y demonios en un medievo oscuro con Peregrinos de la Ruina (Panic Engine): d100 con Pesar y desesperación, tabla de Heridas, plegarias, ángeles y exorcismos, viaje, creación guiada y bestiario, en una hoja como un grabado en madera. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_peregrinosruina?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_peregrinosruina%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_peregrinosruina) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_peregrinosruina/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases) | es |
 | [Helvéczia](#helvéczia) | Fantasía picaresca del siglo XVII con Helvéczia (Gabor Lux): Virtud y pecado, la Biblia del Diablo con su baraja, conjuros de clérigo y estudiante, duelos y armas de fuego, creación guiada, almanaque del director y bestiario, en una hoja como una página del manual, con orla y grabados de la época. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_helveczia?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_helveczia%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_helveczia) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_helveczia/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_helveczia/releases) | es |
+| [Cthulhu Bay](#cthulhu-bay) | Investigación y terror lovecraftiano con Cthulhu Bay (Jack Gentile): Pistas con tres respuestas, Reloj del Abismo, Heridas y conmoción, Desentrañar el misterio y Epílogo automatizados, con las cuatro Historias del manual, en una hoja como una plana de anuncios de los años veinte que el agua va inundando. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_cthulhubay?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_cthulhubay%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_cthulhubay) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_cthulhubay/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases) | es |
 
 ### Módulos
 
@@ -69,6 +70,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | Frostgrave y Stargrave | `https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/system.json` | [frostgrave.zip](https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/frostgrave.zip) |
 | Peregrinos de la Ruina | `https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/system.json` | [peregrinosruina.zip](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/peregrinosruina.zip) |
 | Helvéczia | `https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/system.json` | [helveczia.zip](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/helveczia.zip) |
+| Cthulhu Bay | `https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/system.json` | [cthulhubay.zip](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/cthulhubay.zip) |
 
 | Módulo | Manifiesto (`module.json`) | Paquete (`.zip`) |
 |---|---|---|
@@ -431,6 +433,29 @@ Sistema no oficial en español para **Helvéczia**, la fantasía picaresca de Ga
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_helveczia) · [Documentación](https://github.com/elfonochasis/foundryvtt_helveczia#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_helveczia/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_helveczia/issues)
 - **Licencia:** código bajo MIT. *Helvéczia* © Gabor Lux y sus editores. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+---
+
+## Cthulhu Bay
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_cthulhubay/main/docs/capturas/portada.jpg" alt="Hoja del investigador y tarjetas de chat" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_cthulhubay/main/docs/capturas/historia.jpg" alt="Una Historia" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_cthulhubay/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_cthulhubay?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_cthulhubay%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_cthulhubay) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_cthulhubay/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_cthulhubay?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_cthulhubay/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_cthulhubay?label=incidencias)](https://github.com/elfonochasis/foundryvtt_cthulhubay/issues)
+
+Sistema no oficial en español para **Cthulhu Bay**, el juego de investigación y terror de Jack Gentile. La hoja es una plana de anuncios de los años veinte, con los grabados del manual, y el agua sube en cada Recurso con cada Tamaño perdido.
+
+- **Chequeos:** el diálogo reúne rol, Objeto, preguntas, heridas y fobias, anula Ventajas con Desventajas y gasta lo que se usa. Los fallos bajan el dado, suman PR y abren la Tabla de Heridas o la de conmoción.
+- **La mesa:** Reloj del Abismo, fondo de PR, Hoja de Pistas compartida, respuestas a las preguntas de la Historia y Valor de Investigación con su probabilidad.
+- **Para el DJ:** entregar Pistas, activar Reacciones y eliminar Pistas sin descubrir, a mano o al azar; Epílogo por turnos con el destino de cada PJ.
+- **Compendios:** las cuatro Historias del manual listas para jugar, 16 PJs, 27 PNJs, roles, Objetos, tablas y las reglas. También puedes crear tus propias Historias.
+- **ID:** `cthulhubay`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_cthulhubay) · [Documentación](https://github.com/elfonochasis/foundryvtt_cthulhubay#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_cthulhubay/issues)
+- **Licencia:** código bajo MIT. *Cthulhu Bay* es de Jack Gentile; editor original, Nigredo Press; edición española, Devir (<https://devir.es/ezines/>). Texto usado según la licencia general del manual. Proyecto de aficionados, gratuito y sin relación con ellos.
 
 ---
 
