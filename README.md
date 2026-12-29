@@ -26,6 +26,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | [Blacksad](#blacksad) | Género negro con animales antropomorfos según Blacksad: Juego de Rol: dados de acción, tensión y complementarios, aspectos, Conciencia e Instinto, combate por páginas y viñetas, persecuciones, personajes icónicos y 43 escenarios. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_blacksad?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_blacksad%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_blacksad) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_blacksad/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_blacksad/releases) | es |
 | [Frostgrave y Stargrave](#frostgrave-y-stargrave) | Escaramuzas de magos en una ciudad helada y de tripulaciones en el espacio con Frostgrave (1.ª y 2.ª ed.) y Stargrave: creador de bandas, mesa de guerra que monta el escenario, plantillas de movimiento y disparo, criaturas automáticas, campañas y tesoros. Requiere los manuales. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_frostgrave?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_frostgrave%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_frostgrave) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_frostgrave/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases) | es, en |
 | [Peregrinos de la Ruina](#peregrinos-de-la-ruina) | Terror, plagas y demonios en un medievo oscuro con Peregrinos de la Ruina (Panic Engine): d100 con Pesar y desesperación, tabla de Heridas, plegarias, ángeles y exorcismos, viaje, creación guiada y bestiario, en una hoja como un grabado en madera. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_peregrinosruina?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_peregrinosruina%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_peregrinosruina) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_peregrinosruina/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases) | es |
+| [Helvéczia](#helvéczia) | Fantasía picaresca del siglo XVII con Helvéczia (Gabor Lux): Virtud y pecado, la Biblia del Diablo con su baraja, conjuros de clérigo y estudiante, duelos y armas de fuego, creación guiada, almanaque del director y bestiario, en una hoja como un pliego de cordel con su naipe. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_helveczia?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_helveczia%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_helveczia) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_helveczia/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_helveczia/releases) | es |
 
 ### Módulos
 
@@ -67,6 +68,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | Blacksad | `https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/system.json` | [blacksad.zip](https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/blacksad.zip) |
 | Frostgrave y Stargrave | `https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/system.json` | [frostgrave.zip](https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/frostgrave.zip) |
 | Peregrinos de la Ruina | `https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/system.json` | [peregrinosruina.zip](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/peregrinosruina.zip) |
+| Helvéczia | `https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/system.json` | [helveczia.zip](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/helveczia.zip) |
 
 | Módulo | Manifiesto (`module.json`) | Paquete (`.zip`) |
 |---|---|---|
@@ -369,6 +371,30 @@ Sistema **no oficial** para los wargames de escaramuzas de Joseph A. McCullough:
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_frostgrave) · [Documentación](https://github.com/elfonochasis/foundryvtt_frostgrave#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_frostgrave/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_frostgrave/issues)
 - **Créditos:** *Frostgrave* y *Stargrave* son obras de Joseph A. McCullough publicadas por Osprey Games; proyecto sin afiliación. Iconos de game-icons.net (CC BY 3.0).
+
+---
+
+## Helvéczia
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_helveczia/main/docs/capturas/hoja.jpg" alt="Hoja de personaje" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_helveczia/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_helveczia/main/docs/capturas/creacion.jpg" alt="Creación" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_helveczia?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_helveczia%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_helveczia) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_helveczia/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_helveczia/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_helveczia?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_helveczia/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_helveczia?label=incidencias)](https://github.com/elfonochasis/foundryvtt_helveczia/issues)
+
+Sistema no oficial en español para **Helvéczia**, la fantasía picaresca de Gabor Lux. La hoja es un pliego impreso con el naipe del personaje, y la Virtud, un camino entre el Diablo y la iglesia. Hace falta el manual para jugar.
+
+- **Combate:** críticos con confirmación, muerte instantánea, armas de fuego con recarga y munición, pruebas de combate y especializaciones de guerrero.
+- **Virtud y magia:** pecados, obras y sacramentos; conjuros memorizados y extra, componentes, sanación y exorcismo.
+- **La Biblia del Diablo:** las 32 cartas de la baraja, las trampas y la deuda en la encrucijada.
+- **Almanaque del director:** compañía, encuentros, clima, noches al raso, tesoros, venenos, nombres y experiencia.
+- **Compendios:** 120 conjuros, equipo, objetos mágicos, 100 monstruos, 43 PNJ, tablas y pantalla. Importa de tu PDF los textos íntegros, las tablas literarias y la aventura.
+- **ID:** `helveczia`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_helveczia) · [Documentación](https://github.com/elfonochasis/foundryvtt_helveczia#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_helveczia/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_helveczia/issues)
+- **Licencia:** código bajo MIT. *Helvéczia* © Gabor Lux y sus editores. Proyecto de aficionados, gratuito y sin relación con ellos.
 
 ---
 

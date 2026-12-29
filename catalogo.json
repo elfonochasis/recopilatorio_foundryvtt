@@ -255,6 +255,23 @@
         "verified": "14"
       },
       "publicado": "2026-12-29"
+    },
+    {
+      "id": "helveczia",
+      "tipo": "system",
+      "titulo": "Helvéczia",
+      "repo": "https://github.com/elfonochasis/foundryvtt_helveczia",
+      "resumen": "Fantasía picaresca del siglo XVII con Helvéczia (Gabor Lux): Virtud y pecado, la Biblia del Diablo con su baraja, conjuros de clérigo y estudiante, duelos y armas de fuego, creación guiada, almanaque del director y bestiario, en una hoja como un pliego de cordel con su naipe. Requiere el manual.",
+      "resumen_en": "Picaresque 17th-century fantasy with the Spanish edition of Helvéczia (Gabor Lux): Virtue and sin, the Devil's Bible and its deck of cards, cleric and student spells, duels and firearms, guided creation, GM almanac and bestiary, on a sheet like a printed broadside with its playing card. Requires the Spanish rulebook.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/helveczia.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_helveczia/main/docs/capturas/hoja.jpg",
+      "version": "1.0.1",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": "2026-12-29"
     }
   ]
 }
