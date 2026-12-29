@@ -54,7 +54,7 @@ async function descubrir() {
         repo: r.html_url,
         resumen: m.description ?? r.description ?? "",
         manifiesto: url,
-        descarga: m.download ?? null,
+        descarga: m.download ? `${r.html_url}/releases/latest/download/${m.download.split("/").pop()}` : null,
         version: null,
         foundry: null,
         publicado: null

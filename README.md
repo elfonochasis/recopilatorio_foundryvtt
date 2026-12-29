@@ -24,6 +24,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | [Fox One: Air Combat Wargame](#fox-one-air-combat-wargame) | Combate aéreo con *Fox One: Air Combat Wargame*: abanico de maniobras con su probabilidad, conos de ataque, misiles en vuelo, enemigos automáticos (PvE), bots para PvP y campaña. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_foxone?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_foxone/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_foxone%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_foxone) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_foxone/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_foxone/releases) | es, en |
 | [SWD6 Redux](#swd6-redux) | Aventuras en una galaxia muy, muy lejana con el D6 de SWD6 Redux (REUP): dado salvaje, escalas, heridas, poderes de la Fuerza, vehículos y naves, y los compendios del manual y de Razas de la Galaxia. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_swd6redux?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_swd6redux%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_swd6redux) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_swd6redux/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases) | es, en |
 | [Blacksad](#blacksad) | Género negro con animales antropomorfos según Blacksad: Juego de Rol: dados de acción, tensión y complementarios, aspectos, Conciencia e Instinto, combate por páginas y viñetas, persecuciones, personajes icónicos y 43 escenarios. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_blacksad?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_blacksad%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_blacksad) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_blacksad/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_blacksad/releases) | es |
+| [Frostgrave y Stargrave](#frostgrave-y-stargrave) | Escaramuzas de magos en una ciudad helada y de tripulaciones en el espacio con Frostgrave (1.ª y 2.ª ed.) y Stargrave: creador de bandas, mesa de guerra que monta el escenario, plantillas de movimiento y disparo, criaturas automáticas, campañas y tesoros. Requiere los manuales. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_frostgrave?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_frostgrave%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_frostgrave) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_frostgrave/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases) | es, en |
 
 ### Módulos
 
@@ -63,6 +64,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | Fox One | `https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/system.json` | [fox-one.zip](https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/fox-one.zip) |
 | SWD6 Redux | `https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/system.json` | [swd6redux.zip](https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/swd6redux.zip) |
 | Blacksad | `https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/system.json` | [blacksad.zip](https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/blacksad.zip) |
+| Frostgrave y Stargrave | `https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/system.json` | [frostgrave.zip](https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/frostgrave.zip) |
 
 | Módulo | Manifiesto (`module.json`) | Paquete (`.zip`) |
 |---|---|---|
@@ -76,7 +78,8 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 
 ## La Marca del Este
 
-<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png" alt="La Marca del Este: ficha de personaje, pestaña Combate" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png" alt="Ficha de personaje, pestaña Combate" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/cronicas-ficha.png" alt="Ficha de Crónicas, pestaña Combate" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/spells.png" alt="Pestaña Conjuros" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_marcadeleste?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_marcadeleste%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_marcadeleste) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_marcadeleste/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_marcadeleste?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_marcadeleste/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_marcadeleste?label=incidencias)](https://github.com/elfonochasis/foundryvtt_marcadeleste/issues)
 
@@ -103,7 +106,8 @@ Los tres juegos de La Marca del Este en un solo sistema. El Director elige el ju
 
 ## CdB Engine · Walküre · Peacemaker
 
-<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/expediente.webp" alt="Walküre: hoja de personaje con estética de expediente militar" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/expediente.webp" alt="Hoja de personaje: expediente" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/habilidades.webp" alt="Pestaña Habilidades" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/rasgos.webp" alt="Pestaña Rasgos" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_walkure?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_walkure%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_walkure) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_walkure/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_walkure/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_walkure?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_walkure/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_walkure?label=incidencias)](https://github.com/elfonochasis/foundryvtt_walkure/issues)
 
@@ -129,7 +133,8 @@ Sistema **no oficial** para jugar con el **CdB Engine**, el motor 2D6 de grados 
 
 ## Hardboiled
 
-<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/portada.jpg" alt="Hardboiled: hoja del investigador y tarjetas de chat" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/portada.jpg" alt="Hoja del investigador y tarjetas de chat" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/hoja-ficha.jpg" alt="Pestaña Ficha" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/creacion-puntos.jpg" alt="Mesa de creación por puntos" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hardboiled?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_hardboiled%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_hardboiled) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_hardboiled/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_hardboiled?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_hardboiled/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_hardboiled?label=incidencias)](https://github.com/elfonochasis/foundryvtt_hardboiled/issues)
 
@@ -148,7 +153,8 @@ Sistema completo para *Hardboiled*, el juego de rol de investigación noir de My
 
 ## Vieja Escuela
 
-<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/viejaescuela-foundryvtt/main/docs/capturas/oeste.png" alt="Vieja Escuela, ambientación Salvaje Oeste" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/viejaescuela-foundryvtt/main/docs/capturas/oeste.png" alt="Salvaje Oeste: hoja de personaje, tarjetas de chat y PNJ" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/viejaescuela-foundryvtt/main/docs/capturas/selector.png" alt="Selector de juego al crear un mundo" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/viejaescuela-foundryvtt/main/docs/capturas/revisada.png" alt="Vieja Escuela" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/viejaescuela-foundryvtt?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Fviejaescuela-foundryvtt%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/viejaescuela-foundryvtt) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/viejaescuela-foundryvtt/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/viejaescuela-foundryvtt?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/viejaescuela-foundryvtt/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/viejaescuela-foundryvtt?label=incidencias)](https://github.com/elfonochasis/viejaescuela-foundryvtt/issues)
 
@@ -188,7 +194,8 @@ Sistema **no oficial** para *Dark Explorers TV* (DETV), el juego narrativo de te
 
 ## Hermanos de Sangre
 
-<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-expediente.webp" alt="Hermanos de Sangre: hoja de servicio y tarjetas de chat" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-expediente.webp" alt="Hoja de servicio del juego base con tarjetas de tirada, daño y daño aplicado" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-kowloon.webp" alt="Hard Boiled: hoja neón y tarjetas con la regla de John Woo" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-irezumi.webp" alt="Blood of the Yakuza: hoja washi con sellos hanko" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hermanosdesangre?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_hermanosdesangre%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_hermanosdesangre/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_hermanosdesangre?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_hermanosdesangre?label=incidencias)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/issues)
 
@@ -209,7 +216,7 @@ Sistema para *Hermanos de Sangre* (The Hills Press), el juego de rol de operacio
 
 ## En la oscuridad
 
-<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_enlaoscuridad/main/docs/img/hoja-personaje.png" alt="En la oscuridad: hoja de personaje y tarjeta de tirada" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_enlaoscuridad/main/docs/img/hoja-personaje.png" alt="Hoja de personaje y tarjeta de tirada" width="720"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_enlaoscuridad?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_enlaoscuridad%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_enlaoscuridad/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_enlaoscuridad?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_enlaoscuridad?label=incidencias)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/issues)
 
@@ -231,7 +238,8 @@ Sistema para *En la oscuridad*, el juego de rol de ciencia ficción transhumanis
 
 ## Hitos
 
-<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/gallery.webp" alt="Hitos: las ocho ambientaciones con su propio tema" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/gallery.webp" alt="Las ocho ambientaciones con su propio tema" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/selector.webp" alt="Selector de juego" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/welcome.webp" alt="Pantalla de bienvenida" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/Sistema-Hitos-Foundry-VTT?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2FSistema-Hitos-Foundry-VTT%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/Sistema-Hitos-Foundry-VTT/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/Sistema-Hitos-Foundry-VTT?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/Sistema-Hitos-Foundry-VTT?label=incidencias)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/issues)
 
@@ -296,7 +304,8 @@ Sistema **no oficial** para *Fox One: Air Combat Wargame* (Last Bullet Games), e
 
 ## SWD6 Redux
 
-<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_swd6redux/main/docs/personaje.webp" alt="SWD6 Redux: hoja de personaje" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_swd6redux/main/docs/personaje.webp" alt="Hoja de personaje" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_swd6redux/main/docs/nave.webp" alt="Nave espacial" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_swd6redux/main/docs/chat.webp" alt="Tarjetas del chat" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_swd6redux?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_swd6redux%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_swd6redux) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_swd6redux/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_swd6redux?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_swd6redux/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_swd6redux?label=incidencias)](https://github.com/elfonochasis/foundryvtt_swd6redux/issues)
 
@@ -317,7 +326,8 @@ Sistema en español para **SWD6 Redux (REUP)**, la versión revisada del clásic
 
 ## Blacksad
 
-<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_blacksad/main/docs/capturas/portada.jpg" alt="Blacksad: hoja de personaje y tarjetas de chat" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_blacksad/main/docs/capturas/portada.jpg" alt="Hoja de personaje y tarjetas de chat" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_blacksad/main/docs/capturas/hoja-conciencia-baja.jpg" alt="Hoja de Ribs" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_blacksad/main/docs/capturas/creacion.jpg" alt="Creación" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_blacksad?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_blacksad%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_blacksad) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_blacksad/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_blacksad/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_blacksad?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_blacksad/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_blacksad?label=incidencias)](https://github.com/elfonochasis/foundryvtt_blacksad/issues)
 
@@ -338,11 +348,34 @@ Sistema no oficial en español para **Blacksad: Juego de Rol** (Nosolorol). La h
 
 ---
 
+## Frostgrave y Stargrave
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_frostgrave?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_frostgrave%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_frostgrave) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_frostgrave/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_frostgrave?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_frostgrave/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_frostgrave?label=incidencias)](https://github.com/elfonochasis/foundryvtt_frostgrave/issues)
+
+Sistema **no oficial** para los wargames de escaramuzas de Joseph A. McCullough: *Frostgrave* (1.ª y 2.ª edición), con bandas de magos en la ciudad helada, y *Stargrave*, con tripulaciones en el espacio. Al elegir la ambientación cambian la interfaz, el chat y los dados, y cada hoja conserva el aspecto de su manual. Hacen falta los manuales: aquí solo hay valores de juego y resúmenes breves.
+
+- **Antes de la partida:** creador de banda (`Mayús + C`) que lleva el dinero, los huecos, las escuelas o trasfondos y los especialistas; *Sorpréndeme* monta una banda válida al azar.
+- **Mesa de guerra:** elige escenario y *Montar todo* crea la mesa a escala, reparte la escenografía, coloca los tesoros a las distancias del manual y despliega las bandas.
+- **En la mesa:** turno y fases, plantillas de movimiento con terreno difícil y escalada, combate y disparo con cobertura medida, hechizos y poderes con potenciación, críticos y granadas, todo con atajos de teclado.
+- **Criaturas** automáticas, asistidas o manuales según las prioridades de cada manual, y **órdenes** para que los aliados actúen solos.
+- **Escenarios y campañas:** 20 de la 2.ª edición, 10 de la 1.ª y 10 de Stargrave; taller para crear mapas y escenarios propios, y campañas de misiones encadenadas con supervivencia, experiencia, bases y nave.
+- **Compendios (8):** soldados, criaturas, equipo, hechizos y poderes, tesoros y artefactos, consulta y escenarios, tablas y macros.
+- **ID:** `frostgrave`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_frostgrave) · [Documentación](https://github.com/elfonochasis/foundryvtt_frostgrave#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_frostgrave/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_frostgrave/issues)
+- **Créditos:** *Frostgrave* y *Stargrave* son obras de Joseph A. McCullough publicadas por Osprey Games; proyecto sin afiliación. Iconos de game-icons.net (CC BY 3.0).
+
+---
+
 # Módulos
 
 ## Adventure Forge · Forja de Aventuras
 
-<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_modulo_adventureforge/main/docs/screenshots/panel-inicio.webp" alt="Adventure Forge: panel del GM, pestaña Inicio" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_modulo_adventureforge/main/docs/screenshots/panel-inicio.webp" alt="Panel del GM con el tema Heroes: pestaña Inicio" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_modulo_adventureforge/main/docs/screenshots/buscador-rapido.webp" alt="Buscador rápido" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_modulo_adventureforge/main/docs/screenshots/dungeons.webp" alt="Mazmorras generadas" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_modulo_adventureforge?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_modulo_adventureforge%2Fmain%2Fmodule.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_modulo_adventureforge/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_modulo_adventureforge?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_modulo_adventureforge?label=incidencias)](https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/issues)
 

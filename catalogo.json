@@ -226,17 +226,18 @@
     {
       "id": "frostgrave",
       "tipo": "system",
-      "titulo": "Frostgrave y Stargrave (no oficial)",
+      "titulo": "Frostgrave y Stargrave",
       "repo": "https://github.com/elfonochasis/foundryvtt_frostgrave",
-      "resumen": "Sistema no oficial para jugar a Frostgrave (1.ª y 2.ª edición) y Stargrave en Foundry VTT: bandas y tripulaciones, creador de personajes, hechizos y poderes, plantillas de movimiento y disparo, órdenes para aliados, criaturas automáticas, constructor de mapas, escenarios y campañas, y gestión de tesoros. Requiere los manuales.",
+      "resumen": "Escaramuzas de magos en una ciudad helada y de tripulaciones en el espacio con Frostgrave (1.ª y 2.ª ed.) y Stargrave: creador de bandas, mesa de guerra que monta el escenario, plantillas de movimiento y disparo, criaturas automáticas, campañas y tesoros. Requiere los manuales.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/system.json",
-      "descarga": "https://github.com/elfonochasis/foundryvtt_frostgrave/releases/download/v1.1.2/frostgrave.zip",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/frostgrave.zip",
       "version": "1.5.6",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-27"
+      "publicado": "2026-12-27",
+      "resumen_en": "Wizard skirmishes in a frozen city and starship crews in space with Frostgrave (1st and 2nd ed.) and Stargrave: warband builder, war table that sets up the scenario, movement and shooting templates, automated creatures, campaigns and treasure. Requires the rulebooks."
     }
   ]
 }
