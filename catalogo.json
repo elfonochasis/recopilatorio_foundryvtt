@@ -15,7 +15,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/marca-del-este.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png",
-      "version": "0.15.119",
+      "version": "0.15.123",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -32,7 +32,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/cdb-engine.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/expediente.webp",
-      "version": "2.0.19",
+      "version": "2.0.20",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -49,7 +49,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/hardboiled.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/portada.jpg",
-      "version": "1.1.14",
+      "version": "1.1.15",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -100,7 +100,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/hermanos-de-sangre.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-expediente.webp",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -134,7 +134,7 @@
       "manifiesto": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/hitos.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/gallery.webp",
-      "version": "2.2.10",
+      "version": "2.2.11",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -219,7 +219,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_modulo_adventureforge/main/docs/screenshots/panel-inicio.webp",
-      "version": "2.36.2",
+      "version": "2.36.3",
       "foundry": {
         "minimum": "13",
         "verified": "14"
