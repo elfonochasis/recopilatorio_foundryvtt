@@ -386,6 +386,30 @@ Sistema **no oficial** para los wargames de escaramuzas de Joseph A. McCullough:
 
 ---
 
+## Peregrinos de la Ruina
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_peregrinosruina/main/docs/capturas/hoja.jpg" alt="Hoja de peregrino" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_peregrinosruina/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_peregrinosruina/main/docs/capturas/creacion.jpg" alt="Creación" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_peregrinosruina?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_peregrinosruina%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_peregrinosruina) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_peregrinosruina/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_peregrinosruina?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_peregrinosruina?label=incidencias)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/issues)
+
+Sistema no oficial en español para **Peregrinos de la Ruina** (*Ruination Pilgrimage*, de Donn Stroud), terror medieval con el Panic Engine. La hoja es una estampa grabada en madera en la que la Muerte se acerca con cada Herida. Hace falta el manual para jugar.
+
+- **Tiradas:** d100 con ventaja y desventaja calculadas, Pesar por cada fallo y tabla de desesperación automática.
+- **Combate:** alcance medido en el mapa, armadura que se desgasta, críticos, Heridas, sangrado por asalto y tirada de muerte secreta.
+- **Fe:** plegarias habladas y escritas, reliquias, santuarios, tatuajes, ángeles y exorcismos.
+- **Mesa del Maestresala:** grupo, viaje, encuentros, tablas y generadores de demonios y empleados.
+- **Compendios:** clases, 48 habilidades, equipo, 95 criaturas, 34 tablas y pantalla. Importa de tu PDF las láminas, el mapa y las aventuras.
+- **ID:** `peregrinosruina`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_peregrinosruina) · [Documentación](https://github.com/elfonochasis/foundryvtt_peregrinosruina#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_peregrinosruina/issues)
+- **Licencia:** código bajo MIT. *Peregrinos de la Ruina* © Donn Stroud y sus editores. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+---
+
 ## Helvéczia
 
 <p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_helveczia/main/docs/capturas/hoja.jpg" alt="Hoja de personaje" width="720"></p>
@@ -411,30 +435,6 @@ Sistema no oficial en español para **Helvéczia**, la fantasía picaresca de Ga
 ---
 
 # Módulos
-
-## Peregrinos de la Ruina
-
-<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_peregrinosruina/main/docs/capturas/hoja.jpg" alt="Hoja de peregrino" width="720"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_peregrinosruina/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_peregrinosruina/main/docs/capturas/creacion.jpg" alt="Creación" width="355"></p>
-
-[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_peregrinosruina?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_peregrinosruina%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_peregrinosruina) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_peregrinosruina/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_peregrinosruina?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_peregrinosruina?label=incidencias)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/issues)
-
-Sistema no oficial en español para **Peregrinos de la Ruina** (*Ruination Pilgrimage*, de Donn Stroud), terror medieval con el Panic Engine. La hoja es una estampa grabada en madera en la que la Muerte se acerca con cada Herida. Hace falta el manual para jugar.
-
-- **Tiradas:** d100 con ventaja y desventaja calculadas, Pesar por cada fallo y tabla de desesperación automática.
-- **Combate:** alcance medido en el mapa, armadura que se desgasta, críticos, Heridas, sangrado por asalto y tirada de muerte secreta.
-- **Fe:** plegarias habladas y escritas, reliquias, santuarios, tatuajes, ángeles y exorcismos.
-- **Mesa del Maestresala:** grupo, viaje, encuentros, tablas y generadores de demonios y empleados.
-- **Compendios:** clases, 48 habilidades, equipo, 95 criaturas, 34 tablas y pantalla. Importa de tu PDF las láminas, el mapa y las aventuras.
-- **ID:** `peregrinosruina`
-- **Manifiesto:**
-  ```
-  https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/system.json
-  ```
-- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_peregrinosruina) · [Documentación](https://github.com/elfonochasis/foundryvtt_peregrinosruina#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_peregrinosruina/issues)
-- **Licencia:** código bajo MIT. *Peregrinos de la Ruina* © Donn Stroud y sus editores. Proyecto de aficionados, gratuito y sin relación con ellos.
-
----
 
 ## Adventure Forge · Forja de Aventuras
 
