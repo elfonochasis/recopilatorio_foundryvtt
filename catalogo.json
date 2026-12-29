@@ -87,7 +87,8 @@
         "minimum": "13",
         "verified": "14.371"
       },
-      "publicado": "2026-12-25"
+      "publicado": "2026-12-25",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_darkexplorers/main/docs/capturas/investigador.webp"
     },
     {
       "id": "hermanos-de-sangre",
@@ -154,7 +155,8 @@
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-29"
+      "publicado": "2026-12-29",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_gaslands/main/docs/capturas/vehiculo.webp"
     },
     {
       "id": "fox-one",
@@ -170,7 +172,8 @@
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-29"
+      "publicado": "2026-12-29",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_foxone/main/docs/capturas/caza.webp"
     },
     {
       "id": "swd6redux",
@@ -237,7 +240,8 @@
         "verified": "14"
       },
       "publicado": "2026-12-27",
-      "resumen_en": "Wizard skirmishes in a frozen city and starship crews in space with Frostgrave (1st and 2nd ed.) and Stargrave: warband builder, war table that sets up the scenario, movement and shooting templates, automated creatures, campaigns and treasure. Requires the rulebooks."
+      "resumen_en": "Wizard skirmishes in a frozen city and starship crews in space with Frostgrave (1st and 2nd ed.) and Stargrave: warband builder, war table that sets up the scenario, movement and shooting templates, automated creatures, campaigns and treasure. Requires the rulebooks.",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_frostgrave/main/docs/capturas/figura-fg2.webp"
     },
     {
       "id": "peregrinosruina",

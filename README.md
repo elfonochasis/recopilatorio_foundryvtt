@@ -178,6 +178,9 @@ Sistema para *Vieja Escuela* (edición revisada) y sus trece juegos hermanos. To
 
 ## Dark Explorers TV
 
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_darkexplorers/main/docs/capturas/investigador.webp" alt="Hoja de investigador" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_darkexplorers/main/docs/capturas/fantasma.webp" alt="Hoja de fantasma" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_darkexplorers/main/docs/capturas/canal.webp" alt="El canal" width="355"></p>
+
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_darkexplorers?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_darkexplorers%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_darkexplorers) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_darkexplorers/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_darkexplorers/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_darkexplorers?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_darkexplorers/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_darkexplorers?label=incidencias)](https://github.com/elfonochasis/foundryvtt_darkexplorers/issues)
 
 Sistema **no oficial** para *Dark Explorers TV* (DETV), el juego narrativo de terror paranormal de Jesús Muñoz / perversod20: los personajes son el equipo de un programa de cazafantasmas que se emite en directo. Estética de expediente policial y cámara de visión nocturna, entre Phasmophobia y Expediente Warren. Se juega con las reglas del manual por defecto y los extras se activan uno a uno.
@@ -264,6 +267,9 @@ Implementación del **sistema Hitos** de Nosolorol. Un único sistema sirve para
 
 ## Gaslands: Repostado
 
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_gaslands/main/docs/capturas/vehiculo.webp" alt="Hoja de vehículo" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_gaslands/main/docs/capturas/escuderia.webp" alt="Escudería" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_gaslands/main/docs/capturas/tanque.webp" alt="Tanque" width="355"></p>
+
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_gaslands?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_gaslands%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_gaslands) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_gaslands/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_gaslands/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_gaslands?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_gaslands/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_gaslands?label=incidencias)](https://github.com/elfonochasis/foundryvtt_gaslands/issues)
 
 Sistema **no oficial** para jugar a *Gaslands: Repostado* (HT Publishers), el wargame de carreras y combate de coches en un mundo postapocalíptico. Cada jugador lleva una escudería, la equipa en el taller y sale a la pista a escala real, donde el sistema mide, mueve y resuelve. Hace falta el manual: aquí solo hay valores de juego y resúmenes breves con su página.
@@ -285,6 +291,9 @@ Sistema **no oficial** para jugar a *Gaslands: Repostado* (HT Publishers), el wa
 ---
 
 ## Fox One: Air Combat Wargame
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_foxone/main/docs/capturas/caza.webp" alt="Hoja del caza" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_foxone/main/docs/capturas/escuadron-y-piloto.webp" alt="Escuadrón y piloto" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_foxone/main/docs/capturas/activo.webp" alt="Activo No Jugador" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_foxone?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_foxone/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_foxone%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_foxone) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_foxone/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_foxone/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_foxone?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_foxone/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_foxone?label=incidencias)](https://github.com/elfonochasis/foundryvtt_foxone/issues)
 
@@ -353,6 +362,9 @@ Sistema no oficial en español para **Blacksad: Juego de Rol** (Nosolorol). La h
 ---
 
 ## Frostgrave y Stargrave
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_frostgrave/main/docs/capturas/figura-fg2.webp" alt="Frostgrave: hoja de figura" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_frostgrave/main/docs/capturas/banda-fg2.webp" alt="Frostgrave: banda" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_frostgrave/main/docs/capturas/figura-sg.webp" alt="Stargrave: hoja de figura" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_frostgrave?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_frostgrave%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_frostgrave) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_frostgrave/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_frostgrave?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_frostgrave/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_frostgrave?label=incidencias)](https://github.com/elfonochasis/foundryvtt_frostgrave/issues)
 
