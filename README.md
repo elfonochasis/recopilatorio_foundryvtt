@@ -28,6 +28,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | [Peregrinos de la Ruina](#peregrinos-de-la-ruina) | Terror, plagas y demonios en un medievo oscuro con Peregrinos de la Ruina (Panic Engine): d100 con Pesar y desesperación, tabla de Heridas, plegarias, ángeles y exorcismos, viaje, creación guiada y bestiario, en una hoja como un grabado en madera. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_peregrinosruina?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_peregrinosruina%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_peregrinosruina) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_peregrinosruina/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases) | es |
 | [Helvéczia](#helvéczia) | Fantasía picaresca del siglo XVII con Helvéczia (Gabor Lux): Virtud y pecado, la Biblia del Diablo con su baraja, conjuros de clérigo y estudiante, duelos y armas de fuego, creación guiada, almanaque del director y bestiario, en una hoja como una página del manual, con orla y grabados de la época. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_helveczia?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_helveczia%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_helveczia) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_helveczia/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_helveczia/releases) | es |
 | [Cthulhu Bay](#cthulhu-bay) | Investigación y terror lovecraftiano con Cthulhu Bay (Jack Gentile): Pistas con tres respuestas, Reloj del Abismo, Heridas y conmoción, Desentrañar el misterio y Epílogo automatizados, con las cuatro Historias del manual, en una hoja como una plana de anuncios de los años veinte que el agua va inundando. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_cthulhubay?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_cthulhubay%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_cthulhubay) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_cthulhubay/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases) | es |
+| [Vileborn](#vileborn) | Fantasía oscura con Vileborn (Horrible Games, edición de Devir): vilnacidos con herencia, dones e impulso, dado oscuro y complicaciones, ensueño, lazos y motivaciones, retos con detonantes, creación guiada y mesa de la Oscuridad, en una hoja que la tinta de tu herencia va invadiendo. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_vileborn?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_vileborn%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_vileborn) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_vileborn/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_vileborn/releases) | es |
 
 ### Módulos
 
@@ -71,6 +72,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | Peregrinos de la Ruina | `https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/system.json` | [peregrinosruina.zip](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/peregrinosruina.zip) |
 | Helvéczia | `https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/system.json` | [helveczia.zip](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/helveczia.zip) |
 | Cthulhu Bay | `https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/system.json` | [cthulhubay.zip](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/cthulhubay.zip) |
+| Vileborn | `https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/system.json` | [vileborn.zip](https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/vileborn.zip) |
 
 | Módulo | Manifiesto (`module.json`) | Paquete (`.zip`) |
 |---|---|---|
@@ -433,6 +435,28 @@ Sistema no oficial en español para **Helvéczia**, la fantasía picaresca de Ga
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_helveczia) · [Documentación](https://github.com/elfonochasis/foundryvtt_helveczia#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_helveczia/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_helveczia/issues)
 - **Licencia:** código bajo MIT. *Helvéczia* © Gabor Lux y sus editores. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+## Vileborn
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_vileborn/main/docs/capturas/hoja.jpg" alt="Hoja de personaje" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_vileborn/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_vileborn/main/docs/capturas/creacion.jpg" alt="Creación" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_vileborn?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_vileborn%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_vileborn) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_vileborn/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_vileborn/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_vileborn?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_vileborn/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_vileborn?label=incidencias)](https://github.com/elfonochasis/foundryvtt_vileborn/issues)
+
+Sistema no oficial en español para ***Vileborn: Abraza tu Oscuridad***, de Claudio Pustorino. La hoja es la lámina del vilnacido, con la figura en un anillo de rasgos, y la tinta de su herencia la va invadiendo. Hace falta el manual para jugar.
+
+- **Tiradas:** pruebas, reacciones, ayudas, enfrentamientos y choques, con ventaja, dado oscuro y complicaciones que se reparten desde el chat.
+- **Herencia:** 63 dones con sus efectos, impulso, ensueño y adicción.
+- **Retos:** 24, con progreso, dificultades, dado oscuro y detonantes que se aplican al marcar la casilla.
+- **Mesa de la Oscuridad:** acto, grupo, turnos, reacciones, tentaciones y complicaciones guardadas.
+- **Compendios:** trasfondos, herencias, recursos, retos, 23 personajes secundarios, tablas y pantalla. Importa de tu PDF las ilustraciones y las páginas.
+- **ID:** `vileborn`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_vileborn) · [Documentación](https://github.com/elfonochasis/foundryvtt_vileborn#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_vileborn/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_vileborn/issues)
+- **Licencia:** código bajo MIT. *Vileborn* © 2025 Horrible Games S.r.l.; edición española de Devir. Proyecto de aficionados, gratuito y sin relación con ellos.
 
 ---
 

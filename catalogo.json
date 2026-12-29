@@ -293,6 +293,23 @@
         "verified": "14"
       },
       "publicado": "2026-12-29"
+    },
+    {
+      "id": "vileborn",
+      "tipo": "system",
+      "titulo": "Vileborn",
+      "repo": "https://github.com/elfonochasis/foundryvtt_vileborn",
+      "resumen": "Fantasía oscura con Vileborn (Horrible Games, edición de Devir): vilnacidos con herencia, dones e impulso, dado oscuro y complicaciones, ensueño, lazos y motivaciones, retos con detonantes, creación guiada y mesa de la Oscuridad, en una hoja que la tinta de tu herencia va invadiendo. Requiere el manual.",
+      "resumen_en": "Dark fantasy with the Spanish edition of Vileborn (Horrible Games, Devir): vileborn with heritage, gifts and urges, the dark die and complications, bonds and motivations, challenges with triggers, guided creation and a panel for the Darkness, on a sheet slowly flooded by your heritage's ink. Requires the Spanish rulebook.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/vileborn.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_vileborn/main/docs/capturas/hoja.jpg",
+      "version": "1.0.1",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": "2026-12-30"
     }
   ]
 }
