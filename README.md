@@ -25,6 +25,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | [SWD6 Redux](#swd6-redux) | Aventuras en una galaxia muy, muy lejana con el D6 de SWD6 Redux (REUP): dado salvaje, escalas, heridas, poderes de la Fuerza, vehículos y naves, y los compendios del manual y de Razas de la Galaxia. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_swd6redux?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_swd6redux%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_swd6redux) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_swd6redux/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases) | es, en |
 | [Blacksad](#blacksad) | Género negro con animales antropomorfos según Blacksad: Juego de Rol: dados de acción, tensión y complementarios, aspectos, Conciencia e Instinto, combate por páginas y viñetas, persecuciones, personajes icónicos y 43 escenarios. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_blacksad?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_blacksad%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_blacksad) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_blacksad/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_blacksad/releases) | es |
 | [Frostgrave y Stargrave](#frostgrave-y-stargrave) | Escaramuzas de magos en una ciudad helada y de tripulaciones en el espacio con Frostgrave (1.ª y 2.ª ed.) y Stargrave: creador de bandas, mesa de guerra que monta el escenario, plantillas de movimiento y disparo, criaturas automáticas, campañas y tesoros. Requiere los manuales. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_frostgrave?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_frostgrave%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_frostgrave) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_frostgrave/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases) | es, en |
+| [Peregrinos de la Ruina](#peregrinos-de-la-ruina) | Terror, plagas y demonios en un medievo oscuro con Peregrinos de la Ruina (Panic Engine): d100 con Pesar y desesperación, tabla de Heridas, plegarias, ángeles y exorcismos, viaje, creación guiada y bestiario, en una hoja como un grabado en madera. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_peregrinosruina?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_peregrinosruina%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_peregrinosruina) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_peregrinosruina/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases) | es |
 
 ### Módulos
 
@@ -65,6 +66,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | SWD6 Redux | `https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/system.json` | [swd6redux.zip](https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/swd6redux.zip) |
 | Blacksad | `https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/system.json` | [blacksad.zip](https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/blacksad.zip) |
 | Frostgrave y Stargrave | `https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/system.json` | [frostgrave.zip](https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/frostgrave.zip) |
+| Peregrinos de la Ruina | `https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/system.json` | [peregrinosruina.zip](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/peregrinosruina.zip) |
 
 | Módulo | Manifiesto (`module.json`) | Paquete (`.zip`) |
 |---|---|---|
@@ -371,6 +373,30 @@ Sistema **no oficial** para los wargames de escaramuzas de Joseph A. McCullough:
 ---
 
 # Módulos
+
+## Peregrinos de la Ruina
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_peregrinosruina/main/docs/capturas/hoja.jpg" alt="Hoja de peregrino" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_peregrinosruina/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_peregrinosruina/main/docs/capturas/creacion.jpg" alt="Creación" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_peregrinosruina?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_peregrinosruina%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_peregrinosruina) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_peregrinosruina/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_peregrinosruina?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_peregrinosruina?label=incidencias)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/issues)
+
+Sistema no oficial en español para **Peregrinos de la Ruina** (*Ruination Pilgrimage*, de Donn Stroud), terror medieval con el Panic Engine. La hoja es una estampa grabada en madera en la que la Muerte se acerca con cada Herida. Hace falta el manual para jugar.
+
+- **Tiradas:** d100 con ventaja y desventaja calculadas, Pesar por cada fallo y tabla de desesperación automática.
+- **Combate:** alcance medido en el mapa, armadura que se desgasta, críticos, Heridas, sangrado por asalto y tirada de muerte secreta.
+- **Fe:** plegarias habladas y escritas, reliquias, santuarios, tatuajes, ángeles y exorcismos.
+- **Mesa del Maestresala:** grupo, viaje, encuentros, tablas y generadores de demonios y empleados.
+- **Compendios:** clases, 48 habilidades, equipo, 95 criaturas, 34 tablas y pantalla. Importa de tu PDF las láminas, el mapa y las aventuras.
+- **ID:** `peregrinosruina`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_peregrinosruina) · [Documentación](https://github.com/elfonochasis/foundryvtt_peregrinosruina#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_peregrinosruina/issues)
+- **Licencia:** código bajo MIT. *Peregrinos de la Ruina* © Donn Stroud y sus editores. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+---
 
 ## Adventure Forge · Forja de Aventuras
 
