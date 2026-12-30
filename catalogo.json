@@ -150,7 +150,7 @@
       "resumen_en": "Post-apocalyptic car combat with Gaslands Refuelled: teams and sponsors, workshop, real-scale movement templates, skid dice, collisions, audience votes, scenarios, campaigns and automated rivals.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/gaslands.zip",
-      "version": "1.11.22",
+      "version": "1.11.24",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -234,7 +234,7 @@
       "resumen": "Escaramuzas de magos en una ciudad helada y de tripulaciones en el espacio con Frostgrave (1.ª y 2.ª ed.) y Stargrave: creador de bandas, mesa de guerra que monta el escenario, plantillas de movimiento y disparo, criaturas automáticas, campañas y tesoros. Requiere los manuales.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/frostgrave.zip",
-      "version": "1.7.14",
+      "version": "1.9.17",
       "foundry": {
         "minimum": "13",
         "verified": "14"
