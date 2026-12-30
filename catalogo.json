@@ -314,11 +314,13 @@
     {
       "id": "fanhunter",
       "tipo": "system",
-      "titulo": "Fanhunter, el juego de rol epicodecadente",
+      "titulo": "Fanhunter",
       "repo": "https://github.com/elfonochasis/foundryvtt_fanhunter",
-      "resumen": "Sistema de Fanhunter (3.ª edición), de Cels Piñol y Josep Maria Ricart: chequeos con seises que se repiten, potra, tortas, pupas, canguelo, superpoderes, coñas y taras, con creación guiada de narizones, tienda, panel del Animador y una hoja como una página de tebeo. Las ilustraciones salen de tu propio PDF.",
+      "resumen": "Epicodecadencia con Fanhunter, el juego de rol (3.ª ed., Cels Piñol y Josep Maria Ricart): seises que se repiten, potra, tortas con defensa, munición y explosiones, canguelo, superpoderes, coñas y taras, con creación guiada, tienda, panel del Animador y una ficha como una página de tebeo.",
+      "resumen_en": "Fanhunter, the Spanish epic-decadent comedy RPG (3rd ed.): exploding sixes, luck, brawls with defence, ammo and explosions, panic, superpowers, quirks and flaws, with guided creation, a shop, a GM panel and a comic-page sheet. Interface in Spanish.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/fanhunter.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_fanhunter/main/docs/capturas/portada.jpg",
       "version": "1.0.1",
       "foundry": {
         "minimum": "13",

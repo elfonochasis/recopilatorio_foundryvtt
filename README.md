@@ -29,6 +29,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | [Helvéczia](#helvéczia) | Fantasía picaresca del siglo XVII con Helvéczia (Gabor Lux): Virtud y pecado, la Biblia del Diablo con su baraja, conjuros de clérigo y estudiante, duelos y armas de fuego, creación guiada, almanaque del director y bestiario, en una hoja como una página del manual, con orla y grabados de la época. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_helveczia?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_helveczia%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_helveczia) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_helveczia/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_helveczia/releases) | es |
 | [Cthulhu Bay](#cthulhu-bay) | Investigación y terror lovecraftiano con Cthulhu Bay (Jack Gentile): Pistas con tres respuestas, Reloj del Abismo, Heridas y conmoción, Desentrañar el misterio y Epílogo automatizados, con las cuatro Historias del manual, en una hoja como una plana de anuncios de los años veinte que el agua va inundando. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_cthulhubay?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_cthulhubay%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_cthulhubay) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_cthulhubay/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases) | es |
 | [Vileborn](#vileborn) | Fantasía oscura con Vileborn (Horrible Games, edición de Devir): vilnacidos con herencia, dones e impulso, dado oscuro y complicaciones, ensueño, lazos y motivaciones, retos con detonantes, creación guiada y mesa de la Oscuridad, en una hoja que la tinta de tu herencia va invadiendo. Requiere el manual. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_vileborn?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_vileborn%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_vileborn) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_vileborn/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_vileborn/releases) | es |
+| [Fanhunter](#fanhunter) | Epicodecadencia con Fanhunter, el juego de rol (3.ª ed., Cels Piñol y Josep Maria Ricart): seises que se repiten, potra, tortas con defensa, munición y explosiones, canguelo, superpoderes, coñas y taras, con creación guiada, tienda, panel del Animador y una ficha como una página de tebeo. | [![v](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_fanhunter?label=&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest) | [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_fanhunter%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_fanhunter) | [![descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_fanhunter/total?label=&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_fanhunter/releases) | es |
 
 ### Módulos
 
@@ -73,6 +74,7 @@ Las etiquetas de versión, compatibilidad y descargas se actualizan solas con ca
 | Helvéczia | `https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/system.json` | [helveczia.zip](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/helveczia.zip) |
 | Cthulhu Bay | `https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/system.json` | [cthulhubay.zip](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/cthulhubay.zip) |
 | Vileborn | `https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/system.json` | [vileborn.zip](https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/vileborn.zip) |
+| Fanhunter | `https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/system.json` | [fanhunter.zip](https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/fanhunter.zip) |
 
 | Módulo | Manifiesto (`module.json`) | Paquete (`.zip`) |
 |---|---|---|
@@ -480,6 +482,30 @@ Sistema no oficial en español para **Cthulhu Bay**, el juego de investigación 
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_cthulhubay) · [Documentación](https://github.com/elfonochasis/foundryvtt_cthulhubay#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_cthulhubay/issues)
 - **Licencia:** código bajo MIT. *Cthulhu Bay* es de Jack Gentile; editor original, Nigredo Press; edición española, Devir (<https://devir.es/ezines/>). Texto usado según la licencia general del manual. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+---
+
+## Fanhunter
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_fanhunter/main/docs/capturas/portada.jpg" alt="Ficha de narizón y tarjetas de chat" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_fanhunter/main/docs/capturas/panel.jpg" alt="Panel del Animador y tienda" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_fanhunter/main/docs/capturas/dialogos.jpg" alt="Diálogos de chequeo y ataque" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_fanhunter?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_fanhunter%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_fanhunter) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_fanhunter/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_fanhunter/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_fanhunter?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_fanhunter/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_fanhunter?label=incidencias)](https://github.com/elfonochasis/foundryvtt_fanhunter/issues)
+
+Sistema no oficial en español para **Fanhunter, el juego de rol epicodecadente** (3.ª edición). La ficha es la hoja oficial convertida en una página de tebeo. Si tienes el PDF, el sistema recorta de él el logotipo, los arquetipos y 28 retratos, en tu ordenador.
+
+- **Chequeos:** los 6 se repiten, la potra se gasta desde la tarjeta y las consecuencias esperan a que aceptes el resultado. Competiciones, trabajo en peña y las tres soluciones para cuando falta la habilidad.
+- **Tortas:** alcance medido en el mapa, apuntar, ráfagas, barridos, Maestría y Precisión, Defensa, blindajes A, M y X, munición especial, explosiones con desvío y estados automáticos en cada turno.
+- **Para los narizones:** creación guiada con las cuentas a la vista, tienda, curas, gasto de peequis y macros arrastrables.
+- **Para el Animador:** panel con el grupo, chequeos pedidos a la mesa, maneras de palmarla, canguelo, sesiones y aventuras, y una pantalla con las tablas.
+- **Compendios:** 8 arquetipos, 24 superpoderes, 24 coñas, 12 taras, todo el equipo, vehículos y los personajillos del manual.
+- **ID:** `fanhunter`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_fanhunter) · [Documentación](https://github.com/elfonochasis/foundryvtt_fanhunter#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_fanhunter/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_fanhunter/issues)
+- **Licencia:** código bajo MIT. *Fanhunter: el juego de rol epicodecadente* © 2020 Jose María Ricart, Cels Piñol y Devir Iberia. Sin ilustraciones del manual; hace falta el manual para jugar. Proyecto de aficionados, gratuito y sin relación con ellos.
 
 ---
 
