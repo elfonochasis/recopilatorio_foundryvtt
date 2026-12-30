@@ -2,7 +2,7 @@
   "autor": "elfonochasis",
   "recopilatorio": "https://github.com/elfonochasis/recopilatorio_foundryvtt",
   "kofi": "https://ko-fi.com/elfonochasis",
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "excluir": [],
   "paquetes": [
     {
@@ -304,6 +304,21 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/vileborn.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_vileborn/main/docs/capturas/hoja.jpg",
+      "version": "1.0.1",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": "2026-12-30"
+    },
+    {
+      "id": "fanhunter",
+      "tipo": "system",
+      "titulo": "Fanhunter, el juego de rol epicodecadente",
+      "repo": "https://github.com/elfonochasis/foundryvtt_fanhunter",
+      "resumen": "Sistema de Fanhunter (3.ª edición), de Cels Piñol y Josep Maria Ricart: chequeos con seises que se repiten, potra, tortas, pupas, canguelo, superpoderes, coñas y taras, con creación guiada de narizones, tienda, panel del Animador y una hoja como una página de tebeo. Las ilustraciones salen de tu propio PDF.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/fanhunter.zip",
       "version": "1.0.1",
       "foundry": {
         "minimum": "13",
