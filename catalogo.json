@@ -327,6 +327,23 @@
         "verified": "14"
       },
       "publicado": "2026-12-30"
+    },
+    {
+      "id": "porlastierrashundidas",
+      "tipo": "system",
+      "titulo": "Por las Tierras Hundidas",
+      "repo": "https://github.com/elfonochasis/foundryvtt_porlastierrashundidas",
+      "resumen": "Espada y brujería con Por las Tierras Hundidas (Flatland Games, edición de Outremer): los trece libretos con sus tablas, trucos, conjuros y rituales, fortuna y ayuda, 113 criaturas, forjador de espíritus, viajes por mar y batallas, con una ficha que baja del cielo al fondo del mar y en la que la marea sube al perder puntos de golpe. En español y en inglés.",
+      "resumen_en": "Sword and sorcery with the Spanish edition of Through Sunken Lands: thirteen playbooks with their tables, cantrips, spells and rituals, fortune and help, 113 creatures, a spirit forge, sea voyages and mass battles, on a sheet that descends from sky to seabed, with a tide that rises as hit points drop. Interface and compendia in Spanish and English.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/porlastierrashundidas.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_porlastierrashundidas/main/docs/capturas/hoja.jpg",
+      "version": "1.0.1",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": "2026-12-30"
     }
   ]
 }

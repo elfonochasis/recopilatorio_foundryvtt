@@ -157,6 +157,15 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <sub>Idiomas: es</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="#por-las-tierras-hundidas"><img src="docs/portadas/porlastierrashundidas.webp" alt="Por las Tierras Hundidas"></a>
+<b><a href="#por-las-tierras-hundidas">Por las Tierras Hundidas</a></b><br>
+<sub>Espada y brujería en una ciudad que se hunde</sub><br>
+<img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_porlastierrashundidas?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_porlastierrashundidas%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_porlastierrashundidas/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
+<sub>Idiomas: es · en</sub>
+</td>
+</tr>
 </table>
 
 ### Módulos
@@ -208,6 +217,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 | [Cthulhu Bay](#cthulhu-bay) | `cthulhubay` | [system.json](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/system.json) | [cthulhubay.zip](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/cthulhubay.zip) |
 | [Vileborn](#vileborn) | `vileborn` | [system.json](https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/system.json) | [vileborn.zip](https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/vileborn.zip) |
 | [Fanhunter](#fanhunter) | `fanhunter` | [system.json](https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/system.json) | [fanhunter.zip](https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/fanhunter.zip) |
+| [Por las Tierras Hundidas](#por-las-tierras-hundidas) | `porlastierrashundidas` | [system.json](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/system.json) | [porlastierrashundidas.zip](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/porlastierrashundidas.zip) |
 
 | Módulo | ID | Manifiesto | Descarga |
 |---|---|---|---|
@@ -682,6 +692,32 @@ Sistema no oficial en español para **Fanhunter, el juego de rol epicodecadente*
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_fanhunter) · [Documentación](https://github.com/elfonochasis/foundryvtt_fanhunter#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_fanhunter/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_fanhunter/issues)
 - **Licencia:** código bajo MIT. *Fanhunter: el juego de rol epicodecadente* © 2020 Jose María Ricart, Cels Piñol y Devir Iberia. Sin ilustraciones del manual; hace falta el manual para jugar. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+<sub>[↑ Volver al catálogo](#catálogo)</sub>
+
+---
+
+## Por las Tierras Hundidas
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_porlastierrashundidas/main/docs/capturas/hoja.jpg" alt="Hoja de personaje" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_porlastierrashundidas/main/docs/capturas/creacion-libreto.jpg" alt="Creación con libreto" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_porlastierrashundidas/main/docs/capturas/bestiario.jpg" alt="Criatura y objeto mágico" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_porlastierrashundidas?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_porlastierrashundidas%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_porlastierrashundidas/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_porlastierrashundidas?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_porlastierrashundidas?label=incidencias)](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/issues)
+
+Sistema no oficial en **español e inglés** para **Por las Tierras Hundidas y otras aventuras**, el juego de espada y brujería de Flatland Games. La hoja es una bajada del cielo al fondo del mar: la marea sube al perder puntos de golpe y los atributos cuelgan como sondas. Si tienes los PDF del manual, los libretos o los mapas, el sistema saca de ellos los textos íntegros y las escenas, en tu ordenador.
+
+- **Creación:** los trece libretos con sus tablas, el método rápido, clase a medida y personajes arcanos.
+- **Fortuna y ayuda:** repetir, sumar +5 y engañar a la muerte desde la tarjeta; los compañeros prestan su habilidad.
+- **Combate y magia:** iniciativa fija, moribundos, trucos que agotan, rituales con giro, salvaciones, concentración y efectos por rondas.
+- **Para el director:** compañía, tiradas pedidas, experiencia, reacciones, viajes por mar, forjador de espíritus y batallas.
+- **Compendios en las dos lenguas:** 123 magias, 53 dotes, equipo, 45 objetos mágicos, 113 criaturas y un diario de reglas.
+- **ID:** `porlastierrashundidas`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas) · [Documentación](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/issues)
+- **Licencia:** código bajo MIT. *Through Sunken Lands and Other Adventures* © Flatland Games; edición española de Outremer. Sin ilustraciones ni textos del manual; hace falta el manual para jugar. Proyecto de aficionados, gratuito y sin relación con ellos.
 
 <sub>[↑ Volver al catálogo](#catálogo)</sub>
 
