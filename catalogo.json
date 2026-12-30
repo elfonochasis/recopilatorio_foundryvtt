@@ -344,6 +344,23 @@
         "verified": "14"
       },
       "publicado": "2026-12-30"
+    },
+    {
+      "id": "warstories",
+      "tipo": "system",
+      "titulo": "War Stories",
+      "repo": "https://github.com/elfonochasis/foundryvtt_warstories",
+      "resumen": "La Segunda Guerra Mundial con War Stories (Firelock Games): alistamiento por arquetipo o trayectoria, Golpes de Suerte y FUBAR, combate con cartas de iniciativa, supresión y heridas críticas, vehículos, marcha y batallas, en el costado de un semioruga. Compendios en español e inglés. Requiere el manual.",
+      "resumen_en": "World War 2 with War Stories (Firelock Games): enlistment by archetype or life path, Lucky Strikes and FUBAR, card-based initiative, suppression and critical injuries, vehicles, travel and battles, on the side of a halftrack. Compendiums in Spanish and English. Requires the corebook.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_warstories/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_warstories/releases/latest/download/warstories.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_warstories/main/docs/capturas/personaje.jpg",
+      "version": "1.0.1",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": "2026-12-30"
     }
   ]
 }

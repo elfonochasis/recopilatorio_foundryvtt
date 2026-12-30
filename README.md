@@ -165,6 +165,13 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_porlastierrashundidas?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_porlastierrashundidas%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_porlastierrashundidas/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
 <sub>Idiomas: es · en</sub>
 </td>
+<td width="33%" valign="top">
+<a href="#war-stories"><img src="docs/portadas/warstories.webp" alt="War Stories"></a>
+<b><a href="#war-stories">War Stories</a></b><br>
+<sub>Segunda Guerra Mundial, a pie y en carro</sub><br>
+<img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_warstories?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_warstories%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_warstories/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
+<sub>Idiomas: es · en</sub>
+</td>
 </tr>
 </table>
 
@@ -217,6 +224,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 | [Cthulhu Bay](#cthulhu-bay) | `cthulhubay` | [system.json](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/system.json) | [cthulhubay.zip](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/cthulhubay.zip) |
 | [Vileborn](#vileborn) | `vileborn` | [system.json](https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/system.json) | [vileborn.zip](https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/vileborn.zip) |
 | [Fanhunter](#fanhunter) | `fanhunter` | [system.json](https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/system.json) | [fanhunter.zip](https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/fanhunter.zip) |
+| [War Stories](#war-stories) | `warstories` | [system.json](https://github.com/elfonochasis/foundryvtt_warstories/releases/latest/download/system.json) | [warstories.zip](https://github.com/elfonochasis/foundryvtt_warstories/releases/latest/download/warstories.zip) |
 | [Por las Tierras Hundidas](#por-las-tierras-hundidas) | `porlastierrashundidas` | [system.json](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/system.json) | [porlastierrashundidas.zip](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/porlastierrashundidas.zip) |
 
 | Módulo | ID | Manifiesto | Descarga |
@@ -692,6 +700,32 @@ Sistema no oficial en español para **Fanhunter, el juego de rol epicodecadente*
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_fanhunter) · [Documentación](https://github.com/elfonochasis/foundryvtt_fanhunter#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_fanhunter/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_fanhunter/issues)
 - **Licencia:** código bajo MIT. *Fanhunter: el juego de rol epicodecadente* © 2020 Jose María Ricart, Cels Piñol y Devir Iberia. Sin ilustraciones del manual; hace falta el manual para jugar. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+<sub>[↑ Volver al catálogo](#catálogo)</sub>
+
+---
+
+## War Stories
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_warstories/main/docs/capturas/personaje.jpg" alt="Hoja de personaje" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_warstories/main/docs/capturas/personaje-2.jpg" alt="Combate" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_warstories/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_warstories?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_warstories/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_warstories%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_warstories) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_warstories/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_warstories/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_warstories?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_warstories/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_warstories?label=incidencias)](https://github.com/elfonochasis/foundryvtt_warstories/issues)
+
+Sistema no oficial en español e inglés para ***War Stories: A World War 2 RPG***, de Firelock Games. La hoja es el costado de un semioruga: tu nombre a plantilla sobre la chapa, la Resistencia en la estrella y la munición en cartuchos. Hace falta el manual para jugar.
+
+- **Tiradas:** reserva a la vista, especializaciones y talentos que se marcan solos, forzar, Golpes de Suerte y FUBAR.
+- **Combate:** cartas de iniciativa, alcance entre fichas, modos de fuego, supresión, explosivos, cobertura, heridas críticas y cura.
+- **Vehículos:** dotación, blindaje por caras, proyectiles, averías y embestidas.
+- **Puesto de mando:** pelotón, FUBAR, peticiones, peligros, marcha, encuentros, batallas y experiencia.
+- **Compendios:** armas, equipo, rasgos, soldados, vehículos, combatientes, tablas y pantalla, en los dos idiomas. Importa de tu PDF las ilustraciones y las páginas.
+- **ID:** `warstories`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_warstories/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_warstories) · [Documentación](https://github.com/elfonochasis/foundryvtt_warstories#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_warstories/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_warstories/issues)
+- **Licencia:** código bajo MIT. *War Stories* es de Firelock Games. Proyecto de aficionados, gratuito y sin relación con la editorial.
 
 <sub>[↑ Volver al catálogo](#catálogo)</sub>
 
