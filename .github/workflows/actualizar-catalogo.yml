@@ -2,7 +2,7 @@ name: Actualizar catálogo
 
 # Lee la última versión publicada de cada sistema y módulo y la guarda
 # en catalogo.json, que es lo que muestran los paquetes dentro de Foundry en
-# «Más sistemas y módulos».
+# «Más sistemas y módulos». También rehace las portadas del catálogo del README.
 on:
   schedule:
     - cron: "17 5 * * *"
@@ -12,6 +12,7 @@ on:
     paths:
       - catalogo.json
       - tools/actualizar-catalogo.mjs
+      - tools/portadas.py
       - .github/workflows/actualizar-catalogo.yml
 
 permissions:
@@ -36,14 +37,20 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node tools/actualizar-catalogo.mjs
 
+      - name: Rehacer las portadas del README
+        run: |
+          pip install --quiet pillow
+          python3 tools/portadas.py
+
       - name: Guardar cambios
         run: |
-          if git diff --quiet -- catalogo.json; then
-            echo "Sin cambios en el catálogo."
+          git add -A docs/portadas
+          if git diff --quiet -- catalogo.json && git diff --cached --quiet -- docs/portadas; then
+            echo "Sin cambios en el catálogo ni en las portadas."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalogo.json
-          git commit -m "Catálogo: versiones actualizadas"
+          git add catalogo.json docs/portadas
+          git commit -m "Catálogo: versiones y portadas actualizadas"
           git push
