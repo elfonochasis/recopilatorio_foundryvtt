@@ -195,6 +195,13 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_dungeonandkittens?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_dungeonandkittens%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_dungeonandkittens/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
 <sub>Idiomas: es</sub>
 </td>
+<td width="33%" valign="top">
+<a href="#far-west"><img src="docs/portadas/farwest.webp" alt="Far West"></a>
+<b><a href="#far-west">Far West</a></b><br>
+<sub>Wuxia y western a punta de revólver</sub><br>
+<img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_farwest?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_farwest%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_farwest/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
+<sub>Idiomas: es · en</sub>
+</td>
 </tr>
 </table>
 
@@ -252,6 +259,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 | [Runecairn](#runecairn) | `runecairn` | [system.json](https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/system.json) | [runecairn.zip](https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/runecairn.zip) |
 | [Power Rangers RPG](#power-rangers-rpg) | `powerrangersrpg` | [system.json](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/system.json) | [powerrangersrpg.zip](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/powerrangersrpg.zip) |
 | [Dungeons & Kittens](#dungeons--kittens) | `dungeonandkittens` | [system.json](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest/download/system.json) | [dungeonandkittens.zip](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest/download/dungeonandkittens.zip) |
+| [Far West](#far-west) | `farwest` | [system.json](https://github.com/elfonochasis/foundryvtt_farwest/releases/latest/download/system.json) | [farwest.zip](https://github.com/elfonochasis/foundryvtt_farwest/releases/latest/download/farwest.zip) |
 
 | Módulo | ID | Manifiesto | Descarga |
 |---|---|---|---|
@@ -856,6 +864,33 @@ Sistema no oficial en español para ***Dungeons & Kittens***, el juego de gatito
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_dungeonandkittens) · [Documentación](https://github.com/elfonochasis/foundryvtt_dungeonandkittens#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/issues)
 - **Licencia:** código bajo MIT. *Dungeons & Kittens* es de sus autores y de EDGE Studio. Sin ilustraciones del manual; hace falta el manual para jugar. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+<sub>[↑ Volver al catálogo](#catálogo)</sub>
+
+---
+
+## Far West
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_farwest/main/docs/capturas/heroe.jpg" alt="Hoja de héroe" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_farwest/main/docs/capturas/heroe-2.jpg" alt="Espíritu y habilidades" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_farwest/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_farwest?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_farwest/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_farwest%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_farwest) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_farwest/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_farwest/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_farwest?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_farwest/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_farwest?label=incidencias)](https://github.com/elfonochasis/foundryvtt_farwest/issues)
+
+Sistema no oficial en español e inglés para ***Far West***, el juego de wuxia y western de Adamant Entertainment. La hoja es un tambor de revólver: un atributo en cada recámara, el Espíritu en el cinto y cada herida, un balazo. Hace falta el manual para jugar.
+
+- **Tiradas:** Dado Salvaje, Espíritu antes o después de tirar, aspectos, Destino y Joss, con la reserva a la vista.
+- **Kung fu:** los 80 estilos reparten sus dados y lanzan sus tiradas enfrentadas con su tabla.
+- **Combate:** maniobras, localizaciones, defensa que dura el asalto, Espíritu que frena el daño, heridas y deshacer. Duelos con miradas y desenfundar rápido.
+- **Para los héroes:** creación guiada con ocho plantillas, experiencia, aprendizaje de estilos y macros arrastrables.
+- **Para el Narrador:** panel con el grupo, tiradas pedidas, aspectos forzados, premios, peligros y generadores de aventuras, poblados y encuentros.
+- **Compendios:** estilos, armas, bienes, ingenios, clanes, ventajas, animales, vehículos y tablas, en los dos idiomas.
+- **ID:** `farwest`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_farwest/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_farwest) · [Documentación](https://github.com/elfonochasis/foundryvtt_farwest#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_farwest/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_farwest/issues)
+- **Licencia:** código bajo MIT. *Far West* es de Adamant Entertainment. Proyecto de aficionados, gratuito y sin relación con la editorial.
 
 <sub>[↑ Volver al catálogo](#catálogo)</sub>
 

@@ -412,6 +412,23 @@
         "verified": "14"
       },
       "publicado": "2026-12-31"
+    },
+    {
+      "id": "farwest",
+      "tipo": "system",
+      "titulo": "Far West",
+      "repo": "https://github.com/elfonochasis/foundryvtt_farwest",
+      "resumen": "Wuxia y western con Far West (Adamant Entertainment): un tambor de revólver con los atributos en las recámaras, creación guiada con ocho plantillas, Dado Salvaje, Espíritu y Joss, 80 estilos de kung fu, duelos a miradas, heridas, vehículos y mesa del Narrador. Compendios en español e inglés. Requiere el manual.",
+      "resumen_en": "Wuxia meets western with Far West (Adamant Entertainment): a revolver cylinder holding your attributes, guided creation with eight templates, Wild Die, Spirit and Joss, 80 kung fu styles, stare-down duels, wounds, vehicles and a Narrator's table. Compendia in Spanish and English. Requires the rulebook.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_farwest/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_farwest/releases/latest/download/farwest.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_farwest/main/docs/capturas/heroe.jpg",
+      "version": "1.0.1",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": "2026-12-31"
     }
   ]
 }
