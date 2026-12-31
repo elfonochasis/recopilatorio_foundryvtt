@@ -191,7 +191,7 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <td width="33%" valign="top">
 <a href="#dungeons--kittens"><img src="docs/portadas/dungeonandkittens.webp" alt="Dungeons & Kittens"></a>
 <b><a href="#dungeons--kittens">Dungeons & Kittens</a></b><br>
-<sub>Gatitos desterrados en una torre muy alta</sub><br>
+<sub>Gatitos desterrados por el Reino de los Gatos</sub><br>
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_dungeonandkittens?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_dungeonandkittens%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_dungeonandkittens/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
 <sub>Idiomas: es</sub>
 </td>
@@ -850,7 +850,7 @@ Sistema no oficial en español para ***Power Rangers Roleplaying Game***, el jue
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_dungeonandkittens?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_dungeonandkittens%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_dungeonandkittens/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_dungeonandkittens?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_dungeonandkittens?label=incidencias)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/issues)
 
-Sistema no oficial en español para ***Dungeons & Kittens***, el juego de gatitos desterrados de EDGE Studio. La hoja es la torre de la Ciudad Rascador vista en corte: se baja del tejado a los calabozos en ascensor, los atributos son rascadores y el Corazón, farolillos. Si tienes el PDF, el sistema recorta de él 75 ilustraciones, en tu ordenador.
+Sistema no oficial en español para ***Dungeons & Kittens***, el juego de gatitos desterrados de EDGE Studio. La hoja es un camino por las pinturas del manual, de la casa del árbol a la hoguera, con las cabezas de gato y la letra de la hoja oficial. El arte no se reparte: el sistema lo recorta de tu PDF, en tu ordenador; las capturas son sin importar.
 
 - **Creación:** las 18 infancias con su gatributo y su mochila, en una ventana que lleva las cuentas, o al azar.
 - **Tiradas y miaugia:** dados que se repiten desde el chat, triples, Amiaustad, 36 hechizos y accidentes miáugicos.
