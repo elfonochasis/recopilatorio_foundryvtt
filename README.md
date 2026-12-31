@@ -25,21 +25,21 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <b><a href="#la-marca-del-este">La Marca del Este</a></b><br>
 <sub>Caja Roja, Crónicas y Marca Estelar en un solo sistema</sub><br>
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_marcadeleste?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_marcadeleste%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_marcadeleste/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
-<sub>Idiomas: es · <b>Autorizado por la editorial</b></sub>
+<sub>Idiomas: es · <b>Sistema oficial</b></sub>
 </td>
 <td width="33%" valign="top">
 <a href="#cdb-engine--walküre--peacemaker"><img src="docs/portadas/cdb-engine.webp" alt="CdB Engine · Walküre · Peacemaker"></a>
 <b><a href="#cdb-engine--walküre--peacemaker">CdB Engine · Walküre · Peacemaker</a></b><br>
 <sub>Motor 2D6 con fantasía, la Walküre de 1945 y el Salvaje Oeste</sub><br>
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_walkure?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_walkure%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_walkure/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
-<sub>Idiomas: es · <b>Autorizado por la editorial</b></sub>
+<sub>Idiomas: es · <b>Sistema oficial</b></sub>
 </td>
 <td width="33%" valign="top">
 <a href="#hardboiled"><img src="docs/portadas/hardboiled.webp" alt="Hardboiled"></a>
 <b><a href="#hardboiled">Hardboiled</a></b><br>
 <sub>Detectives noir de los años 30 con D100</sub><br>
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hardboiled?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_hardboiled%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_hardboiled/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
-<sub>Idiomas: es · en · <b>Autorizado por la editorial</b></sub>
+<sub>Idiomas: es · en · <b>Sistema oficial</b></sub>
 </td>
 </tr>
 <tr>
@@ -283,7 +283,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_marcadeleste?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_marcadeleste%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_marcadeleste) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_marcadeleste/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_marcadeleste?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_marcadeleste/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_marcadeleste?label=incidencias)](https://github.com/elfonochasis/foundryvtt_marcadeleste/issues)
 
-> **Con autorización expresa de la editorial.** El juego pertenece a sus autores y hace falta el manual para jugar.
+> **Sistema oficial**, publicado con la autorización expresa de la editorial. El juego pertenece a sus autores y hace falta el manual para jugar.
 
 Los tres juegos de La Marca del Este en un solo sistema. El Director elige el juego en los ajustes del mundo y cada uno queda aislado del resto, con sus hojas, sus reglas y sus compendios. Solo se automatiza lo que dicen los manuales, y cada automatismo se puede desactivar.
 
@@ -302,7 +302,7 @@ Los tres juegos de La Marca del Este en un solo sistema. El Director elige el ju
   https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_marcadeleste) · [Documentación](https://github.com/elfonochasis/foundryvtt_marcadeleste#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_marcadeleste/issues)
-- **Créditos:** publicado con la autorización expresa de la editorial; no incluye los manuales.
+- **Créditos:** sistema oficial, publicado con la autorización expresa de la editorial; no incluye los manuales.
 
 <sub>[↑ Volver al catálogo](#catálogo)</sub>
 
@@ -315,9 +315,9 @@ Los tres juegos de La Marca del Este en un solo sistema. El Director elige el ju
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_walkure?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_walkure%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_walkure) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_walkure/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_walkure/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_walkure?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_walkure/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_walkure?label=incidencias)](https://github.com/elfonochasis/foundryvtt_walkure/issues)
 
-> **Con autorización expresa de la editorial.** El juego pertenece a sus autores y hace falta el manual para jugar.
+> **Sistema oficial**, publicado con la autorización expresa de la editorial. El juego pertenece a sus autores y hace falta el manual para jugar.
 
-Sistema para jugar con el **CdB Engine**, el motor 2D6 de grados de éxito. Cada mundo elige su ambientación, y con ella cambian las habilidades disponibles, la creación de personajes, el aspecto de las hojas y los compendios visibles.
+Sistema **oficial** para jugar con el **CdB Engine**, el motor 2D6 de grados de éxito. Cada mundo elige su ambientación, y con ella cambian las habilidades disponibles, la creación de personajes, el aspecto de las hojas y los compendios visibles.
 
 | Ambientación | En resumen |
 |---|---|
@@ -346,7 +346,7 @@ Sistema para jugar con el **CdB Engine**, el motor 2D6 de grados de éxito. Cada
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hardboiled?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_hardboiled%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_hardboiled) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_hardboiled/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_hardboiled?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_hardboiled/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_hardboiled?label=incidencias)](https://github.com/elfonochasis/foundryvtt_hardboiled/issues)
 
-> **Con autorización expresa de la editorial.** El juego pertenece a sus autores y hace falta el manual para jugar.
+> **Sistema oficial**, publicado con la autorización expresa de la editorial. El juego pertenece a sus autores y hace falta el manual para jugar.
 
 Sistema para *Hardboiled*, el juego de rol de investigación noir de Mysterious Milk Productions (The Maltese Falcon System): detectives duros, ciudades corruptas y casos que se complican. La hoja imita un expediente policial de los años 30.
 
@@ -995,4 +995,4 @@ Todo esto lo hago en ratos libres y es gratis. Si te resulta útil y quieres inv
 
 ## Aviso
 
-Son proyectos de aficionado, gratuitos y sin ánimo de lucro. **Todos los sistemas son no oficiales salvo La Marca del Este, Hardboiled y CdB Engine · Walküre · Peacemaker**, que se publican con la autorización expresa de su editorial. Los juegos, sus textos, nombres, ambientaciones, ilustraciones y logotipos pertenecen a sus autores y editoriales, y para jugar necesitas los manuales correspondientes. Cada sistema lo recuerda al iniciar un mundo.
+Son proyectos de aficionado, gratuitos y sin ánimo de lucro. **La Marca del Este, Hardboiled y CdB Engine · Walküre · Peacemaker son sistemas oficiales**, publicados con la autorización expresa de su editorial; **el resto son no oficiales**. Los juegos, sus textos, nombres, ambientaciones, ilustraciones y logotipos pertenecen a sus autores y editoriales, y para jugar necesitas los manuales correspondientes. Cada sistema lo recuerda al iniciar un mundo.
