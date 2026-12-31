@@ -389,7 +389,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/powerrangersrpg.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_powerrangersrpg/main/docs/capturas/hoja.jpg",
-      "version": "1.0.1",
+      "version": "1.1.3",
       "foundry": {
         "minimum": "13",
         "verified": "14.371"
@@ -406,7 +406,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest/download/dungeonandkittens.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_dungeonandkittens/main/docs/capturas/hoja.jpg",
-      "version": "1.0.1",
+      "version": "1.1.3",
       "foundry": {
         "minimum": "13",
         "verified": "14"
