@@ -535,6 +535,28 @@
         "western",
         "accion"
       ]
+    },
+    {
+      "id": "punkapocalypticrpg",
+      "tipo": "system",
+      "titulo": "Punkapocalyptic",
+      "repo": "https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg",
+      "resumen": "Punkis y mutantes en el yermo con Punkapocalyptic: el juego de rol (Bad Roll Games): una lámina de anatomía con los atributos en el cuerpo y la sangre que sube con el daño, creación y avance guiados, sendas, mutaciones y mojo, turnos rápidos y lentos, potra, vehículos por partes, bestiario y mesa de la DJ. En español. Requiere el manual.",
+      "resumen_en": "Punks and mutants in the wasteland with Punkapocalyptic: the roleplaying game (Bad Roll Games): an anatomy plate with your attributes on the body and blood rising with damage, guided creation and advancement, paths, mutations and mojo, fast and slow turns, shared luck, vehicles with parts, a bestiary and a GM table. In Spanish. Requires the rulebook.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest/download/punkapocalypticrpg.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_punkapocalypticrpg/main/docs/capturas/personaje.jpg",
+      "version": "1.0.1",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": "2026-12-31",
+      "generos": [
+        "cifi",
+        "humor",
+        "accion"
+      ]
     }
   ]
 }

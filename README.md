@@ -203,6 +203,15 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <sub>Idiomas: es · en</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="#punkapocalyptic"><img src="docs/portadas/punkapocalypticrpg.webp" alt="Punkapocalyptic"></a>
+<b><a href="#punkapocalyptic">Punkapocalyptic</a></b><br>
+<sub>Punkis, mutantes y chatarra en el yermo</sub><br>
+<img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_punkapocalypticrpg?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_punkapocalypticrpg%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_punkapocalypticrpg/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
+<sub>Idiomas: es</sub>
+</td>
+</tr>
 </table>
 
 ### Módulos
@@ -260,6 +269,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 | [Power Rangers RPG](#power-rangers-rpg) | `powerrangersrpg` | [system.json](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/system.json) | [powerrangersrpg.zip](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/powerrangersrpg.zip) |
 | [Dungeons & Kittens](#dungeons--kittens) | `dungeonandkittens` | [system.json](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest/download/system.json) | [dungeonandkittens.zip](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest/download/dungeonandkittens.zip) |
 | [Far West](#far-west) | `farwest` | [system.json](https://github.com/elfonochasis/foundryvtt_farwest/releases/latest/download/system.json) | [farwest.zip](https://github.com/elfonochasis/foundryvtt_farwest/releases/latest/download/farwest.zip) |
+| [Punkapocalyptic](#punkapocalyptic) | `punkapocalypticrpg` | [system.json](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest/download/system.json) | [punkapocalypticrpg.zip](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest/download/punkapocalypticrpg.zip) |
 
 | Módulo | ID | Manifiesto | Descarga |
 |---|---|---|---|
@@ -939,6 +949,35 @@ Sistema no oficial en español e inglés para ***Far West***, el juego de wuxia 
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_farwest) · [Documentación](https://github.com/elfonochasis/foundryvtt_farwest#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_farwest/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_farwest/issues)
 - **Licencia:** código bajo MIT. *Far West* es de Adamant Entertainment. Proyecto de aficionados, gratuito y sin relación con la editorial.
+
+<sub>[↑ Volver al catálogo](#catálogo)</sub>
+
+---
+
+## Punkapocalyptic
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_punkapocalypticrpg/main/docs/capturas/personaje.jpg" alt="Hoja de mercenario" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_punkapocalypticrpg/main/docs/capturas/vehiculo.jpg" alt="Hoja de vehículo" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_punkapocalypticrpg/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_punkapocalypticrpg?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_punkapocalypticrpg%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_punkapocalypticrpg/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_punkapocalypticrpg?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_punkapocalypticrpg?label=incidencias)](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
+Sistema no oficial en español para ***Punkapocalyptic: el juego de rol***, de Bad Roll Games. La hoja es una lámina de anatomía clavada en chapa: cada atributo está en su parte del cuerpo, la sangre sube con el daño y la cresta es de espray. Si tienes los PDF, el sistema recorta de ellos los retratos y el mapa, en tu ordenador.
+
+- **Tiradas:** ventajas y complicaciones sumadas solas, daño con deshacer y potra compartida por el grupo.
+- **Combate:** turnos rápidos y lentos, maniobras, reacciones, explosivos y chungos con su plazo.
+- **Mercenarios:** creación y avance guiados, sendas, talentos, mutaciones, mojo, drogas y descanso.
+- **Vehículos** con daño por partes, persecuciones, choques y gasofa.
+- **Mesa de la DJ:** potra, misiones, entre misiones, tablas y criaturas a tu medida.
+- **Compendios:** trasfondos, sendas, equipo, mutaciones, bestiario, vehículos y tablas.
+- **ID:** `punkapocalypticrpg`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg) · [Documentación](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/blob/main/docs/wiki/Home.md) · [Versiones](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/issues)
+- **Licencia:** código bajo MIT. *Punkapocalyptic* pertenece a Bad Roll Games y a Schwalb Entertainment. Sin ilustraciones del manual. Proyecto de aficionados, gratuito y sin relación con ellos.
 
 <sub>[↑ Volver al catálogo](#catálogo)</sub>
 
