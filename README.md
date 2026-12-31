@@ -25,21 +25,21 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <b><a href="#la-marca-del-este">La Marca del Este</a></b><br>
 <sub>Caja Roja, Crónicas y Marca Estelar en un solo sistema</sub><br>
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_marcadeleste?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_marcadeleste%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_marcadeleste/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
-<sub>Idiomas: es</sub>
+<sub>Idiomas: es · <b>Autorizado por la editorial</b></sub>
 </td>
 <td width="33%" valign="top">
 <a href="#cdb-engine--walküre--peacemaker"><img src="docs/portadas/cdb-engine.webp" alt="CdB Engine · Walküre · Peacemaker"></a>
 <b><a href="#cdb-engine--walküre--peacemaker">CdB Engine · Walküre · Peacemaker</a></b><br>
 <sub>Motor 2D6 con fantasía, la Walküre de 1945 y el Salvaje Oeste</sub><br>
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_walkure?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_walkure%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_walkure/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
-<sub>Idiomas: es</sub>
+<sub>Idiomas: es · <b>Autorizado por la editorial</b></sub>
 </td>
 <td width="33%" valign="top">
 <a href="#hardboiled"><img src="docs/portadas/hardboiled.webp" alt="Hardboiled"></a>
 <b><a href="#hardboiled">Hardboiled</a></b><br>
 <sub>Detectives noir de los años 30 con D100</sub><br>
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hardboiled?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_hardboiled%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_hardboiled/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
-<sub>Idiomas: es · en</sub>
+<sub>Idiomas: es · en · <b>Autorizado por la editorial</b></sub>
 </td>
 </tr>
 <tr>
@@ -283,6 +283,8 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_marcadeleste?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_marcadeleste%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_marcadeleste) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_marcadeleste/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_marcadeleste?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_marcadeleste/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_marcadeleste?label=incidencias)](https://github.com/elfonochasis/foundryvtt_marcadeleste/issues)
 
+> **Con autorización expresa de la editorial.** El juego pertenece a sus autores y hace falta el manual para jugar.
+
 Los tres juegos de La Marca del Este en un solo sistema. El Director elige el juego en los ajustes del mundo y cada uno queda aislado del resto, con sus hojas, sus reglas y sus compendios. Solo se automatiza lo que dicen los manuales, y cada automatismo se puede desactivar.
 
 | Juego | Motor | En resumen |
@@ -300,7 +302,7 @@ Los tres juegos de La Marca del Este en un solo sistema. El Director elige el ju
   https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_marcadeleste) · [Documentación](https://github.com/elfonochasis/foundryvtt_marcadeleste#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_marcadeleste/issues)
-- **Créditos:** proyecto de aficionados sin ánimo de lucro; no incluye los manuales.
+- **Créditos:** publicado con la autorización expresa de la editorial; no incluye los manuales.
 
 <sub>[↑ Volver al catálogo](#catálogo)</sub>
 
@@ -313,7 +315,9 @@ Los tres juegos de La Marca del Este en un solo sistema. El Director elige el ju
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_walkure?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_walkure%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_walkure) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_walkure/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_walkure/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_walkure?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_walkure/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_walkure?label=incidencias)](https://github.com/elfonochasis/foundryvtt_walkure/issues)
 
-Sistema **no oficial** para jugar con el **CdB Engine**, el motor 2D6 de grados de éxito. Cada mundo elige su ambientación, y con ella cambian las habilidades disponibles, la creación de personajes, el aspecto de las hojas y los compendios visibles.
+> **Con autorización expresa de la editorial.** El juego pertenece a sus autores y hace falta el manual para jugar.
+
+Sistema para jugar con el **CdB Engine**, el motor 2D6 de grados de éxito. Cada mundo elige su ambientación, y con ella cambian las habilidades disponibles, la creación de personajes, el aspecto de las hojas y los compendios visibles.
 
 | Ambientación | En resumen |
 |---|---|
@@ -342,6 +346,8 @@ Sistema **no oficial** para jugar con el **CdB Engine**, el motor 2D6 de grados 
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hardboiled?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_hardboiled%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_hardboiled) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_hardboiled/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_hardboiled/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_hardboiled?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_hardboiled/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_hardboiled?label=incidencias)](https://github.com/elfonochasis/foundryvtt_hardboiled/issues)
 
+> **Con autorización expresa de la editorial.** El juego pertenece a sus autores y hace falta el manual para jugar.
+
 Sistema para *Hardboiled*, el juego de rol de investigación noir de Mysterious Milk Productions (The Maltese Falcon System): detectives duros, ciudades corruptas y casos que se complican. La hoja imita un expediente policial de los años 30.
 
 - **Incluye:** tiradas D100, creación de personajes por tiradas o por puntos, dotes investigativas, combate y arsenal (munición, cadencia, encasquillados, explosivos y venenos), persecuciones, atención policial y **9 compendios** (profesiones, dotes, armería, equipo, PNJ, personajes pregenerados, tablas y herramientas del DJ).
@@ -363,6 +369,8 @@ Sistema para *Hardboiled*, el juego de rol de investigación noir de Mysterious 
 <p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/viejaescuela-foundryvtt/main/docs/capturas/selector.png" alt="Selector de juego al crear un mundo" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/viejaescuela-foundryvtt/main/docs/capturas/revisada.png" alt="Vieja Escuela" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/viejaescuela-foundryvtt?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Fviejaescuela-foundryvtt%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/viejaescuela-foundryvtt) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/viejaescuela-foundryvtt/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/viejaescuela-foundryvtt?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/viejaescuela-foundryvtt/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/viejaescuela-foundryvtt?label=incidencias)](https://github.com/elfonochasis/viejaescuela-foundryvtt/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
 
 Sistema para *Vieja Escuela* (edición revisada) y sus trece juegos hermanos. Todos comparten un motor ligero (d20 contra 11, ventaja y desventaja, trasfondos, talentos, instintos y agonía), pero cada ambientación tiene su identidad visual y sus reglas propias. El DJ elige el juego al crear el mundo.
 
@@ -386,6 +394,8 @@ Sistema para *Vieja Escuela* (edición revisada) y sus trece juegos hermanos. To
 <p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_darkexplorers/main/docs/capturas/fantasma.webp" alt="Hoja de fantasma" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_darkexplorers/main/docs/capturas/canal.webp" alt="El canal" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_darkexplorers?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_darkexplorers%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_darkexplorers) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_darkexplorers/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_darkexplorers/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_darkexplorers?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_darkexplorers/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_darkexplorers?label=incidencias)](https://github.com/elfonochasis/foundryvtt_darkexplorers/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
 
 Sistema **no oficial** para *Dark Explorers TV* (DETV), el juego narrativo de terror paranormal de Jesús Muñoz / perversod20: los personajes son el equipo de un programa de cazafantasmas que se emite en directo. Estética de expediente policial y cámara de visión nocturna, entre Phasmophobia y Expediente Warren. Se juega con las reglas del manual por defecto y los extras se activan uno a uno.
 
@@ -412,6 +422,8 @@ Sistema **no oficial** para *Dark Explorers TV* (DETV), el juego narrativo de te
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hermanosdesangre?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_hermanosdesangre%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_hermanosdesangre/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_hermanosdesangre?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_hermanosdesangre?label=incidencias)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/issues)
 
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
 Sistema para *Hermanos de Sangre* (The Hills Press), el juego de rol de operaciones especiales, y sus hacks. El DJ elige la ambientación del mundo y hojas, chat, diálogos y pausa cambian de identidad: la hoja de personaje del manual, el neón de Kowloon o el washi y el irezumi.
 
 - **Ambientaciones:** Hermanos de Sangre (base), Hard Boiled (cine de acción de Hong Kong) y Blood of the Yakuza; *A la deriva* (estrés y trauma) se activa aparte y combina con todas.
@@ -434,6 +446,8 @@ Sistema para *Hermanos de Sangre* (The Hills Press), el juego de rol de operacio
 <p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_enlaoscuridad/main/docs/img/hoja-personaje.png" alt="Hoja de personaje y tarjeta de tirada" width="720"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_enlaoscuridad?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_enlaoscuridad%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_enlaoscuridad/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_enlaoscuridad?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_enlaoscuridad?label=incidencias)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
 
 Sistema para *En la oscuridad*, el juego de rol de ciencia ficción transhumanista de Kobayashi publicado por The Hills Press: fundas corporales, portales de origen extraterrestre y vestigios alienígenas. Se tira 2D6 + atributo contra 7 y solo tiran los jugadores. Hojas negras con la estética del manual; solo se automatiza lo que aparece en él, y cada automatismo se puede desactivar.
 
@@ -460,6 +474,8 @@ Sistema para *En la oscuridad*, el juego de rol de ciencia ficción transhumanis
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/Sistema-Hitos-Foundry-VTT?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2FSistema-Hitos-Foundry-VTT%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/Sistema-Hitos-Foundry-VTT/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/Sistema-Hitos-Foundry-VTT?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/Sistema-Hitos-Foundry-VTT?label=incidencias)](https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/issues)
 
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
 El **sistema Hitos** de Nosolorol para todos sus juegos: al elegir el juego del mundo cambian las hojas, las reglas derivadas, los contadores, el aspecto visual y los compendios. Los mundos de la versión 1.x se migran solos.
 
 - **Juegos:** Hitos: Guía Genérica, Cultos Innombrables, Las Corrientes del Tiempo, 2084, Postapocalyptica: Mundo roto, Trauma Unit, Unrealms y Taura.
@@ -483,6 +499,8 @@ El **sistema Hitos** de Nosolorol para todos sus juegos: al elegir el juego del 
 <p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_gaslands/main/docs/capturas/escuderia.webp" alt="Escudería" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_gaslands/main/docs/capturas/tanque.webp" alt="Tanque" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_gaslands?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_gaslands%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_gaslands) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_gaslands/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_gaslands/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_gaslands?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_gaslands/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_gaslands?label=incidencias)](https://github.com/elfonochasis/foundryvtt_gaslands/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
 
 Sistema **no oficial** para jugar a *Gaslands: Repostado* (HT Publishers), el wargame de carreras y combate de coches en un mundo postapocalíptico. Cada jugador lleva una escudería, la equipa en el taller y sale a la pista a escala real, donde el sistema mide, mueve y resuelve. Hace falta el manual: aquí solo hay valores de juego y resúmenes breves con su página.
 
@@ -511,6 +529,8 @@ Sistema **no oficial** para jugar a *Gaslands: Repostado* (HT Publishers), el wa
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_foxone?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_foxone/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_foxone%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_foxone) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_foxone/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_foxone/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_foxone?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_foxone/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_foxone?label=incidencias)](https://github.com/elfonochasis/foundryvtt_foxone/issues)
 
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
 Sistema **no oficial** para *Fox One: Air Combat Wargame* (Last Bullet Games), el wargame de combate aéreo moderno. Cubre las modalidades PvE, PvP (Alpha 1.2) y Campaña, con un Panel de Misión que lleva la ronda, las fases, las activaciones y los misiles en rumbo.
 
 - **Vuelo sobre el mapa:** al seleccionar un caza aparece el abanico de plantillas de su velocidad con el porcentaje de éxito de cada una, el cono de ataque resultante y qué pasa si fallas. En PvP no se muestra nada hasta declarar la maniobra, como pide el reglamento.
@@ -538,6 +558,8 @@ Sistema **no oficial** para *Fox One: Air Combat Wargame* (Last Bullet Games), e
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_swd6redux?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_swd6redux%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_swd6redux) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_swd6redux/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_swd6redux?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_swd6redux/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_swd6redux?label=incidencias)](https://github.com/elfonochasis/foundryvtt_swd6redux/issues)
 
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
 Sistema en español para **SWD6 Redux (REUP)**, la versión revisada del clásico juego de rol D6 de la galaxia lejana. Automatiza las reglas y trae los datos de juego con la página donde consultarlos; para jugar hace falta el manual.
 
 - **Hojas:** personaje con creación y recuento de dados, versión reducida para PNJ, droides y criaturas, y hoja de vehículo y nave con computadora de puntería, escudos por ángulo, sensores, armas y tripulación.
@@ -564,6 +586,8 @@ Sistema en español para **SWD6 Redux (REUP)**, la versión revisada del clásic
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_blacksad?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_blacksad%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_blacksad) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_blacksad/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_blacksad/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_blacksad?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_blacksad/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_blacksad?label=incidencias)](https://github.com/elfonochasis/foundryvtt_blacksad/issues)
 
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
 Sistema no oficial en español para **Blacksad: Juego de Rol** (Nosolorol). La hoja es una página de cómic entintada cuyos márgenes se cierran según cae la Conciencia. Hace falta el manual para jugar.
 
 - **Tiradas en el chat:** activa aspectos, repite dados, mueve puntos de rasgo y deja que el sistema cancele éxitos y fallos.
@@ -589,6 +613,8 @@ Sistema no oficial en español para **Blacksad: Juego de Rol** (Nosolorol). La h
 <p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_frostgrave/main/docs/capturas/banda-fg2.webp" alt="Frostgrave: banda" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_frostgrave/main/docs/capturas/figura-sg.webp" alt="Stargrave: hoja de figura" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_frostgrave?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_frostgrave%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_frostgrave) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_frostgrave/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_frostgrave/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_frostgrave?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_frostgrave/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_frostgrave?label=incidencias)](https://github.com/elfonochasis/foundryvtt_frostgrave/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
 
 Sistema **no oficial** para los wargames de escaramuzas de Joseph A. McCullough: *Frostgrave* (1.ª y 2.ª edición), con bandas de magos en la ciudad helada, y *Stargrave*, con tripulaciones en el espacio. Al elegir la ambientación cambian la interfaz, el chat y los dados, y cada hoja conserva el aspecto de su manual. Hacen falta los manuales: aquí solo hay valores de juego y resúmenes breves.
 
@@ -617,6 +643,8 @@ Sistema **no oficial** para los wargames de escaramuzas de Joseph A. McCullough:
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_peregrinosruina?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_peregrinosruina%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_peregrinosruina) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_peregrinosruina/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_peregrinosruina?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_peregrinosruina?label=incidencias)](https://github.com/elfonochasis/foundryvtt_peregrinosruina/issues)
 
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
 Sistema no oficial en español para **Peregrinos de la Ruina** (*Ruination Pilgrimage*, de Donn Stroud), terror medieval con el Panic Engine. La hoja es una estampa grabada en madera en la que la Muerte se acerca con cada Herida. Hace falta el manual para jugar.
 
 - **Tiradas:** d100 con ventaja y desventaja calculadas, Pesar por cada fallo y tabla de desesperación automática.
@@ -642,6 +670,8 @@ Sistema no oficial en español para **Peregrinos de la Ruina** (*Ruination Pilgr
 <p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_helveczia/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_helveczia/main/docs/capturas/creacion.jpg" alt="Creación" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_helveczia?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_helveczia%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_helveczia) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_helveczia/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_helveczia/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_helveczia?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_helveczia/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_helveczia?label=incidencias)](https://github.com/elfonochasis/foundryvtt_helveczia/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
 
 Sistema no oficial en español para **Helvéczia**, la fantasía picaresca de Gabor Lux. La hoja es una página del manual, con orla y grabados de la época, y la Virtud, una regla entre el Diablo y la iglesia. Hace falta el manual para jugar.
 
@@ -669,6 +699,8 @@ Sistema no oficial en español para **Helvéczia**, la fantasía picaresca de Ga
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_cthulhubay?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_cthulhubay%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_cthulhubay) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_cthulhubay/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_cthulhubay?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_cthulhubay/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_cthulhubay?label=incidencias)](https://github.com/elfonochasis/foundryvtt_cthulhubay/issues)
 
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
 Sistema no oficial en español para **Cthulhu Bay**, el juego de investigación y terror de Jack Gentile. La hoja es una plana de anuncios de los años veinte, con los grabados del manual, y el agua sube en cada Recurso con cada Tamaño perdido.
 
 - **Chequeos:** el diálogo reúne rol, Objeto, preguntas, heridas y fobias, anula Ventajas con Desventajas y gasta lo que se usa. Los fallos bajan el dado, suman PR y abren la Tabla de Heridas o la de conmoción.
@@ -693,6 +725,8 @@ Sistema no oficial en español para **Cthulhu Bay**, el juego de investigación 
 <p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_vileborn/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_vileborn/main/docs/capturas/creacion.jpg" alt="Creación" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_vileborn?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_vileborn%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_vileborn) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_vileborn/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_vileborn/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_vileborn?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_vileborn/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_vileborn?label=incidencias)](https://github.com/elfonochasis/foundryvtt_vileborn/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
 
 Sistema no oficial en español para ***Vileborn: Abraza tu Oscuridad***, de Claudio Pustorino. La hoja es la lámina del vilnacido, con la figura en un anillo de rasgos, y la tinta de su herencia la va invadiendo. Hace falta el manual para jugar.
 
@@ -720,6 +754,8 @@ Sistema no oficial en español para ***Vileborn: Abraza tu Oscuridad***, de Clau
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_fanhunter?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_fanhunter%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_fanhunter) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_fanhunter/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_fanhunter/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_fanhunter?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_fanhunter/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_fanhunter?label=incidencias)](https://github.com/elfonochasis/foundryvtt_fanhunter/issues)
 
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
 Sistema no oficial en español para **Fanhunter, el juego de rol epicodecadente** (3.ª edición). La ficha es la hoja oficial convertida en una página de tebeo. Si tienes el PDF, el sistema recorta de él el logotipo, los arquetipos y 28 retratos, en tu ordenador.
 
 - **Chequeos:** los 6 se repiten, la potra se gasta desde la tarjeta y las consecuencias esperan a que aceptes el resultado. Competiciones, trabajo en peña y las tres soluciones para cuando falta la habilidad.
@@ -745,6 +781,8 @@ Sistema no oficial en español para **Fanhunter, el juego de rol epicodecadente*
 <p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_warstories/main/docs/capturas/personaje-2.jpg" alt="Combate" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_warstories/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_warstories?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_warstories/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_warstories%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_warstories) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_warstories/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_warstories/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_warstories?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_warstories/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_warstories?label=incidencias)](https://github.com/elfonochasis/foundryvtt_warstories/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
 
 Sistema no oficial en español e inglés para ***War Stories: A World War 2 RPG***, de Firelock Games. La hoja es el costado de un semioruga: tu nombre a plantilla sobre la chapa, la Resistencia en la estrella y la munición en cartuchos. Hace falta el manual para jugar.
 
@@ -772,6 +810,8 @@ Sistema no oficial en español e inglés para ***War Stories: A World War 2 RPG*
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_porlastierrashundidas?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_porlastierrashundidas%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_porlastierrashundidas/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_porlastierrashundidas?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_porlastierrashundidas?label=incidencias)](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/issues)
 
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
 Sistema no oficial en **español e inglés** para **Por las Tierras Hundidas y otras aventuras**, el juego de espada y brujería de Flatland Games. La hoja es una bajada del cielo al fondo del mar: la marea sube al perder puntos de golpe y los atributos cuelgan como sondas. Si tienes los PDF del manual, los libretos o los mapas, el sistema saca de ellos los textos íntegros y las escenas, en tu ordenador.
 
 - **Creación:** los trece libretos con sus tablas, el método rápido, clase a medida y personajes arcanos.
@@ -797,6 +837,8 @@ Sistema no oficial en **español e inglés** para **Por las Tierras Hundidas y o
 <p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_runecairn/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_runecairn/main/docs/capturas/monstruos.jpg" alt="Bestiario" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_runecairn?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_runecairn%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_runecairn) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_runecairn/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_runecairn/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_runecairn?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_runecairn/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_runecairn?label=incidencias)](https://github.com/elfonochasis/foundryvtt_runecairn/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
 
 Sistema no oficial en español e inglés para ***Runecairn***, la fantasía nórdica de Colin Le Sueur. La hoja es el ajuar de un túmulo: armas y objetos vikingos en grabados de época sobre negro, y una vitrina de diez huecos que la Fatiga va ocupando.
 
@@ -824,6 +866,8 @@ Sistema no oficial en español e inglés para ***Runecairn***, la fantasía nór
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_powerrangersrpg?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_powerrangersrpg%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_powerrangersrpg) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_powerrangersrpg/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_powerrangersrpg?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_powerrangersrpg?label=incidencias)](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/issues)
 
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
 Sistema no oficial en español para ***Power Rangers Roleplaying Game***, el juego Essence20 de Renegade. La hoja es el instante de la transformación: un corte en diagonal entre el papel y tu color, que la inunda entera al transformarte. Si tienes el PDF, el sistema recorta de él los retratos, en tu ordenador.
 
 - **Tiradas:** escalera de dados, ventaja y desventaja, especialidades, críticos, pifias y puntos de historia.
@@ -850,6 +894,8 @@ Sistema no oficial en español para ***Power Rangers Roleplaying Game***, el jue
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_dungeonandkittens?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_dungeonandkittens%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_dungeonandkittens/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_dungeonandkittens?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_dungeonandkittens?label=incidencias)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/issues)
 
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
 Sistema no oficial en español para ***Dungeons & Kittens***, el juego de gatitos desterrados de EDGE Studio. La hoja es un camino por las pinturas del manual, de la casa del árbol a la hoguera, con las cabezas de gato y la letra de la hoja oficial. El arte no se reparte: el sistema lo recorta de tu PDF, en tu ordenador; las capturas son sin importar.
 
 - **Creación:** las 18 infancias con su gatributo y su mochila, en una ventana que lleva las cuentas, o al azar.
@@ -875,6 +921,8 @@ Sistema no oficial en español para ***Dungeons & Kittens***, el juego de gatito
 <p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_farwest/main/docs/capturas/heroe-2.jpg" alt="Espíritu y habilidades" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_farwest/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"></p>
 
 [![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_farwest?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_farwest/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_farwest%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_farwest) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_farwest/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_farwest/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_farwest?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_farwest/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_farwest?label=incidencias)](https://github.com/elfonochasis/foundryvtt_farwest/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
 
 Sistema no oficial en español e inglés para ***Far West***, el juego de wuxia y western de Adamant Entertainment. La hoja es un tambor de revólver: un atributo en cada recámara, el Espíritu en el cinto y cada herida, un balazo. Hace falta el manual para jugar.
 
@@ -947,4 +995,4 @@ Todo esto lo hago en ratos libres y es gratis. Si te resulta útil y quieres inv
 
 ## Aviso
 
-Son proyectos de aficionado, sin ánimo de lucro. Los nombres de los juegos, sus ambientaciones y logotipos pertenecen a sus autores y editoriales; para jugar necesitarás los manuales correspondientes.
+Son proyectos de aficionado, gratuitos y sin ánimo de lucro. **Todos los sistemas son no oficiales salvo La Marca del Este, Hardboiled y CdB Engine · Walküre · Peacemaker**, que se publican con la autorización expresa de su editorial. Los juegos, sus textos, nombres, ambientaciones, ilustraciones y logotipos pertenecen a sus autores y editoriales, y para jugar necesitas los manuales correspondientes. Cada sistema lo recuerda al iniciar un mundo.
