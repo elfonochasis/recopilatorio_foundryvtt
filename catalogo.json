@@ -2,7 +2,7 @@
   "autor": "elfonochasis",
   "recopilatorio": "https://github.com/elfonochasis/recopilatorio_foundryvtt",
   "kofi": "https://ko-fi.com/elfonochasis",
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "excluir": [],
   "paquetes": [
     {
@@ -15,12 +15,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/marca-del-este.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png",
-      "version": "0.15.123",
+      "version": "0.15.149",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-29"
+      "publicado": "2026-12-31"
     },
     {
       "id": "cdb-engine",
@@ -32,12 +32,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/cdb-engine.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/expediente.webp",
-      "version": "2.0.20",
+      "version": "2.0.21",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-29"
+      "publicado": "2026-12-31"
     },
     {
       "id": "hardboiled",
@@ -49,12 +49,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/hardboiled.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/portada.jpg",
-      "version": "1.1.15",
+      "version": "1.1.16",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-29"
+      "publicado": "2026-12-31"
     },
     {
       "id": "vieja-escuela",
@@ -66,12 +66,12 @@
       "manifiesto": "https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/vieja-escuela.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/viejaescuela-foundryvtt/main/docs/capturas/oeste.png",
-      "version": "1.0.18",
+      "version": "1.0.19",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-29"
+      "publicado": "2026-12-31"
     },
     {
       "id": "dark-explorers",
@@ -82,12 +82,12 @@
       "resumen_en": "Live-streamed paranormal horror: investigators, producer-controlled gadgets, interactive hunts, camera effects and a simulated or Twitch live chat.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/dark-explorers.zip",
-      "version": "1.5.10",
+      "version": "1.5.11",
       "foundry": {
         "minimum": "13",
         "verified": "14.371"
       },
-      "publicado": "2026-12-29",
+      "publicado": "2026-12-31",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_darkexplorers/main/docs/capturas/investigador.webp"
     },
     {
@@ -150,7 +150,7 @@
       "resumen_en": "Post-apocalyptic car combat with Gaslands Refuelled: teams and sponsors, workshop, real-scale movement templates, skid dice, collisions, audience votes, scenarios, campaigns and automated rivals.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/gaslands.zip",
-      "version": "1.11.24",
+      "version": "1.11.25",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -219,12 +219,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_modulo_adventureforge/main/docs/screenshots/panel-inicio.webp",
-      "version": "2.39.0",
+      "version": "2.48.0",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-30"
+      "publicado": "2026-12-31"
     },
     {
       "id": "frostgrave",
