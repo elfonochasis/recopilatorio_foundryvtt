@@ -188,6 +188,13 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_powerrangersrpg?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_powerrangersrpg%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_powerrangersrpg/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
 <sub>Idiomas: es</sub>
 </td>
+<td width="33%" valign="top">
+<a href="#dungeons--kittens"><img src="docs/portadas/dungeonandkittens.webp" alt="Dungeons & Kittens"></a>
+<b><a href="#dungeons--kittens">Dungeons & Kittens</a></b><br>
+<sub>Gatitos desterrados en una torre muy alta</sub><br>
+<img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_dungeonandkittens?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_dungeonandkittens%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_dungeonandkittens/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
+<sub>Idiomas: es</sub>
+</td>
 </tr>
 </table>
 
@@ -244,6 +251,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 | [Por las Tierras Hundidas](#por-las-tierras-hundidas) | `porlastierrashundidas` | [system.json](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/system.json) | [porlastierrashundidas.zip](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/porlastierrashundidas.zip) |
 | [Runecairn](#runecairn) | `runecairn` | [system.json](https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/system.json) | [runecairn.zip](https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/runecairn.zip) |
 | [Power Rangers RPG](#power-rangers-rpg) | `powerrangersrpg` | [system.json](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/system.json) | [powerrangersrpg.zip](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/powerrangersrpg.zip) |
+| [Dungeons & Kittens](#dungeons--kittens) | `dungeonandkittens` | [system.json](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest/download/system.json) | [dungeonandkittens.zip](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest/download/dungeonandkittens.zip) |
 
 | Módulo | ID | Manifiesto | Descarga |
 |---|---|---|---|
@@ -822,6 +830,32 @@ Sistema no oficial en español para ***Power Rangers Roleplaying Game***, el jue
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_powerrangersrpg) · [Documentación](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/blob/main/docs/wiki/Home.md) · [Versiones](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/issues)
 - **Licencia:** código bajo MIT. *Power Rangers Roleplaying Game* es de Renegade Game Studios; Power Rangers, de SCG Power Rangers LLC y Hasbro. Sin ilustraciones del manual; hace falta el manual para jugar. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+<sub>[↑ Volver al catálogo](#catálogo)</sub>
+
+---
+
+## Dungeons & Kittens
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_dungeonandkittens/main/docs/capturas/portada.jpg" alt="Hoja de un gatito y tarjetas de chat" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_dungeonandkittens/main/docs/capturas/rina.jpg" alt="Riña de colmillos" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_dungeonandkittens/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_dungeonandkittens?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_dungeonandkittens%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_dungeonandkittens/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_dungeonandkittens?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_dungeonandkittens?label=incidencias)](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/issues)
+
+Sistema no oficial en español para ***Dungeons & Kittens***, el juego de gatitos desterrados de EDGE Studio. La hoja es la torre de la Ciudad Rascador vista en corte: se baja del tejado a los calabozos en ascensor, los atributos son rascadores y el Corazón, farolillos. Si tienes el PDF, el sistema recorta de él 75 ilustraciones, en tu ordenador.
+
+- **Creación:** las 18 infancias con su gatributo y su mochila, en una ventana que lleva las cuentas, o al azar.
+- **Tiradas y miaugia:** dados que se repiten desde el chat, triples, Amiaustad, 36 hechizos y accidentes miáugicos.
+- **Riñas de colmillos y de garras:** iniciativa que pasa de bando, defensa guardada, estorbos y heridas.
+- **El libro de la Narradora:** grupo, comidas y noches, tiradas pedidas, tareas largas, experiencia y Crimsonfief al azar.
+- **Compendios:** infancias, hechizos, objetos purreciosos, 5 gatitos listos, 74 extras y 44 tablas.
+- **ID:** `dungeonandkittens`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_dungeonandkittens) · [Documentación](https://github.com/elfonochasis/foundryvtt_dungeonandkittens#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/issues)
+- **Licencia:** código bajo MIT. *Dungeons & Kittens* es de sus autores y de EDGE Studio. Sin ilustraciones del manual; hace falta el manual para jugar. Proyecto de aficionados, gratuito y sin relación con ellos.
 
 <sub>[↑ Volver al catálogo](#catálogo)</sub>
 
