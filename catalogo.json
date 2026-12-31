@@ -361,6 +361,23 @@
         "verified": "14"
       },
       "publicado": "2026-12-30"
+    },
+    {
+      "id": "runecairn",
+      "tipo": "system",
+      "titulo": "Runecairn",
+      "repo": "https://github.com/elfonochasis/foundryvtt_runecairn",
+      "resumen": "Fantasía nórdica con Runecairn, de Colin Le Sueur: creación guiada, reacciones desde el chat, daño crítico y presagios, Fatiga que ocupa huecos del inventario, hogueras, almas y muerte, las 110 criaturas del Bestiario, generador de descensos y oráculo de runas. En español e inglés.",
+      "resumen_en": "Norse fantasy with Colin Le Sueur's Runecairn: guided creation, reactions from the chat, critical damage and omens, Fatigue that fills inventory slots, bonfires, souls and death, the 110 creatures of the Bestiary, a delve generator and a rune oracle. In English and Spanish.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/runecairn.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_runecairn/main/docs/capturas/hoja.jpg",
+      "version": "1.0.1",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": "2026-12-31"
     }
   ]
 }

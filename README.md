@@ -172,6 +172,13 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_warstories?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_warstories%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_warstories/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
 <sub>Idiomas: es · en</sub>
 </td>
+<td width="33%" valign="top">
+<a href="#runecairn"><img src="docs/portadas/runecairn.webp" alt="Runecairn"></a>
+<b><a href="#runecairn">Runecairn</a></b><br>
+<sub>Fantasía nórdica entre hogueras y túmulos</sub><br>
+<img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_runecairn?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_runecairn%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_runecairn/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
+<sub>Idiomas: es · en</sub>
+</td>
 </tr>
 </table>
 
@@ -226,6 +233,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 | [Fanhunter](#fanhunter) | `fanhunter` | [system.json](https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/system.json) | [fanhunter.zip](https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/fanhunter.zip) |
 | [War Stories](#war-stories) | `warstories` | [system.json](https://github.com/elfonochasis/foundryvtt_warstories/releases/latest/download/system.json) | [warstories.zip](https://github.com/elfonochasis/foundryvtt_warstories/releases/latest/download/warstories.zip) |
 | [Por las Tierras Hundidas](#por-las-tierras-hundidas) | `porlastierrashundidas` | [system.json](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/system.json) | [porlastierrashundidas.zip](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/porlastierrashundidas.zip) |
+| [Runecairn](#runecairn) | `runecairn` | [system.json](https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/system.json) | [runecairn.zip](https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/runecairn.zip) |
 
 | Módulo | ID | Manifiesto | Descarga |
 |---|---|---|---|
@@ -752,6 +760,32 @@ Sistema no oficial en **español e inglés** para **Por las Tierras Hundidas y o
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas) · [Documentación](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/issues)
 - **Licencia:** código bajo MIT. *Through Sunken Lands and Other Adventures* © Flatland Games; edición española de Outremer. Sin ilustraciones ni textos del manual; hace falta el manual para jugar. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+<sub>[↑ Volver al catálogo](#catálogo)</sub>
+
+---
+
+## Runecairn
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_runecairn/main/docs/capturas/hoja.jpg" alt="Hoja de Aventurero" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_runecairn/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_runecairn/main/docs/capturas/monstruos.jpg" alt="Bestiario" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_runecairn?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_runecairn%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_runecairn) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_runecairn/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_runecairn/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_runecairn?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_runecairn/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_runecairn?label=incidencias)](https://github.com/elfonochasis/foundryvtt_runecairn/issues)
+
+Sistema no oficial en español e inglés para ***Runecairn***, la fantasía nórdica de Colin Le Sueur. La hoja es el ajuar de un túmulo: armas y objetos vikingos en grabados de época sobre negro, y una vitrina de diez huecos que la Fatiga va ocupando.
+
+- **Combate:** ventaja al daño, resistencias, golpes atroces, reacciones desde la tarjeta del golpe, daño crítico y presagios.
+- **Hogueras y almas:** descanso, mejoras, enemigos que renacen, muerte y almas que se recuperan o se pierden.
+- **Automatismos de turno:** toxina, hemorragia, regeneración, rabia y sorpresa.
+- **Fuego del Guardián:** grupo, generador de descensos y oráculo de runas para jugar en solitario.
+- **Compendios en los dos idiomas:** clases, equipo, conjuros, las 110 criaturas del Bestiario, tablas y reglas a mano.
+- **ID:** `runecairn`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_runecairn) · [Documentación](https://github.com/elfonochasis/foundryvtt_runecairn#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_runecairn/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_runecairn/issues)
+- **Licencia:** código bajo MIT; texto del juego bajo CC BY-SA 4.0, © Colin Le Sueur, By Odin's Beard RPG; ilustraciones de Kim Diaz Holm (CC BY 4.0) y grabados de época en dominio público. Proyecto de aficionados, gratuito y sin relación con ellos.
 
 <sub>[↑ Volver al catálogo](#catálogo)</sub>
 
