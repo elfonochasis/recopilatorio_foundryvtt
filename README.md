@@ -180,6 +180,15 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <sub>Idiomas: es · en</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="#power-rangers-rpg"><img src="docs/portadas/powerrangersrpg.webp" alt="Power Rangers RPG"></a>
+<b><a href="#power-rangers-rpg">Power Rangers RPG</a></b><br>
+<sub>Transformación, zords y monstruos que crecen</sub><br>
+<img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_powerrangersrpg?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_powerrangersrpg%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_powerrangersrpg/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
+<sub>Idiomas: es</sub>
+</td>
+</tr>
 </table>
 
 ### Módulos
@@ -234,6 +243,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 | [War Stories](#war-stories) | `warstories` | [system.json](https://github.com/elfonochasis/foundryvtt_warstories/releases/latest/download/system.json) | [warstories.zip](https://github.com/elfonochasis/foundryvtt_warstories/releases/latest/download/warstories.zip) |
 | [Por las Tierras Hundidas](#por-las-tierras-hundidas) | `porlastierrashundidas` | [system.json](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/system.json) | [porlastierrashundidas.zip](https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/porlastierrashundidas.zip) |
 | [Runecairn](#runecairn) | `runecairn` | [system.json](https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/system.json) | [runecairn.zip](https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/runecairn.zip) |
+| [Power Rangers RPG](#power-rangers-rpg) | `powerrangersrpg` | [system.json](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/system.json) | [powerrangersrpg.zip](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/powerrangersrpg.zip) |
 
 | Módulo | ID | Manifiesto | Descarga |
 |---|---|---|---|
@@ -786,6 +796,32 @@ Sistema no oficial en español e inglés para ***Runecairn***, la fantasía nór
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_runecairn) · [Documentación](https://github.com/elfonochasis/foundryvtt_runecairn#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_runecairn/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_runecairn/issues)
 - **Licencia:** código bajo MIT; texto del juego bajo CC BY-SA 4.0, © Colin Le Sueur, By Odin's Beard RPG; ilustraciones de Kim Diaz Holm (CC BY 4.0) y grabados de época en dominio público. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+<sub>[↑ Volver al catálogo](#catálogo)</sub>
+
+---
+
+## Power Rangers RPG
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_powerrangersrpg/main/docs/capturas/portada.jpg" alt="Hoja transformada y tarjetas de chat" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_powerrangersrpg/main/docs/capturas/zord.jpg" alt="Zord y megaforma" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_powerrangersrpg/main/docs/capturas/panel.jpg" alt="Sala de mando y amenaza" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_powerrangersrpg?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_powerrangersrpg%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_powerrangersrpg) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_powerrangersrpg/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_powerrangersrpg?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_powerrangersrpg?label=incidencias)](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/issues)
+
+Sistema no oficial en español para ***Power Rangers Roleplaying Game***, el juego Essence20 de Renegade. La hoja es el instante de la transformación: un corte en diagonal entre el papel y tu color, que la inunda entera al transformarte. Si tienes el PDF, el sistema recorta de él los retratos, en tu ordenador.
+
+- **Tiradas:** escalera de dados, ventaja y desventaja, especialidades, críticos, pifias y puntos de historia.
+- **Rangers:** creación guiada y siete espectros hasta nivel 20, con usos y costes controlados.
+- **Zords y megaformas:** se construyen a tu nivel y se combinan, con la salud de cada pieza por separado.
+- **Amenazas** que crecen con sus datos nuevos, puntos débiles y resistencias.
+- **Sala de mando:** equipo, tiradas pedidas, escenas, sesiones y daño a varias fichas.
+- **ID:** `powerrangersrpg`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_powerrangersrpg) · [Documentación](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/blob/main/docs/wiki/Home.md) · [Versiones](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_powerrangersrpg/issues)
+- **Licencia:** código bajo MIT. *Power Rangers Roleplaying Game* es de Renegade Game Studios; Power Rangers, de SCG Power Rangers LLC y Hasbro. Sin ilustraciones del manual; hace falta el manual para jugar. Proyecto de aficionados, gratuito y sin relación con ellos.
 
 <sub>[↑ Volver al catálogo](#catálogo)</sub>
 

@@ -378,6 +378,23 @@
         "verified": "14"
       },
       "publicado": "2026-12-31"
+    },
+    {
+      "id": "powerrangersrpg",
+      "tipo": "system",
+      "titulo": "Power Rangers RPG",
+      "repo": "https://github.com/elfonochasis/foundryvtt_powerrangersrpg",
+      "resumen": "Power Rangers Roleplaying Game (Essence20) con una hoja que se tiñe de tu color al transformarte: siete espectros hasta nivel 20, creación guiada, escalera de dados con especialidades, zords que se construyen y se combinan en megaformas, amenazas que crecen y sala de mando para quien dirige. En español. Requiere el manual.",
+      "resumen_en": "Power Rangers Roleplaying Game (Essence20) on a sheet that floods with your colour when you morph: seven spectrums up to level 20, guided creation, skill dice ladder with specializations, zords you build and combine into megaforms, threats that grow and a command panel for the GM. Interface in Spanish. Requires the corebook.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/powerrangersrpg.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_powerrangersrpg/main/docs/capturas/hoja.jpg",
+      "version": "1.0.1",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": "2026-12-31"
     }
   ]
 }
