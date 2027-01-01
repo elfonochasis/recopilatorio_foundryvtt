@@ -218,6 +218,13 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_thousandsuns?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_thousandsuns%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_thousandsuns/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
 <sub>Idiomas: es</sub>
 </td>
+<td width="33%" valign="top">
+<a href="#assassins-creed"><img src="docs/portadas/assasinscreed.webp" alt="Assassin's Creed"></a>
+<b><a href="#assassins-creed">Assassin's Creed</a></b><br>
+<sub>Recuerdos ajenos, sincronía y efecto sangrado</sub><br>
+<img src="https://img.shields.io/github/v/release/elfonochasis/elfonochasis-foundryvtt_assasinscreed?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Felfonochasis-foundryvtt_assasinscreed%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/elfonochasis-foundryvtt_assasinscreed/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
+<sub>Idiomas: es</sub>
+</td>
 </tr>
 </table>
 
@@ -278,6 +285,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 | [Far West](#far-west) | `farwest` | [system.json](https://github.com/elfonochasis/foundryvtt_farwest/releases/latest/download/system.json) | [farwest.zip](https://github.com/elfonochasis/foundryvtt_farwest/releases/latest/download/farwest.zip) |
 | [Punkapocalyptic](#punkapocalyptic) | `punkapocalypticrpg` | [system.json](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest/download/system.json) | [punkapocalypticrpg.zip](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest/download/punkapocalypticrpg.zip) |
 | [Thousand Suns](#thousand-suns) | `thousandsuns` | [system.json](https://github.com/elfonochasis/foundryvtt_thousandsuns/releases/latest/download/system.json) | [thousandsuns.zip](https://github.com/elfonochasis/foundryvtt_thousandsuns/releases/latest/download/thousandsuns.zip) |
+| [Assassin's Creed](#assassins-creed) | `assasinscreed` | [system.json](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/releases/latest/download/system.json) | [assasinscreed.zip](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/releases/latest/download/assasinscreed.zip) |
 
 | Módulo | ID | Manifiesto | Descarga |
 |---|---|---|---|
@@ -1016,6 +1024,33 @@ Sistema no oficial en español para ***Thousand Suns***, el juego de ciencia fic
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_thousandsuns) · [Documentación](https://github.com/elfonochasis/foundryvtt_thousandsuns/blob/main/docs/wiki/Home.md) · [Versiones](https://github.com/elfonochasis/foundryvtt_thousandsuns/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_thousandsuns/issues)
 - **Licencia:** código bajo MIT. *Thousand Suns* pertenece a sus autores. Sin ilustraciones del manual. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+<sub>[↑ Volver al catálogo](#catálogo)</sub>
+
+---
+
+## Assassin's Creed
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/main/docs/capturas/portada.jpg" alt="Hoja de descendiente y tarjetas de chat" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/main/docs/capturas/testigo.jpg" alt="Hoja de testigo" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/main/docs/capturas/panel.jpg" alt="Consola del Lector" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/elfonochasis-foundryvtt_assasinscreed?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Felfonochasis-foundryvtt_assasinscreed%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/elfonochasis-foundryvtt_assasinscreed/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/elfonochasis-foundryvtt_assasinscreed?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/elfonochasis-foundryvtt_assasinscreed?label=incidencias)](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
+Sistema no oficial en español para ***Assassin's Creed: El juego de rol***. La hoja es un recuerdo que se rehace mientras caes hacia él: un grabado de la época partido en franjas, los enfoques como cadenas de eslabones y una hélice que baja del 25 al 100 %. Si tienes los PDF, el sistema saca de ellos los testigos y las secuencias, en tu ordenador.
+
+- **Pruebas:** enfoque y reacción con rasgos, equipo, incrementos y dados adicionales. Daño y contratiempos automáticos, con deshacer.
+- **Personajes:** descendientes y testigos, sincronía y sangrado, antepasados, experiencia y creación guiada.
+- **Para quien dirige:** consola con la dotación, objetivos clave, contratiempos, modificadores y peticiones de tirada.
+- **Compendios:** cartas de habilidad, Fragmentos del Edén, personajes de muestra originales y pantalla, con la página del manual.
+- **ID:** `assasinscreed`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed) · [Documentación](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/blob/main/docs/wiki/Home.md) · [Versiones](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/releases) · [Incidencias](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/issues)
+- **Licencia:** código bajo MIT. *Assassin's Creed* es de Ubisoft; el juego de rol, de CMON, con edición española de Devir. Sin ilustraciones ni textos de los manuales. Proyecto de aficionados, gratuito y sin relación con ellos.
 
 <sub>[↑ Volver al catálogo](#catálogo)</sub>
 
