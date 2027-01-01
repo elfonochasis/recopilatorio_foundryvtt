@@ -582,13 +582,13 @@
       "id": "assasinscreed",
       "tipo": "system",
       "titulo": "Assassin's Creed",
-      "repo": "https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed",
+      "repo": "https://github.com/elfonochasis/foundryvtt_assasinscreed",
       "resumen": "Assassin's Creed: El juego de rol, con una hoja que es un recuerdo a medio rehacer: grabados de cada época, enfoques como cadenas de eslabones y una hélice de sincronía o sangrado. Pruebas con incrementos y dados adicionales, daños y contratiempos, antepasados, Fragmentos del Edén, creación guiada, consola para quien dirige e importador de tus PDF. En español. Requiere los manuales.",
       "resumen_en": "Assassin's Creed Roleplaying Game on a sheet that is a half-rebuilt memory: period engravings, approaches drawn as chains and a helix of synchrony or bleeding. Tests with increments and extra dice, damage and setbacks, ancestors, Pieces of Eden, guided creation, a GM console and an importer for your own PDFs. Interface in Spanish. Requires the rulebooks.",
-      "manifiesto": "https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/releases/latest/download/system.json",
-      "descarga": "https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/releases/latest/download/assasinscreed.zip",
-      "imagen": "https://raw.githubusercontent.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/main/docs/capturas/portada.jpg",
-      "version": "1.0.1",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_assasinscreed/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_assasinscreed/releases/latest/download/assasinscreed.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_assasinscreed/main/docs/capturas/portada.jpg",
+      "version": "1.0.2",
       "foundry": {
         "minimum": "13",
         "verified": "14.371"
