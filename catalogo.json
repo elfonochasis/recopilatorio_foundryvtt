@@ -2,7 +2,7 @@
   "autor": "elfonochasis",
   "recopilatorio": "https://github.com/elfonochasis/recopilatorio_foundryvtt",
   "kofi": "https://ko-fi.com/elfonochasis",
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "excluir": [],
   "paquetes": [
     {
@@ -556,6 +556,26 @@
         "cifi",
         "humor",
         "accion"
+      ]
+    },
+    {
+      "id": "thousandsuns",
+      "tipo": "system",
+      "titulo": "Thousand Suns",
+      "repo": "https://github.com/elfonochasis/foundryvtt_thousandsuns",
+      "resumen": "Ciencia ficción imperial con Thousand Suns (James Maliszewski): la cubierta de un libro de bolsillo de los setenta, con un retrato que eclipsa un sol al perder Vitalidad y los atributos como planetas. Pruebas de 2D12 con puntos de acción y ganchos, combate, psi, cibernética, naves con puestos de puente, creación guiada, generadores de sectores y mundos, comercio y mesa de dirección. Requiere el manual.",
+      "resumen_en": "Imperial science fiction with Thousand Suns (James Maliszewski): a seventies paperback cover where the portrait eclipses a sun as Vitality drops and the attributes are planets. 2D12 tests with action points and hooks, combat, psi, cybernetics, starships with bridge stations, guided creation, sector and world generators, trade and a GM's table. Interface in Spanish. Requires the rulebook.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_thousandsuns/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_thousandsuns/releases/latest/download/thousandsuns.zip",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_thousandsuns/main/docs/capturas/hoja.jpg",
+      "version": "1.0.1",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": "2027-01-01",
+      "generos": [
+        "cifi"
       ]
     }
   ]

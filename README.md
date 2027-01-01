@@ -211,6 +211,13 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_punkapocalypticrpg?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_punkapocalypticrpg%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_punkapocalypticrpg/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
 <sub>Idiomas: es</sub>
 </td>
+<td width="33%" valign="top">
+<a href="#thousand-suns"><img src="docs/portadas/thousandsuns.webp" alt="Thousand Suns"></a>
+<b><a href="#thousand-suns">Thousand Suns</a></b><br>
+<sub>Ciencia ficción imperial bajo mil soles</sub><br>
+<img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_thousandsuns?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_thousandsuns%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_thousandsuns/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
+<sub>Idiomas: es</sub>
+</td>
 </tr>
 </table>
 
@@ -270,6 +277,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 | [Dungeons & Kittens](#dungeons--kittens) | `dungeonandkittens` | [system.json](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest/download/system.json) | [dungeonandkittens.zip](https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest/download/dungeonandkittens.zip) |
 | [Far West](#far-west) | `farwest` | [system.json](https://github.com/elfonochasis/foundryvtt_farwest/releases/latest/download/system.json) | [farwest.zip](https://github.com/elfonochasis/foundryvtt_farwest/releases/latest/download/farwest.zip) |
 | [Punkapocalyptic](#punkapocalyptic) | `punkapocalypticrpg` | [system.json](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest/download/system.json) | [punkapocalypticrpg.zip](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest/download/punkapocalypticrpg.zip) |
+| [Thousand Suns](#thousand-suns) | `thousandsuns` | [system.json](https://github.com/elfonochasis/foundryvtt_thousandsuns/releases/latest/download/system.json) | [thousandsuns.zip](https://github.com/elfonochasis/foundryvtt_thousandsuns/releases/latest/download/thousandsuns.zip) |
 
 | Módulo | ID | Manifiesto | Descarga |
 |---|---|---|---|
@@ -978,6 +986,36 @@ Sistema no oficial en español para ***Punkapocalyptic: el juego de rol***, de B
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg) · [Documentación](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/blob/main/docs/wiki/Home.md) · [Versiones](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/issues)
 - **Licencia:** código bajo MIT. *Punkapocalyptic* pertenece a Bad Roll Games y a Schwalb Entertainment. Sin ilustraciones del manual. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+<sub>[↑ Volver al catálogo](#catálogo)</sub>
+
+---
+
+## Thousand Suns
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_thousandsuns/main/docs/capturas/hoja.jpg" alt="Hoja de personaje" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_thousandsuns/main/docs/capturas/nave.jpg" alt="Hoja de nave" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_thousandsuns/main/docs/capturas/chat.jpg" alt="Tarjetas de chat" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_thousandsuns?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_thousandsuns/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_thousandsuns%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_thousandsuns) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_thousandsuns/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_thousandsuns/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_thousandsuns?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_thousandsuns/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_thousandsuns?label=incidencias)](https://github.com/elfonochasis/foundryvtt_thousandsuns/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
+Sistema no oficial en español para ***Thousand Suns***, el juego de ciencia ficción imperial de James Maliszewski. La hoja es la cubierta de un libro de bolsillo de los setenta: el retrato eclipsa un sol al perder Vitalidad, los atributos son cinco planetas y los puntos de acción, soles. Si tienes los PDF, el sistema saca de ellos las láminas, en tu ordenador.
+
+- **Tiradas:** 2D12 con grados, especializaciones, ayudas, pruebas enfrentadas y extendidas. Puntos de acción y ganchos, también después de tirar.
+- **Combate:** alcance medido, cobertura, fuego automático, granadas, maniobras, esquivas del blanco y daño con deshacer.
+- **Psi, cibernética y drogas** con su coste y sus efectos.
+- **Naves:** puestos del puente, pilotaje enfrentado, misiles, críticos, averías y reparaciones, con las reglas de *Starships* si las activas.
+- **Personajes:** creación guiada con 10 especies, 9 mundos natales y 27 carreras.
+- **Para quien dirige:** mesa de dirección, generadores de sectores, mundos, criaturas y aventuras, y comercio interestelar.
+- **Compendios:** gente y robots, naves, vehículos, mundos, armas, equipo, implantes, poderes, rasgos y tablas, con la página del manual.
+- **ID:** `thousandsuns`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_thousandsuns/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_thousandsuns) · [Documentación](https://github.com/elfonochasis/foundryvtt_thousandsuns/blob/main/docs/wiki/Home.md) · [Versiones](https://github.com/elfonochasis/foundryvtt_thousandsuns/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_thousandsuns/issues)
+- **Licencia:** código bajo MIT. *Thousand Suns* pertenece a sus autores. Sin ilustraciones del manual. Proyecto de aficionados, gratuito y sin relación con ellos.
 
 <sub>[↑ Volver al catálogo](#catálogo)</sub>
 
