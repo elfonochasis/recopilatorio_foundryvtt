@@ -226,6 +226,15 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <sub>Idiomas: es</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="#broken-tales"><img src="docs/portadas/brokentales.webp" alt="Broken Tales"></a>
+<b><a href="#broken-tales">Broken Tales</a></b><br>
+<sub>Villanos de cuento al servicio de la Orden</sub><br>
+<img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_brokentales?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_brokentales%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_brokentales/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
+<sub>Idiomas: es · en</sub>
+</td>
+</tr>
 </table>
 
 ### Módulos
@@ -286,6 +295,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 | [Punkapocalyptic](#punkapocalyptic) | `punkapocalypticrpg` | [system.json](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest/download/system.json) | [punkapocalypticrpg.zip](https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest/download/punkapocalypticrpg.zip) |
 | [Thousand Suns](#thousand-suns) | `thousandsuns` | [system.json](https://github.com/elfonochasis/foundryvtt_thousandsuns/releases/latest/download/system.json) | [thousandsuns.zip](https://github.com/elfonochasis/foundryvtt_thousandsuns/releases/latest/download/thousandsuns.zip) |
 | [Assassin's Creed](#assassins-creed) | `assasinscreed` | [system.json](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/releases/latest/download/system.json) | [assasinscreed.zip](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/releases/latest/download/assasinscreed.zip) |
+| [Broken Tales](#broken-tales) | `brokentales` | [system.json](https://github.com/elfonochasis/foundryvtt_brokentales/releases/latest/download/system.json) | [brokentales.zip](https://github.com/elfonochasis/foundryvtt_brokentales/releases/latest/download/brokentales.zip) |
 
 | Módulo | ID | Manifiesto | Descarga |
 |---|---|---|---|
@@ -1051,6 +1061,35 @@ Sistema no oficial en español para ***Assassin's Creed: El juego de rol***. La 
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed) · [Documentación](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/blob/main/docs/wiki/Home.md) · [Versiones](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/releases) · [Incidencias](https://github.com/elfonochasis/elfonochasis-foundryvtt_assasinscreed/issues)
 - **Licencia:** código bajo MIT. *Assassin's Creed* es de Ubisoft; el juego de rol, de CMON, con edición española de Devir. Sin ilustraciones ni textos de los manuales. Proyecto de aficionados, gratuito y sin relación con ellos.
+
+<sub>[↑ Volver al catálogo](#catálogo)</sub>
+
+---
+
+## Broken Tales
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_brokentales/main/docs/capturas/cazador.webp" alt="Hoja de Cazador" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_brokentales/main/docs/capturas/prueba.webp" alt="La prueba" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_brokentales/main/docs/capturas/mesa.webp" alt="Mesa del Narrador" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_brokentales?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_brokentales/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_brokentales%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_brokentales) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_brokentales/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_brokentales/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_brokentales?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_brokentales/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_brokentales?label=incidencias)](https://github.com/elfonochasis/foundryvtt_brokentales/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hacen falta los manuales para jugar.
+
+Sistema no oficial en español e inglés para ***Broken Tales***, el juego de cuentos rotos de Alberto Tronchi con el sistema Monad Echo. La hoja es una página de cuento rota por la mitad: arriba, sobre papel, el villano que fue; debajo de la rotura, en negro y rojo, su ego oscuro y sus Heridas.
+
+- **La prueba:** descriptor, dones, Soma y dados, viendo cuánto falta para cada triunfo y el riesgo de sacar un 1. La tarjeta trae la Herida, el coste, el incremento y deshacer.
+- **La hoja:** Soma en gotas, Heridas con su descriptor, casillas de «Érase una vez…» y ego oscuro que tiñe la hoja de rojo.
+- **Para los jugadores:** interludios con sus PX, avances de campaña, macros de dones y hoja de aldeano para La Aldea.
+- **Para el Narrador:** mesa con el grupo, pruebas pedidas con su Nivel de Oposición, intercambios, escenas, interludios y fin de escenario.
+- **Compendios:** los 14 Cazadores pregenerados, 22 presencias oscuras y PNJ, 26 dones genéricos y ayudas de juego, con la página del manual.
+- **Tus ilustraciones:** importa los retratos desde tu propio PDF de «Hojas de cazador».
+- **ID:** `brokentales`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_brokentales/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_brokentales) · [Documentación](https://github.com/elfonochasis/foundryvtt_brokentales#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_brokentales/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_brokentales/issues)
+- **Licencia:** código bajo MIT. *Broken Tales* es de Alberto Tronchi y The World Anvil Publishing (Devir en español). Proyecto de aficionados, gratuito y sin relación con la editorial.
 
 <sub>[↑ Volver al catálogo](#catálogo)</sub>
 
