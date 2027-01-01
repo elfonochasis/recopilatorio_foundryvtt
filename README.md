@@ -1089,7 +1089,7 @@ Sistema no oficial en español e inglés para ***Broken Tales***, el juego de cu
 - **La hoja:** Soma en gotas, Heridas con su descriptor, casillas de «Érase una vez…» y ego oscuro que tiñe la hoja de rojo.
 - **Para los jugadores:** interludios con sus PX, avances de campaña, macros de dones y hoja de aldeano para La Aldea.
 - **Para el Narrador:** mesa con el grupo, pruebas pedidas con su Nivel de Oposición, intercambios, escenas, interludios y fin de escenario.
-- **Compendios:** los 14 Cazadores pregenerados, 22 presencias oscuras y PNJ, 26 dones genéricos y ayudas de juego, con la página del manual.
+- **Compendios:** 46 Cazadores (manual básico, *The Broken Ones* y *Lost Stories*), 24 presencias oscuras y PNJ, 26 dones genéricos, los 17 tesoros de la Orden, los 21 roles de aldeano, las tablas de rasgos y pertenencias y un diario de ayudas de juego, con resúmenes propios y la página del manual.
 - **Tus ilustraciones:** importa los retratos desde tu propio PDF de «Hojas de cazador».
 - **ID:** `brokentales`
 - **Manifiesto:**

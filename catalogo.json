@@ -604,7 +604,7 @@
       "tipo": "system",
       "titulo": "Broken Tales",
       "repo": "https://github.com/elfonochasis/foundryvtt_brokentales",
-      "resumen": "Broken Tales, el juego de cuentos rotos de Alberto Tronchi (Monad Echo), con una hoja que es una página de cuento rota por la mitad: arriba el villano que fue y debajo, en negro y rojo, su ego oscuro y sus Heridas. Pruebas de posición y defensa con Soma y dados, interludios, avances de campaña, aldeanos, Mesa del Narrador e importador de retratos de tu PDF. Compendios del manual básico. En español e inglés. Requiere los manuales.",
+      "resumen": "Broken Tales, el juego de cuentos rotos de Alberto Tronchi (Monad Echo), con una hoja que es una página de cuento rota por la mitad: arriba el villano que fue y debajo, en negro y rojo, su ego oscuro y sus Heridas. Pruebas de posición y defensa con Soma y dados, interludios, avances de campaña, aldeanos, Mesa del Narrador e importador de retratos de tu PDF. Compendios del manual básico, The Broken Ones y Lost Stories. En español e inglés. Requiere los manuales.",
       "resumen_en": "Broken Tales, Alberto Tronchi's game of broken fairy tales (Monad Echo), on a sheet that is a storybook page torn in half: the villain they were above and, in black and red below, their Dark Ego and Wounds. Position and Defense Checks with Soma and dice, Interludes, campaign Advancements, Villagers, a Storyteller's table and a portrait importer for your own PDF. Core book compendia. Spanish and English. Requires the rulebooks.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_brokentales/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_brokentales/releases/latest/download/brokentales.zip",
