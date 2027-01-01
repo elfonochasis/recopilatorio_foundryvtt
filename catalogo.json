@@ -609,7 +609,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_brokentales/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_brokentales/releases/latest/download/brokentales.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_brokentales/main/docs/capturas/cazador.webp",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "foundry": {
         "minimum": "13",
         "verified": "14"
