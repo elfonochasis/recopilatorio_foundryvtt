@@ -15,7 +15,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/marca-del-este.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png",
-      "version": "0.15.173",
+      "version": "0.15.187",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -37,7 +37,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/cdb-engine.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/expediente.webp",
-      "version": "2.0.26",
+      "version": "2.0.28",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -61,7 +61,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/hardboiled.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hardboiled/main/docs/capturas/portada.jpg",
-      "version": "1.1.20",
+      "version": "1.1.22",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -83,7 +83,7 @@
       "manifiesto": "https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/vieja-escuela.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/viejaescuela-foundryvtt/main/docs/capturas/oeste.png",
-      "version": "1.0.24",
+      "version": "1.0.26",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -106,7 +106,7 @@
       "resumen_en": "Live-streamed paranormal horror: investigators, producer-controlled gadgets, interactive hunts, camera effects and a simulated or Twitch live chat.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/dark-explorers.zip",
-      "version": "1.5.14",
+      "version": "1.5.16",
       "foundry": {
         "minimum": "13",
         "verified": "14.371"
@@ -128,7 +128,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/hermanos-de-sangre.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-expediente.webp",
-      "version": "1.0.17",
+      "version": "1.0.19",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -149,7 +149,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/enlaoscuridad.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_enlaoscuridad/main/docs/img/hoja-personaje.png",
-      "version": "1.0.15",
+      "version": "1.0.17",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -191,7 +191,7 @@
       "resumen_en": "Post-apocalyptic car combat with Gaslands Refuelled: teams and sponsors, workshop, real-scale movement templates, skid dice, collisions, audience votes, scenarios, campaigns and automated rivals.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/gaslands.zip",
-      "version": "1.11.31",
+      "version": "1.11.33",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -212,7 +212,7 @@
       "resumen_en": "Air combat with Fox One: Air Combat Wargame: manoeuvre fan with success odds, attack cones, missiles in flight, automated enemies (PvE), PvP bots and campaign.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_foxone/releases/latest/download/fox-one.zip",
-      "version": "1.0.21",
+      "version": "1.0.23",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -234,7 +234,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/swd6redux.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_swd6redux/main/docs/personaje.webp",
-      "version": "1.0.14",
+      "version": "1.0.16",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -254,7 +254,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/blacksad.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_blacksad/main/docs/capturas/portada.jpg",
-      "version": "1.0.6",
+      "version": "1.0.8",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -274,7 +274,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_modulo_adventureforge/releases/latest/download/module.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_modulo_adventureforge/main/docs/screenshots/panel-inicio.webp",
-      "version": "2.49.4",
+      "version": "2.49.6",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -293,7 +293,7 @@
       "resumen": "Escaramuzas de magos en una ciudad helada y de tripulaciones en el espacio con Frostgrave (1.ª y 2.ª ed.) y Stargrave: creador de bandas, mesa de guerra que monta el escenario, plantillas de movimiento y disparo, criaturas automáticas, campañas y tesoros. Requiere los manuales.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/frostgrave.zip",
-      "version": "1.9.23",
+      "version": "1.9.25",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -317,7 +317,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/peregrinosruina.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_peregrinosruina/main/docs/capturas/hoja.jpg",
-      "version": "1.0.6",
+      "version": "1.0.8",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -338,7 +338,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/helveczia.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_helveczia/main/docs/capturas/hoja.jpg",
-      "version": "1.0.7",
+      "version": "1.0.9",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -359,7 +359,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/cthulhubay.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_cthulhubay/main/docs/capturas/portada.jpg",
-      "version": "1.0.5",
+      "version": "1.0.7",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -380,7 +380,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/vileborn.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_vileborn/main/docs/capturas/hoja.jpg",
-      "version": "1.0.6",
+      "version": "1.0.8",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -401,7 +401,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/fanhunter.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_fanhunter/main/docs/capturas/portada.jpg",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -422,7 +422,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_porlastierrashundidas/releases/latest/download/porlastierrashundidas.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_porlastierrashundidas/main/docs/capturas/hoja.jpg",
-      "version": "1.0.5",
+      "version": "1.0.7",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -442,7 +442,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_warstories/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_warstories/releases/latest/download/warstories.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_warstories/main/docs/capturas/personaje.jpg",
-      "version": "1.0.5",
+      "version": "1.0.7",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -463,7 +463,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/runecairn.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_runecairn/main/docs/capturas/hoja.jpg",
-      "version": "1.0.6",
+      "version": "1.0.9",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -483,7 +483,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_powerrangersrpg/releases/latest/download/powerrangersrpg.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_powerrangersrpg/main/docs/capturas/hoja.jpg",
-      "version": "1.1.7",
+      "version": "1.1.8",
       "foundry": {
         "minimum": "13",
         "verified": "14.371"
@@ -504,7 +504,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_dungeonandkittens/releases/latest/download/dungeonandkittens.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_dungeonandkittens/main/docs/capturas/hoja.jpg",
-      "version": "1.1.7",
+      "version": "1.1.8",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -525,7 +525,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_farwest/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_farwest/releases/latest/download/farwest.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_farwest/main/docs/capturas/heroe.jpg",
-      "version": "1.0.6",
+      "version": "1.0.8",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -546,12 +546,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_punkapocalypticrpg/releases/latest/download/punkapocalypticrpg.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_punkapocalypticrpg/main/docs/capturas/personaje.jpg",
-      "version": "1.0.3",
+      "version": "1.0.5",
       "foundry": {
         "minimum": "13",
         "verified": "14"
       },
-      "publicado": "2026-12-31",
+      "publicado": "2027-01-01",
       "generos": [
         "cifi",
         "humor",
@@ -568,7 +568,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_thousandsuns/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_thousandsuns/releases/latest/download/thousandsuns.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_thousandsuns/main/docs/capturas/hoja.jpg",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "foundry": {
         "minimum": "13",
         "verified": "14.371"
@@ -588,7 +588,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_assasinscreed/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_assasinscreed/releases/latest/download/assasinscreed.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_assasinscreed/main/docs/capturas/portada.jpg",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "foundry": {
         "minimum": "13",
         "verified": "14.371"
@@ -609,7 +609,7 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_brokentales/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_brokentales/releases/latest/download/brokentales.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_brokentales/main/docs/capturas/cazador.webp",
-      "version": "1.0.2",
+      "version": "1.0.4",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -629,7 +629,7 @@
       "resumen": "The Troubleshooters, el juego de aventuras de acción al estilo del tebeo francobelga (Helmgast; Shadowlands en español), con una hoja que es un pasaporte abierto sobre una página de álbum: Vitalidad en estrellas de golpe, Puntos de Historia en fichas y kits como visados sellados. Creación guiada con 15 plantillas, tiradas con Karma y dar la vuelta, combate con deshacer, desafíos, duelos, experiencia y Mesa del Director. Nueve compendios con la página del manual. En español. Requiere el manual.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_thetroubleshooters/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_thetroubleshooters/releases/latest/download/thetroubleshooters.zip",
-      "version": "1.0.2",
+      "version": "1.0.5",
       "foundry": {
         "minimum": "13",
         "verified": "14"
