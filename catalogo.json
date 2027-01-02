@@ -169,7 +169,7 @@
       "manifiesto": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/Sistema-Hitos-Foundry-VTT/releases/latest/download/hitos.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/Sistema-Hitos-Foundry-VTT/main/docs/img/gallery.webp",
-      "version": "2.2.15",
+      "version": "2.2.16",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -191,7 +191,7 @@
       "resumen_en": "Post-apocalyptic car combat with Gaslands Refuelled: teams and sponsors, workshop, real-scale movement templates, skid dice, collisions, audience votes, scenarios, campaigns and automated rivals.",
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_gaslands/releases/latest/download/gaslands.zip",
-      "version": "1.11.38",
+      "version": "1.11.39",
       "foundry": {
         "minimum": "13",
         "verified": "14"
@@ -588,12 +588,12 @@
       "manifiesto": "https://github.com/elfonochasis/foundryvtt_assasinscreed/releases/latest/download/system.json",
       "descarga": "https://github.com/elfonochasis/foundryvtt_assasinscreed/releases/latest/download/assasinscreed.zip",
       "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_assasinscreed/main/docs/capturas/portada.jpg",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "foundry": {
         "minimum": "13",
         "verified": "14.371"
       },
-      "publicado": "2027-01-01",
+      "publicado": "2027-01-02",
       "generos": [
         "historico",
         "accion"
