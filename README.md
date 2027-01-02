@@ -278,7 +278,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 | [La Marca del Este](#la-marca-del-este) | `marca-del-este` | [system.json](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json) | [marca-del-este.zip](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/marca-del-este.zip) |
 | [CdB Engine · Walküre · Peacemaker](#cdb-engine--walküre--peacemaker) | `cdb-engine` | [system.json](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json) | [cdb-engine.zip](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/cdb-engine.zip) |
 | [Hardboiled](#hardboiled) | `hardboiled` | [system.json](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/system.json) | [hardboiled.zip](https://github.com/elfonochasis/foundryvtt_hardboiled/releases/latest/download/hardboiled.zip) |
-| [Vieja Escuela](#vieja-escuela) | `vieja-escuela` | [system.json](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/system.json) | [vieja-escuela.zip](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/vieja-escuela.zip) |
+| [Vieja Escuela](#vieja-escuela) | `vieja-escuela-ve` | [system.json](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/system.json) | [vieja-escuela-ve.zip](https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/vieja-escuela-ve.zip) |
 | [Dark Explorers TV](#dark-explorers-tv) | `dark-explorers` | [system.json](https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/system.json) | [dark-explorers.zip](https://github.com/elfonochasis/foundryvtt_darkexplorers/releases/latest/download/dark-explorers.zip) |
 | [Hermanos de Sangre](#hermanos-de-sangre) | `hermanos-de-sangre` | [system.json](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/system.json) | [hermanos-de-sangre.zip](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/hermanos-de-sangre.zip) |
 | [En la oscuridad](#en-la-oscuridad) | `enlaoscuridad` | [system.json](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/system.json) | [enlaoscuridad.zip](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/enlaoscuridad.zip) |
@@ -289,7 +289,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 | [Blacksad](#blacksad) | `blacksad` | [system.json](https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/system.json) | [blacksad.zip](https://github.com/elfonochasis/foundryvtt_blacksad/releases/latest/download/blacksad.zip) |
 | [Frostgrave y Stargrave](#frostgrave-y-stargrave) | `frostgrave` | [system.json](https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/system.json) | [frostgrave.zip](https://github.com/elfonochasis/foundryvtt_frostgrave/releases/latest/download/frostgrave.zip) |
 | [Peregrinos de la Ruina](#peregrinos-de-la-ruina) | `peregrinosruina` | [system.json](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/system.json) | [peregrinosruina.zip](https://github.com/elfonochasis/foundryvtt_peregrinosruina/releases/latest/download/peregrinosruina.zip) |
-| [Helvéczia](#helvéczia) | `helveczia` | [system.json](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/system.json) | [helveczia.zip](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/helveczia.zip) |
+| [Helvéczia](#helvéczia) | `helveczia-es` | [system.json](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/system.json) | [helveczia-es.zip](https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/helveczia-es.zip) |
 | [Cthulhu Bay](#cthulhu-bay) | `cthulhubay` | [system.json](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/system.json) | [cthulhubay.zip](https://github.com/elfonochasis/foundryvtt_cthulhubay/releases/latest/download/cthulhubay.zip) |
 | [Vileborn](#vileborn) | `vileborn` | [system.json](https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/system.json) | [vileborn.zip](https://github.com/elfonochasis/foundryvtt_vileborn/releases/latest/download/vileborn.zip) |
 | [Fanhunter](#fanhunter) | `fanhunter` | [system.json](https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/system.json) | [fanhunter.zip](https://github.com/elfonochasis/foundryvtt_fanhunter/releases/latest/download/fanhunter.zip) |
@@ -420,7 +420,7 @@ Sistema para *Vieja Escuela* (edición revisada) y sus trece juegos hermanos. To
 
 - **Ambientaciones:** Vieja Escuela (revisada), Japón Feudal, Pulp, Salvaje Oeste, Zombies, Vieja Ciudad, Péplum, Nuestro Último Verano, Cyberpunk, ¡Arrr!, Cosmophobia, Vieja Máscara, Vieja Estrella y Viejos Mitos.
 - **Incluye:** reglas propias automatizadas de cada juego (duelos, honor, infección, batalla naval, pánico, cordura…), **125 compendios** y la **Forja** para crear nuevas versiones del juego y exportarlas como módulo de Foundry.
-- **ID:** `vieja-escuela`
+- **ID:** `vieja-escuela-ve`
 - **Manifiesto:**
   ```
   https://github.com/elfonochasis/viejaescuela-foundryvtt/releases/latest/download/system.json
@@ -724,7 +724,7 @@ Sistema no oficial en español para **Helvéczia**, la fantasía picaresca de Ga
 - **La Biblia del Diablo:** las 32 cartas de la baraja, las trampas y la deuda en la encrucijada.
 - **Almanaque del director:** compañía, encuentros, clima, noches al raso, tesoros, venenos, nombres y experiencia.
 - **Compendios:** 120 conjuros, equipo, objetos mágicos, 100 monstruos, 43 PNJ, tablas y pantalla. Importa de tu PDF los textos íntegros, las tablas literarias y la aventura.
-- **ID:** `helveczia`
+- **ID:** `helveczia-es`
 - **Manifiesto:**
   ```
   https://github.com/elfonochasis/foundryvtt_helveczia/releases/latest/download/system.json
