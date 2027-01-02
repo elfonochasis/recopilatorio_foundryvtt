@@ -642,6 +642,27 @@
         "investigacion",
         "humor"
       ]
+    },
+    {
+      "id": "raven",
+      "tipo": "system",
+      "titulo": "Raven",
+      "repo": "https://github.com/elfonochasis/foundryvtt_raven",
+      "resumen": "Raven, el juego de terror gótico inspirado en Edgar Allan Poe (Daniel P. Espinosa, Shadowlands), con una hoja por la que se desciende entre los grabados de Doré: las personalidades crecen con sus dados, cada secuela es un cuervo en la rama y la niebla sube con cada paso. Creación guiada con los 8 libros, dados Corvus y de Niebla, magia con sacrificios, maldición, Maelstrom en pantalla y Diario de la Voz Tenebrosa. Nueve compendios con la página del manual. En español. Requiere el manual.",
+      "manifiesto": "https://github.com/elfonochasis/foundryvtt_raven/releases/latest/download/system.json",
+      "descarga": "https://github.com/elfonochasis/foundryvtt_raven/releases/latest/download/raven.zip",
+      "version": "1.0.1",
+      "foundry": {
+        "minimum": "13",
+        "verified": "14"
+      },
+      "publicado": "2027-01-02",
+      "resumen_en": "Raven, the Spanish gothic horror RPG inspired by Edgar Allan Poe (Daniel P. Espinosa, Shadowlands), on a sheet you descend through Doré's engravings: personalities grow with their dice, every lasting wound is a raven on the branch and the fog rises with each step. Guided creation with the 8 playbooks, Corvus and Fog dice, magic with sacrifices, curses, an on-screen Maelstrom and a narrator's journal. Nine compendia with rulebook page references. Interface in Spanish. Requires the rulebook.",
+      "imagen": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_raven/main/docs/capturas/portada.jpg",
+      "generos": [
+        "terror",
+        "investigacion"
+      ]
     }
   ]
 }

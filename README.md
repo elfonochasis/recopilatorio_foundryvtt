@@ -241,6 +241,13 @@ Cada paquete se publica en GitHub Releases: lo instalas una vez con su manifiest
 <img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_thetroubleshooters?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_thetroubleshooters%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_thetroubleshooters/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
 <sub>Idiomas: es</sub>
 </td>
+<td width="33%" valign="top">
+<a href="#raven"><img src="docs/portadas/raven.webp" alt="Raven"></a>
+<b><a href="#raven">Raven</a></b><br>
+<sub>Terror gótico inspirado en Poe, entre cuervos y niebla</sub><br>
+<img src="https://img.shields.io/github/v/release/elfonochasis/foundryvtt_raven?label=&color=2b6cb0" alt="versión"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_raven%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400" alt="Foundry"> <img src="https://img.shields.io/github/downloads/elfonochasis/foundryvtt_raven/total?label=&color=4c9a2a&logo=github" alt="descargas"><br>
+<sub>Idiomas: es</sub>
+</td>
 </tr>
 </table>
 
@@ -304,6 +311,7 @@ Copia el enlace del manifiesto (clic derecho → *Copiar dirección del enlace*)
 | [Assassin's Creed](#assassins-creed) | `assasinscreed` | [system.json](https://github.com/elfonochasis/foundryvtt_assasinscreed/releases/latest/download/system.json) | [assasinscreed.zip](https://github.com/elfonochasis/foundryvtt_assasinscreed/releases/latest/download/assasinscreed.zip) |
 | [Broken Tales](#broken-tales) | `brokentales` | [system.json](https://github.com/elfonochasis/foundryvtt_brokentales/releases/latest/download/system.json) | [brokentales.zip](https://github.com/elfonochasis/foundryvtt_brokentales/releases/latest/download/brokentales.zip) |
 | [The Troubleshooters](#the-troubleshooters) | `thetroubleshooters` | [system.json](https://github.com/elfonochasis/foundryvtt_thetroubleshooters/releases/latest/download/system.json) | [thetroubleshooters.zip](https://github.com/elfonochasis/foundryvtt_thetroubleshooters/releases/latest/download/thetroubleshooters.zip) |
+| [Raven](#raven) | `raven` | [system.json](https://github.com/elfonochasis/foundryvtt_raven/releases/latest/download/system.json) | [raven.zip](https://github.com/elfonochasis/foundryvtt_raven/releases/latest/download/raven.zip) |
 
 | Módulo | ID | Manifiesto | Descarga |
 |---|---|---|---|
@@ -1127,6 +1135,35 @@ Sistema no oficial en español para ***The Troubleshooters***, el juego de avent
   ```
 - **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_thetroubleshooters) · [Documentación](https://github.com/elfonochasis/foundryvtt_thetroubleshooters#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_thetroubleshooters/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_thetroubleshooters/issues)
 - **Licencia:** código bajo MIT. *The Troubleshooters* es de Helmgast AB (Shadowlands Ediciones en español). Proyecto de aficionados, gratuito y sin relación con la editorial.
+
+<sub>[↑ Volver al catálogo](#catálogo)</sub>
+
+---
+
+## Raven
+
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_raven/main/docs/capturas/portada.jpg" alt="Libro de personaje" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_raven/main/docs/capturas/hoja-2.jpg" alt="Secuelas y acciones" width="355"> <img src="https://raw.githubusercontent.com/elfonochasis/foundryvtt_raven/main/docs/capturas/mesa.jpg" alt="Diario de la Voz Tenebrosa" width="355"></p>
+
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_raven?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_raven/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_raven%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_raven) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_raven/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_raven/releases) [![Último cambio](https://img.shields.io/github/last-commit/elfonochasis/foundryvtt_raven?label=%C3%BAltimo%20cambio)](https://github.com/elfonochasis/foundryvtt_raven/commits) [![Incidencias](https://img.shields.io/github/issues/elfonochasis/foundryvtt_raven?label=incidencias)](https://github.com/elfonochasis/foundryvtt_raven/issues)
+
+> **No oficial.** El juego pertenece a sus autores y editoriales, y hace falta el manual para jugar.
+
+Sistema no oficial en español para ***Raven***, el juego de terror gótico inspirado en Edgar Allan Poe. Por la hoja se desciende entre los grabados que Gustave Doré hizo para *The Raven*.
+
+- **La hoja:** las seis personalidades son palabras que crecen con sus dados, cada secuela es un cuervo en la rama y la niebla sube con cada paso.
+- **Las tiradas:** dados Corvus y de Niebla propios, compatibles con Dice So Nice, con Maelstrom, obstáculos y Niebla Espesa.
+- **La magia:** hechizos y rituales con sus sacrificios, magia prohibida de la Logia, maldición y Camino de Niebla.
+- **Para los jugadores:** creación guiada con los ocho libros de personaje, avances, macros y tarjeta X anónima.
+- **Para la Voz Tenebrosa:** Maelstrom en pantalla y un diario con capítulos, amenaza en juego, giros y los puntos débiles de cada personaje.
+- **Compendios:** 48 acciones, 13 artes, 34 amenazas, 17 lugares, el relato «Noche de cuervos», tablas y pantalla, con la página del manual.
+- **ID:** `raven`
+- **Manifiesto:**
+  ```
+  https://github.com/elfonochasis/foundryvtt_raven/releases/latest/download/system.json
+  ```
+- **Enlaces:** [Repositorio](https://github.com/elfonochasis/foundryvtt_raven) · [Documentación](https://github.com/elfonochasis/foundryvtt_raven#readme) · [Versiones](https://github.com/elfonochasis/foundryvtt_raven/releases) · [Incidencias](https://github.com/elfonochasis/foundryvtt_raven/issues)
+- **Licencia:** código bajo MIT. *Raven* es de Daniel P. Espinosa y Shadowlands Ediciones. Proyecto de aficionados, gratuito y sin relación con la editorial.
 
 <sub>[↑ Volver al catálogo](#catálogo)</sub>
 
